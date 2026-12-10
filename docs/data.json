@@ -1,77 +1,195 @@
 {
   "topNews": [
     {
-      "id": "hn-1796770356524-191",
+      "id": "hn-1796868092879-168",
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-09T17:06:21.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 212,
+        "comments": 196
+      },
+      "rawTextSnippet": "Anthropic tries to block Claude from being used to crack security systems",
+      "hnMeta": {
+        "points": 212,
+        "comments": 196,
+        "hnUrl": "https://news.ycombinator.com/item?id=50825328"
+      },
+      "score": 78,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 14,
+        "engagement": 20,
+        "novelty": 15,
+        "businessImpact": 3
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: Anthropic is taking measures to prevent its AI model, Claude, from being exploited for security breaches.  \n• Why it matters: This action highlights the growing concerns around AI misuse in cybersecurity.  \n• Business opportunity: Companies can develop solutions to enhance AI security and prevent malicious applications."
+    },
+    {
+      "id": "github-1796868070488-13",
+      "title": "[fiendpelicanmarch/OllamaDesktop] Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+      "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-09T23:12:19.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 12,
+        "upvotes": 592
+      },
+      "rawTextSnippet": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+      "githubMeta": {
+        "stars": 592,
+        "language": null,
+        "topics": [
+          "ai",
+          "chatbot",
+          "desktop-app",
+          "llm",
+          "local-llm",
+          "ollama"
+        ]
+      },
+      "score": 77,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 12,
+        "engagement": 20,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: Ollama launched a Windows desktop interface featuring local LLM chat and model management.  \n• Why it matters: This development enhances user accessibility and experience for managing AI models on Windows.  \n• Business opportunity: Companies can leverage this interface to streamline AI integration and improve productivity in local environments."
+    },
+    {
+      "id": "github-1796868073442-26",
+      "title": "[swarmbaserecord93/FreqtradeEnhanced] Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strategies and dry-run mode.",
+      "url": "https://github.com/swarmbaserecord93/FreqtradeEnhanced",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-09T23:17:42.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 12,
+        "upvotes": 587
+      },
+      "rawTextSnippet": "Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strategies and dry-run mode.",
+      "githubMeta": {
+        "stars": 587,
+        "language": null,
+        "topics": [
+          "backtesting",
+          "cryptocurrency",
+          "freqai",
+          "freqtrade",
+          "machine-learning",
+          "trading-bot-monitoring",
+          "trading-bot-pc"
+        ]
+      },
+      "score": 77,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 12,
+        "engagement": 20,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "General AI",
+      "summary": "• What happened: A self-contained Windows distribution of the Freqtrade crypto trading bot has been released.  \n• Why it matters: This tool simplifies crypto trading for users by providing a user-friendly interface and sample strategies.  \n• Business opportunity: There is potential for growth in the crypto trading software market, especially for user-friendly solutions."
+    },
+    {
+      "id": "hn-1796868083532-130",
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-09T22:38:06.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 70,
+        "comments": 77
+      },
+      "rawTextSnippet": "Google AI Ultra plan in eligible coding agents",
+      "hnMeta": {
+        "points": 70,
+        "comments": 77,
+        "hnUrl": "https://news.ycombinator.com/item?id=50830140"
+      },
+      "score": 74,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 15,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Agents & Automation",
+      "summary": "• What happened: Google announced its AI Ultra plan for eligible coding agents.  \n• Why it matters: This initiative aims to enhance coding efficiency and innovation through advanced AI capabilities.  \n• Business opportunity: Companies can leverage this technology to improve software development processes and reduce costs."
+    },
+    {
+      "id": "hn-1796868102019-195",
       "title": "Nano Banana 3",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "Hacker News",
       "publishedAt": "2026-12-08T17:03:55.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 725,
-        "comments": 365
+        "upvotes": 1287,
+        "comments": 586
       },
       "rawTextSnippet": "Nano Banana 3",
       "hnMeta": {
-        "points": 725,
-        "comments": 365,
+        "points": 1287,
+        "comments": 586,
         "hnUrl": "https://news.ycombinator.com/item?id=50810966"
       },
-      "score": 87,
+      "score": 72,
       "scoreBreakdown": {
-        "freshness": 30,
+        "freshness": 15,
         "authority": 14,
         "engagement": 25,
         "novelty": 15,
         "businessImpact": 3
       },
       "cluster": "AI Safety & Regulation",
-      "summary": "• What happened: The release of Nano Banana 3 has been announced.  \n• Why it matters: This new version may introduce significant advancements in technology or features.  \n• Business opportunity: Companies can explore partnerships or integrations to leverage the innovations of Nano Banana 3."
+      "summary": "• What happened: The release of Nano Banana 3 has been announced.  \n• Why it matters: This development could signify advancements in nanotechnology applications.  \n• Business opportunity: Companies can explore innovative uses of nanotechnology in various industries."
     },
     {
-      "id": "hn-1796770353716-133",
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-08T18:09:27.000Z",
+      "id": "rss-1796868077587-50",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T22:19:32.000Z",
       "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 527,
-        "comments": 267
+        "sourceAuthority": 16
       },
-      "rawTextSnippet": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "hnMeta": {
-        "points": 527,
-        "comments": 267,
-        "hnUrl": "https://news.ycombinator.com/item?id=50812001"
-      },
-      "score": 84,
+      "rawTextSnippet": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "score": 70,
       "scoreBreakdown": {
         "freshness": 30,
-        "authority": 14,
-        "engagement": 25,
+        "authority": 16,
+        "engagement": 0,
         "novelty": 15,
-        "businessImpact": 0
+        "businessImpact": 9
       },
-      "cluster": "General AI",
-      "summary": "• What happened: Senators received $1.2 million in donations related to Anthropic during Jensen Huang's hearing.  \n• Why it matters: This raises questions about the influence of corporate donations on legislative decisions regarding AI regulation.  \n• Business opportunity: Companies can explore ethical funding strategies to enhance their influence while maintaining public trust in AI governance."
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: AI drug discovery startup Valkai raised a Series B funding round, achieving a $1.5 billion valuation.  \n• Why it matters: The significant valuation reflects growing investor confidence in AI-driven solutions for pharmaceuticals.  \n• Business opportunity: There is potential for partnerships and investments in AI technologies for drug development and healthcare innovation."
     },
     {
-      "id": "hn-1796770353716-135",
-      "title": "Anthropic makes first payment in record £1.1B settlement",
-      "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+      "id": "hn-1796868079242-100",
+      "title": "Proofs for Free",
+      "url": "https://elm-lang.org/news/proofs-for-free",
       "source": "Hacker News",
-      "publishedAt": "2026-12-08T15:34:23.000Z",
+      "publishedAt": "2026-12-09T18:22:51.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 141,
-        "comments": 94
+        "upvotes": 172,
+        "comments": 45
       },
-      "rawTextSnippet": "Anthropic makes first payment in record £1.1B settlement",
+      "rawTextSnippet": "Proofs for Free",
       "hnMeta": {
-        "points": 141,
-        "comments": 94,
-        "hnUrl": "https://news.ycombinator.com/item?id=50809692"
+        "points": 172,
+        "comments": 45,
+        "hnUrl": "https://news.ycombinator.com/item?id=50826406"
       },
       "score": 70,
       "scoreBreakdown": {
@@ -82,24 +200,24 @@
         "businessImpact": 0
       },
       "cluster": "General AI",
-      "summary": "• What happened: Anthropic has made its first payment in a landmark £1.1 billion settlement.  \n• Why it matters: This settlement marks a significant financial commitment that could impact the company's future operations and investments.  \n• Business opportunity: There may be potential for investors and partners to engage with Anthropic as it navigates this financial landscape."
+      "summary": "• What happened: A new initiative called \"Proofs for Free\" has been launched.  \n• Why it matters: This initiative aims to democratize access to proof systems in cryptography.  \n• Business opportunity: Companies can leverage this to enhance security solutions and attract clients seeking cost-effective cryptographic services."
     },
     {
-      "id": "hn-1796770349297-75",
-      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "id": "hn-1796868092879-161",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
       "source": "Hacker News",
-      "publishedAt": "2026-12-08T19:57:30.000Z",
+      "publishedAt": "2026-12-09T21:50:25.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 98,
-        "comments": 26
+        "upvotes": 41,
+        "comments": 24
       },
-      "rawTextSnippet": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+      "rawTextSnippet": "Anthropic announces Explore, a Claude artifacts app store",
       "hnMeta": {
-        "points": 98,
-        "comments": 26,
-        "hnUrl": "https://news.ycombinator.com/item?id=50813672"
+        "points": 41,
+        "comments": 24,
+        "hnUrl": "https://news.ycombinator.com/item?id=50829443"
       },
       "score": 69,
       "scoreBreakdown": {
@@ -110,46 +228,18 @@
         "businessImpact": 0
       },
       "cluster": "Large Language Models",
-      "summary": "• What happened: Experts argue against limiting LLM usage in cryptography research.  \n• Why it matters: Such restrictions could hinder innovation and advancements in secure communication.  \n• Business opportunity: Companies can invest in LLM technologies to enhance cryptographic solutions and drive research."
+      "summary": "• What happened: Anthropic launched Explore, an app store for Claude artifacts.  \n• Why it matters: This initiative enhances user access to AI tools and resources, promoting innovation.  \n• Business opportunity: Companies can leverage the platform to develop and monetize applications using Claude's capabilities."
     },
     {
-      "id": "hn-1796770353716-130",
-      "title": "Anthropic bans cryptography research using Claude",
-      "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-08T20:59:19.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 22,
-        "comments": 5
-      },
-      "rawTextSnippet": "Anthropic bans cryptography research using Claude",
-      "hnMeta": {
-        "points": 22,
-        "comments": 5,
-        "hnUrl": "https://news.ycombinator.com/item?id=50814500"
-      },
-      "score": 67,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "Large Language Models",
-      "summary": "• What happened: Anthropic has prohibited the use of its AI model, Claude, for cryptography research.  \n• Why it matters: This decision highlights concerns over the security implications of AI in sensitive fields.  \n• Business opportunity: Companies can explore alternative AI solutions for cryptography research, ensuring compliance and security."
-    },
-    {
-      "id": "rss-1796770354999-156",
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "id": "rss-1796868077587-59",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "publishedAt": "2026-12-09T16:30:00.000Z",
       "scoreSignals": {
         "sourceAuthority": 16
       },
-      "rawTextSnippet": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "rawTextSnippet": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
       "score": 66,
       "scoreBreakdown": {
         "freshness": 26,
@@ -158,40 +248,19 @@
         "novelty": 15,
         "businessImpact": 9
       },
-      "cluster": "AI Hardware & Chips",
-      "summary": "• What happened: Inco AI raised $45 million to enhance AI inference speed and cost-efficiency using AI agents.  \n• Why it matters: The startup aims to address the high costs of AI chip technology while offering its research for free.  \n• Business opportunity: Inco's engineering expertise positions it to capitalize on the growing demand for efficient AI solutions."
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: Billionaire investor Chamath Palihapitiya is investing heavily in Arizona as a potential AI data center hub.  \n• Why it matters: This move highlights the growing demand for AI infrastructure amid challenges in other regions.  \n• Business opportunity: Companies can explore partnerships or investments in Arizona's emerging AI data center ecosystem."
     },
     {
-      "id": "rss-1796770356407-167",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-12-08T18:00:00.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 20
-      },
-      "rawTextSnippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "score": 65,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 20,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "AI Safety & Regulation",
-      "summary": "• What happened: OpenAI utilizes Codex to enhance its response to critical software vulnerabilities.  \n• Why it matters: This approach improves risk assessment and defense testing prior to patch deployment.  \n• Business opportunity: Companies can adopt similar strategies to strengthen their cybersecurity measures and mitigate risks."
-    },
-    {
-      "id": "rss-1796770354999-145",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "id": "rss-1796868077587-48",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T19:45:07.000Z",
+      "publishedAt": "2026-12-10T00:38:14.000Z",
       "scoreSignals": {
         "sourceAuthority": 16
       },
-      "rawTextSnippet": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
+      "rawTextSnippet": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
       "score": 64,
       "scoreBreakdown": {
         "freshness": 30,
@@ -200,113 +269,71 @@
         "novelty": 15,
         "businessImpact": 3
       },
-      "cluster": "Large Language Models",
-      "summary": "• What happened: Anthropic has prohibited the use of its AI, Claude, for researching vulnerabilities in encryption algorithms.  \n• Why it matters: This decision aims to prevent potential misuse of AI in compromising critical security measures.  \n• Business opportunity: Companies can develop alternative AI tools focused on ethical cybersecurity research and encryption integrity."
-    },
-    {
-      "id": "rss-1796770354999-149",
-      "title": "Google&#8217;s Nano Banana 3 adds layers to take on pro image editing",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 16
-      },
-      "rawTextSnippet": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
-      "score": 64,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 16,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "AI Safety & Regulation",
-      "summary": "• What happened: Google launched Nano Banana 3, enhancing image editing capabilities with improved object differentiation and multi-layer editing.  \n• Why it matters: This advancement positions Google to compete more effectively in the professional image editing market.  \n• Business opportunity: Companies can leverage this technology to create innovative editing tools and services for professional photographers and designers."
-    },
-    {
-      "id": "hn-1796770347761-18",
-      "title": "The search for intelligent aliens has yielded nothing",
-      "url": "https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-08T22:04:31.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 5,
-        "comments": 3
-      },
-      "rawTextSnippet": "The search for intelligent aliens has yielded nothing",
-      "hnMeta": {
-        "points": 5,
-        "comments": 3,
-        "hnUrl": "https://news.ycombinator.com/item?id=50815318"
-      },
-      "score": 64,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "General AI",
-      "summary": "• What happened: Recent efforts to find intelligent extraterrestrial life have produced no results.  \n• Why it matters: This underscores the challenges and limitations of current methods in astrobiology and SETI.  \n• Business opportunity: Companies could explore innovative technologies or approaches to enhance the search for extraterrestrial intelligence."
+      "cluster": "AI in Enterprise",
+      "summary": "• What happened: Nvidia issued a 10-Q report highlighting various business challenges, including export compliance and sales in China.  \n• Why it matters: These warnings could impact investor confidence and stock performance amid rising scrutiny of its operations.  \n• Business opportunity: Companies can explore alternative markets or compliance solutions to mitigate risks associated with Nvidia's challenges."
     }
   ],
   "trendingTopics": [
     {
       "name": "General AI",
-      "itemCount": 62,
+      "itemCount": 61,
       "trendScore": 213,
-      "whyTrending": "62 stories across Hacker, MIT, GitHub, 33 in the last 24h.",
+      "whyTrending": "61 stories across GitHub, Hacker, TechCrunch, 35 in the last 24h.",
       "topStory": {
-        "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-        "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380"
+        "title": "[swarmbaserecord93/FreqtradeEnhanced] Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strategies and dry-run mode.",
+        "url": "https://github.com/swarmbaserecord93/FreqtradeEnhanced"
       },
       "items": [
         {
-          "id": "hn-1796770353716-133",
-          "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-          "url": "https://www.ibtimes.co.uk/anthropic-linked-contributions-senate-banking-committee-1837380",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-08T18:09:27.000Z",
+          "id": "github-1796868073442-26",
+          "title": "[swarmbaserecord93/FreqtradeEnhanced] Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strategies and dry-run mode.",
+          "url": "https://github.com/swarmbaserecord93/FreqtradeEnhanced",
+          "source": "GitHub Trending",
+          "publishedAt": "2026-12-09T23:17:42.000Z",
           "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 527,
-            "comments": 267
+            "sourceAuthority": 12,
+            "upvotes": 587
           },
-          "rawTextSnippet": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-          "hnMeta": {
-            "points": 527,
-            "comments": 267,
-            "hnUrl": "https://news.ycombinator.com/item?id=50812001"
+          "rawTextSnippet": "Unofficial self-contained Windows distribution of the Freqtrade crypto trading bot, with a web UI, FreqAI, sample strategies and dry-run mode.",
+          "githubMeta": {
+            "stars": 587,
+            "language": null,
+            "topics": [
+              "backtesting",
+              "cryptocurrency",
+              "freqai",
+              "freqtrade",
+              "machine-learning",
+              "trading-bot-monitoring",
+              "trading-bot-pc"
+            ]
           },
-          "score": 84,
+          "score": 77,
           "scoreBreakdown": {
             "freshness": 30,
-            "authority": 14,
-            "engagement": 25,
+            "authority": 12,
+            "engagement": 20,
             "novelty": 15,
             "businessImpact": 0
           },
           "cluster": "General AI"
         },
         {
-          "id": "hn-1796770353716-135",
-          "title": "Anthropic makes first payment in record £1.1B settlement",
-          "url": "https://www.independent.co.uk/bulletin/news/harry-potter-bloomsbury-anthropic-lawsuit-b3098686.html",
+          "id": "hn-1796868079242-100",
+          "title": "Proofs for Free",
+          "url": "https://elm-lang.org/news/proofs-for-free",
           "source": "Hacker News",
-          "publishedAt": "2026-12-08T15:34:23.000Z",
+          "publishedAt": "2026-12-09T18:22:51.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 141,
-            "comments": 94
+            "upvotes": 172,
+            "comments": 45
           },
-          "rawTextSnippet": "Anthropic makes first payment in record £1.1B settlement",
+          "rawTextSnippet": "Proofs for Free",
           "hnMeta": {
-            "points": 141,
-            "comments": 94,
-            "hnUrl": "https://news.ycombinator.com/item?id=50809692"
+            "points": 172,
+            "comments": 45,
+            "hnUrl": "https://news.ycombinator.com/item?id=50826406"
           },
           "score": 70,
           "scoreBreakdown": {
@@ -319,21 +346,21 @@
           "cluster": "General AI"
         },
         {
-          "id": "hn-1796770347761-18",
-          "title": "The search for intelligent aliens has yielded nothing",
-          "url": "https://theconversation.com/the-search-for-intelligent-aliens-has-yielded-nothing-some-think-hostile-ai-is-to-blame-but-evolution-provides-other-clues-293240",
+          "id": "hn-1796868074930-32",
+          "title": "Show HN: I'm building SpaceX Starbase at 1:1 scale in the browser (Three.js)",
+          "url": "https://earthskip.com/?place=starbase&trace=hn",
           "source": "Hacker News",
-          "publishedAt": "2026-12-08T22:04:31.000Z",
+          "publishedAt": "2026-12-10T00:55:26.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 5,
-            "comments": 3
+            "upvotes": 3,
+            "comments": 4
           },
-          "rawTextSnippet": "The search for intelligent aliens has yielded nothing",
+          "rawTextSnippet": "Hi HN — I&#x27;m building Earthskip, a browser-based 1:1 playable replica of real-world places in Three.js&#x2F;WebGL with zero app install (Santa Monica Promenade, Paris, Kyoto, SF, and for the last two days SpaceX Starbase in Boca Chica, TX). I&#x27;m linking directly to Starbase because it&#x27;s…",
           "hnMeta": {
-            "points": 5,
-            "comments": 3,
-            "hnUrl": "https://news.ycombinator.com/item?id=50815318"
+            "points": 3,
+            "comments": 4,
+            "hnUrl": "https://news.ycombinator.com/item?id=50831767"
           },
           "score": 64,
           "scoreBreakdown": {
@@ -346,49 +373,56 @@
           "cluster": "General AI"
         },
         {
-          "id": "rss-1796770347487-0",
-          "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-          "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-          "source": "MIT Technology Review",
-          "publishedAt": "2026-12-08T17:00:00.000Z",
+          "id": "hn-1796868088072-141",
+          "title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+          "url": "https://www.wsj.com/tech/ai/openai-anthropic-china-ai-model-competition-7ae7665b",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-09T21:48:10.000Z",
           "scoreSignals": {
-            "sourceAuthority": 18
+            "sourceAuthority": 14,
+            "upvotes": 11,
+            "comments": 4
           },
-          "rawTextSnippet": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate t…",
-          "score": 63,
+          "rawTextSnippet": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models",
+          "hnMeta": {
+            "points": 11,
+            "comments": 4,
+            "hnUrl": "https://news.ycombinator.com/item?id=50829407"
+          },
+          "score": 64,
           "scoreBreakdown": {
             "freshness": 30,
-            "authority": 18,
-            "engagement": 0,
+            "authority": 14,
+            "engagement": 5,
             "novelty": 15,
             "businessImpact": 0
           },
           "cluster": "General AI"
         },
         {
-          "id": "hn-1796770347761-13",
-          "title": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats",
-          "url": "https://twitter.com/MalwareTechBlog/status/2127499221330960818",
+          "id": "hn-1796868092879-162",
+          "title": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
+          "url": "https://torrentfreak.com/anthropic-ceo-admitted-approving-libgen-torrenting-music-publishers-say/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-08T22:34:12.000Z",
+          "publishedAt": "2026-12-09T20:36:24.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 2,
-            "comments": 0
+            "upvotes": 17,
+            "comments": 4
           },
-          "rawTextSnippet": "AI labs doing basically the cybersecurity equivalent of calling in bomb threats",
+          "rawTextSnippet": "Anthropic CEO Admitted He Approved LibGen Torrenting, Music Publishers Say",
           "hnMeta": {
-            "points": 2,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50815648"
+            "points": 17,
+            "comments": 4,
+            "hnUrl": "https://news.ycombinator.com/item?id=50828418"
           },
-          "score": 62,
+          "score": 64,
           "scoreBreakdown": {
             "freshness": 30,
             "authority": 14,
-            "engagement": 0,
+            "engagement": 5,
             "novelty": 15,
-            "businessImpact": 3
+            "businessImpact": 0
           },
           "cluster": "General AI"
         }
@@ -396,30 +430,90 @@
     },
     {
       "name": "Large Language Models",
-      "itemCount": 56,
-      "trendScore": 208,
-      "whyTrending": "56 stories across Hacker, TechCrunch, GitHub, 29 in the last 24h.",
+      "itemCount": 62,
+      "trendScore": 206,
+      "whyTrending": "62 stories across Hacker, GitHub, OpenAI, 25 in the last 24h.",
       "topStory": {
-        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+        "title": "Anthropic tries to block Claude from being used to crack security systems",
+        "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
       },
       "items": [
         {
-          "id": "hn-1796770349297-75",
-          "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-          "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+          "id": "hn-1796868092879-168",
+          "title": "Anthropic tries to block Claude from being used to crack security systems",
+          "url": "https://www.bbc.com/news/articles/cmg46px4gee7o",
           "source": "Hacker News",
-          "publishedAt": "2026-12-08T19:57:30.000Z",
+          "publishedAt": "2026-12-09T17:06:21.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 98,
-            "comments": 26
+            "upvotes": 212,
+            "comments": 196
           },
-          "rawTextSnippet": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+          "rawTextSnippet": "Anthropic tries to block Claude from being used to crack security systems",
           "hnMeta": {
-            "points": 98,
-            "comments": 26,
-            "hnUrl": "https://news.ycombinator.com/item?id=50813672"
+            "points": 212,
+            "comments": 196,
+            "hnUrl": "https://news.ycombinator.com/item?id=50825328"
+          },
+          "score": 78,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 14,
+            "engagement": 20,
+            "novelty": 15,
+            "businessImpact": 3
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "github-1796868070488-13",
+          "title": "[fiendpelicanmarch/OllamaDesktop] Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+          "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+          "source": "GitHub Trending",
+          "publishedAt": "2026-12-09T23:12:19.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 12,
+            "upvotes": 592
+          },
+          "rawTextSnippet": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+          "githubMeta": {
+            "stars": 592,
+            "language": null,
+            "topics": [
+              "ai",
+              "chatbot",
+              "desktop-app",
+              "llm",
+              "local-llm",
+              "ollama"
+            ]
+          },
+          "score": 77,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 12,
+            "engagement": 20,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "hn-1796868092879-161",
+          "title": "Anthropic announces Explore, a Claude artifacts app store",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-09T21:50:25.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 41,
+            "comments": 24
+          },
+          "rawTextSnippet": "Anthropic announces Explore, a Claude artifacts app store",
+          "hnMeta": {
+            "points": 41,
+            "comments": 24,
+            "hnUrl": "https://news.ycombinator.com/item?id=50829443"
           },
           "score": 69,
           "scoreBreakdown": {
@@ -432,101 +526,47 @@
           "cluster": "Large Language Models"
         },
         {
-          "id": "hn-1796770353716-130",
-          "title": "Anthropic bans cryptography research using Claude",
-          "url": "https://twitter.com/AndrewCurran_/status/2130349842480402538",
+          "id": "hn-1796868092879-173",
+          "title": "Our policy now prohibits using Claude to research ways to break cryptography",
+          "url": "https://www.anthropic.com/legal/aup",
           "source": "Hacker News",
-          "publishedAt": "2026-12-08T20:59:19.000Z",
+          "publishedAt": "2026-12-09T06:18:25.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 22,
-            "comments": 5
+            "upvotes": 55,
+            "comments": 4
           },
-          "rawTextSnippet": "Anthropic bans cryptography research using Claude",
+          "rawTextSnippet": "Our policy now prohibits using Claude to research ways to break cryptography",
           "hnMeta": {
-            "points": 22,
-            "comments": 5,
-            "hnUrl": "https://news.ycombinator.com/item?id=50814500"
+            "points": 55,
+            "comments": 4,
+            "hnUrl": "https://news.ycombinator.com/item?id=50819079"
           },
-          "score": 67,
+          "score": 64,
           "scoreBreakdown": {
-            "freshness": 30,
+            "freshness": 22,
             "authority": 14,
-            "engagement": 5,
+            "engagement": 10,
             "novelty": 15,
             "businessImpact": 3
           },
           "cluster": "Large Language Models"
         },
         {
-          "id": "rss-1796770354999-145",
-          "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-          "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-08T19:45:07.000Z",
+          "id": "rss-1796868078950-67",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "source": "OpenAI Blog",
+          "publishedAt": "2026-12-09T18:00:00.000Z",
           "scoreSignals": {
-            "sourceAuthority": 16
+            "sourceAuthority": 20
           },
-          "rawTextSnippet": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-          "score": 64,
+          "rawTextSnippet": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+          "score": 61,
           "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 16,
+            "freshness": 26,
+            "authority": 20,
             "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 3
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1796770350731-108",
-          "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
-          "url": "https://github.com/1broseidon/hotline",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-08T19:39:22.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 5,
-            "comments": 5
-          },
-          "rawTextSnippet": "Hi HN, I’m George, I like to build (relatively) beautiful things. This is yet another agent team, like Grok bot, but it’s my take on it. It’s self hosted, supports a lot of complex features like: an agent gets it’s own browser, it’s own computer (separate repo, also open source), supports sharing se…",
-          "hnMeta": {
-            "points": 5,
-            "comments": 5,
-            "hnUrl": "https://news.ycombinator.com/item?id=50813415"
-          },
-          "score": 64,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 5,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1796770353716-132",
-          "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-08T19:08:47.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 21,
-            "comments": 7
-          },
-          "rawTextSnippet": "Anthropic restricts Claude AI models from being used to break cryptography",
-          "hnMeta": {
-            "points": 21,
-            "comments": 7,
-            "hnUrl": "https://news.ycombinator.com/item?id=50812926"
-          },
-          "score": 64,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 5,
             "novelty": 15,
             "businessImpact": 0
           },
@@ -536,30 +576,57 @@
     },
     {
       "name": "AI Agents & Automation",
-      "itemCount": 32,
-      "trendScore": 183,
-      "whyTrending": "32 stories across Hacker, TechCrunch, arXiv, 20 in the last 24h.",
+      "itemCount": 35,
+      "trendScore": 193,
+      "whyTrending": "35 stories across Hacker, OpenAI, TechCrunch, 24 in the last 24h.",
       "topStory": {
-        "title": "Amazon blocked my AI agent from shopping. Walmart let it check out",
-        "url": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html"
+        "title": "Google AI Ultra plan in eligible coding agents",
+        "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
       },
       "items": [
         {
-          "id": "hn-1796770347761-24",
-          "title": "Amazon blocked my AI agent from shopping. Walmart let it check out",
-          "url": "https://staynalive.com/blog/2026/12/meta-is-moving-from-ads-to-a-cut-of-everything-you-buy-through-its-ai.html",
+          "id": "hn-1796868083532-130",
+          "title": "Google AI Ultra plan in eligible coding agents",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-08T21:25:42.000Z",
+          "publishedAt": "2026-12-09T22:38:06.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 7,
-            "comments": 5
+            "upvotes": 70,
+            "comments": 77
           },
-          "rawTextSnippet": "Amazon blocked my AI agent from shopping. Walmart let it check out",
+          "rawTextSnippet": "Google AI Ultra plan in eligible coding agents",
           "hnMeta": {
-            "points": 7,
-            "comments": 5,
-            "hnUrl": "https://news.ycombinator.com/item?id=50814817"
+            "points": 70,
+            "comments": 77,
+            "hnUrl": "https://news.ycombinator.com/item?id=50830140"
+          },
+          "score": 74,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 15,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Agents & Automation"
+        },
+        {
+          "id": "hn-1796868083532-134",
+          "title": "Zerostack Client SDK – the Unix-like library for building agents",
+          "url": "https://crates.io/crates/zerostack-client-sdk",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-09T22:15:10.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 19,
+            "comments": 2
+          },
+          "rawTextSnippet": "Zerostack Client SDK – the Unix-like library for building agents",
+          "hnMeta": {
+            "points": 19,
+            "comments": 2,
+            "hnUrl": "https://news.ycombinator.com/item?id=50829799"
           },
           "score": 64,
           "scoreBreakdown": {
@@ -572,95 +639,61 @@
           "cluster": "AI Agents & Automation"
         },
         {
-          "id": "rss-1796770354999-143",
-          "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-          "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
+          "id": "rss-1796868078950-68",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "source": "OpenAI Blog",
+          "publishedAt": "2026-12-09T16:00:00.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 20
+          },
+          "rawTextSnippet": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+          "score": 61,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 20,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Agents & Automation"
+        },
+        {
+          "id": "rss-1796868077587-60",
+          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
           "source": "TechCrunch AI",
-          "publishedAt": "2026-12-08T20:32:13.000Z",
+          "publishedAt": "2026-12-09T15:25:26.000Z",
           "scoreSignals": {
             "sourceAuthority": 16
           },
-          "rawTextSnippet": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-          "score": 61,
+          "rawTextSnippet": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+          "score": 60,
           "scoreBreakdown": {
-            "freshness": 30,
+            "freshness": 26,
             "authority": 16,
             "engagement": 0,
             "novelty": 15,
-            "businessImpact": 0
+            "businessImpact": 3
           },
           "cluster": "AI Agents & Automation"
         },
         {
-          "id": "hn-1796770347761-11",
-          "title": "Slashbooks, open-source bookkeeping your AI agent runs",
-          "url": "https://github.com/giltotherescue/slashbooks",
+          "id": "hn-1796868074930-34",
+          "title": "Can AI agents cut film like Oscar-winning editor?",
+          "url": "https://agenticvbench.com",
           "source": "Hacker News",
-          "publishedAt": "2026-12-08T22:43:23.000Z",
+          "publishedAt": "2026-12-10T00:33:38.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 1,
             "comments": 0
           },
-          "rawTextSnippet": "Slashbooks, open-source bookkeeping your AI agent runs",
+          "rawTextSnippet": "Can AI agents cut film like Oscar-winning editor?",
           "hnMeta": {
             "points": 1,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50815748"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Agents & Automation"
-        },
-        {
-          "id": "hn-1796770347761-21",
-          "title": "Ringleader helps you safely wrangle your AI agents from your smartphone",
-          "url": "https://thenewstack.io/ringleader-ai-agent-workstations/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-08T21:50:04.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 0
-          },
-          "rawTextSnippet": "Ringleader helps you safely wrangle your AI agents from your smartphone",
-          "hnMeta": {
-            "points": 1,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50815134"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Agents & Automation"
-        },
-        {
-          "id": "hn-1796770347761-23",
-          "title": "Show HN: 57% of websites block consumer AI agents",
-          "url": "https://agentaccepted.com/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-08T21:29:57.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 0
-          },
-          "rawTextSnippet": "Show HN: 57% of websites block consumer AI agents",
-          "hnMeta": {
-            "points": 1,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50814864"
+            "hnUrl": "https://news.ycombinator.com/item?id=50831574"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -676,34 +709,34 @@
     },
     {
       "name": "AI Safety & Regulation",
-      "itemCount": 12,
-      "trendScore": 140,
-      "whyTrending": "12 stories across Hacker, OpenAI, TechCrunch, 7 in the last 24h.",
+      "itemCount": 11,
+      "trendScore": 127,
+      "whyTrending": "11 stories across Hacker, TechCrunch, OpenAI, 3 in the last 24h.",
       "topStory": {
         "title": "Nano Banana 3",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
       },
       "items": [
         {
-          "id": "hn-1796770356524-191",
+          "id": "hn-1796868102019-195",
           "title": "Nano Banana 3",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "source": "Hacker News",
           "publishedAt": "2026-12-08T17:03:55.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 725,
-            "comments": 365
+            "upvotes": 1287,
+            "comments": 586
           },
           "rawTextSnippet": "Nano Banana 3",
           "hnMeta": {
-            "points": 725,
-            "comments": 365,
+            "points": 1287,
+            "comments": 586,
             "hnUrl": "https://news.ycombinator.com/item?id=50810966"
           },
-          "score": 87,
+          "score": 72,
           "scoreBreakdown": {
-            "freshness": 30,
+            "freshness": 15,
             "authority": 14,
             "engagement": 25,
             "novelty": 15,
@@ -712,35 +745,15 @@
           "cluster": "AI Safety & Regulation"
         },
         {
-          "id": "rss-1796770356407-167",
-          "title": "Scaling a coordinated response to critical vulnerabilities",
-          "url": "https://openai.com/index/vulnerability-response-with-ai",
-          "source": "OpenAI Blog",
-          "publishedAt": "2026-12-08T18:00:00.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 20
-          },
-          "rawTextSnippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-          "score": 65,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 20,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Safety & Regulation"
-        },
-        {
-          "id": "rss-1796770354999-149",
-          "title": "Google&#8217;s Nano Banana 3 adds layers to take on pro image editing",
-          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "id": "rss-1796868077587-53",
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
           "source": "TechCrunch AI",
-          "publishedAt": "2026-12-08T17:00:00.000Z",
+          "publishedAt": "2026-12-09T20:53:13.000Z",
           "scoreSignals": {
             "sourceAuthority": 16
           },
-          "rawTextSnippet": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+          "rawTextSnippet": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
           "score": 64,
           "scoreBreakdown": {
             "freshness": 30,
@@ -752,46 +765,73 @@
           "cluster": "AI Safety & Regulation"
         },
         {
-          "id": "rss-1796770354999-154",
-          "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
-          "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-08T15:01:22.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 16
-          },
-          "rawTextSnippet": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
-          "score": 60,
-          "scoreBreakdown": {
-            "freshness": 26,
-            "authority": 16,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 3
-          },
-          "cluster": "AI Safety & Regulation"
-        },
-        {
-          "id": "hn-1796770347761-15",
-          "title": "Microsoft calls for urgent safety laws, says AI is slipping beyond our control",
-          "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+          "id": "hn-1796868074930-46",
+          "title": "People Are Using AI for Divorce Advice and It's Driving Their Lawyers Crazy",
+          "url": "https://www.wsj.com/us-news/law/people-are-using-ai-for-divorce-advice-and-its-driving-their-lawyers-crazy-9b03b123",
           "source": "Hacker News",
-          "publishedAt": "2026-12-08T22:25:06.000Z",
+          "publishedAt": "2026-12-09T23:23:52.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 6,
+            "upvotes": 2,
             "comments": 0
           },
-          "rawTextSnippet": "Microsoft calls for urgent safety laws, says AI is slipping beyond our control",
+          "rawTextSnippet": "People Are Using AI for Divorce Advice and It's Driving Their Lawyers Crazy",
           "hnMeta": {
-            "points": 6,
+            "points": 2,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50815546"
+            "hnUrl": "https://news.ycombinator.com/item?id=50830743"
           },
           "score": 59,
           "scoreBreakdown": {
             "freshness": 30,
             "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Safety & Regulation"
+        },
+        {
+          "id": "hn-1796868092879-160",
+          "title": "Pretraining Data Can Play a Large Role in Misalignment",
+          "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-09T22:28:51.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 3,
+            "comments": 0
+          },
+          "rawTextSnippet": "Pretraining Data Can Play a Large Role in Misalignment",
+          "hnMeta": {
+            "points": 3,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=50830014"
+          },
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Safety & Regulation"
+        },
+        {
+          "id": "rss-1796868078950-70",
+          "title": "Scaling a coordinated response to critical vulnerabilities",
+          "url": "https://openai.com/index/vulnerability-response-with-ai",
+          "source": "OpenAI Blog",
+          "publishedAt": "2026-12-08T18:00:00.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 20
+          },
+          "rawTextSnippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+          "score": 50,
+          "scoreBreakdown": {
+            "freshness": 15,
+            "authority": 20,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
@@ -801,91 +841,71 @@
       ]
     },
     {
-      "name": "AI Hardware & Chips",
-      "itemCount": 9,
-      "trendScore": 125,
-      "whyTrending": "9 stories across TechCrunch, Hacker, arXiv, 6 in the last 24h.",
+      "name": "Research & Benchmarks",
+      "itemCount": 11,
+      "trendScore": 124,
+      "whyTrending": "11 stories across TechCrunch, MIT, Hacker, 6 in the last 24h.",
       "topStory": {
-        "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-        "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/"
+        "title": "AI’s Jevons paradox may be losing steam",
+        "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/"
       },
       "items": [
         {
-          "id": "rss-1796770354999-156",
-          "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-          "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+          "id": "rss-1796868077587-54",
+          "title": "AI’s Jevons paradox may be losing steam",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
           "source": "TechCrunch AI",
-          "publishedAt": "2026-12-08T11:00:00.000Z",
+          "publishedAt": "2026-12-09T20:04:30.000Z",
           "scoreSignals": {
             "sourceAuthority": 16
           },
-          "rawTextSnippet": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
-          "score": 66,
+          "rawTextSnippet": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+          "score": 61,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 16,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Research & Benchmarks"
+        },
+        {
+          "id": "rss-1796868070257-0",
+          "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+          "url": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+          "source": "MIT Technology Review",
+          "publishedAt": "2026-12-09T14:54:05.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 18
+          },
+          "rawTextSnippet": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher wh…",
+          "score": 59,
           "scoreBreakdown": {
             "freshness": 26,
-            "authority": 16,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 9
-          },
-          "cluster": "AI Hardware & Chips"
-        },
-        {
-          "id": "rss-1796770354999-144",
-          "title": "Interesting fact: Nvidia took Enron&#8217;s place on the S&#038;P 500",
-          "url": "https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-08T20:08:46.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 16
-          },
-          "rawTextSnippet": "For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.",
-          "score": 61,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 16,
+            "authority": 18,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "AI Hardware & Chips"
+          "cluster": "Research & Benchmarks"
         },
         {
-          "id": "rss-1796770354999-148",
-          "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
-          "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-08T17:00:38.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 16
-          },
-          "rawTextSnippet": "The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.",
-          "score": 61,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 16,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Hardware & Chips"
-        },
-        {
-          "id": "hn-1796770350731-107",
-          "title": "Show HN: marimo.nvim – A Neovim Client for marimo",
-          "url": "https://github.com/manzt/marimo.nvim",
+          "id": "hn-1796868074930-40",
+          "title": "Search Smuggling: how AI rigs research",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-08T19:41:18.000Z",
+          "publishedAt": "2026-12-09T23:51:53.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 1,
             "comments": 0
           },
-          "rawTextSnippet": "marimo.nvim is a Neovim client for the host protocol I&#x27;ve been building for marimo [1], a reactive Python notebook. It&#x27;s written in pure Lua. Each cell is a buffer you can edit and run, and outputs stream back as they&#x27;re produced. Terminals that support the Kitty graphics protocol sho…",
+          "rawTextSnippet": "Search Smuggling: how AI rigs research",
           "hnMeta": {
             "points": 1,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50813440"
+            "hnUrl": "https://news.ycombinator.com/item?id=50831121"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -895,84 +915,179 @@
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "AI Hardware & Chips"
+          "cluster": "Research & Benchmarks"
         },
         {
-          "id": "rss-1796770354999-152",
-          "title": "Nvidia keeps finding out about chip diversion from journalists",
-          "url": "https://techcrunch.com/2026/12/08/nvidia-keeps-finding-out-about-chip-diversion-from-journalists/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-08T15:47:40.000Z",
+          "id": "hn-1796868079241-93",
+          "title": "Show HN: Paper Trail – Open benchmark of 19 LLMs, harnesses and context layers",
+          "url": "https://baliseresearch.com/paper-trail/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-09T23:28:15.000Z",
           "scoreSignals": {
-            "sourceAuthority": 16
+            "sourceAuthority": 14,
+            "upvotes": 1,
+            "comments": 0
           },
-          "rawTextSnippet": "Many senior executives seemed to have learned about the problems at Megaspeed from a New York Times piece on October 2025",
-          "score": 57,
+          "rawTextSnippet": "Show HN: Paper Trail – Open benchmark of 19 LLMs, harnesses and context layers",
+          "hnMeta": {
+            "points": 1,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=50830815"
+          },
+          "score": 59,
           "scoreBreakdown": {
-            "freshness": 26,
-            "authority": 16,
+            "freshness": 30,
+            "authority": 14,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "AI Hardware & Chips"
+          "cluster": "Research & Benchmarks"
+        },
+        {
+          "id": "hn-1796868079242-101",
+          "title": "Researchers find xAI's Collosus2 plant emitting NOx at 19 times the limit",
+          "url": "https://www.gadgetreview.com/nasa-satellite-clocks-19x-the-legal-pollution-at-an-ai-power-plant",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-09T18:01:03.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 6,
+            "comments": 0
+          },
+          "rawTextSnippet": "Researchers find xAI's Collosus2 plant emitting NOx at 19 times the limit",
+          "hnMeta": {
+            "points": 6,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=50826060"
+          },
+          "score": 55,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Research & Benchmarks"
         }
       ]
     }
   ],
   "toolLaunches": [
     {
-      "id": "rss-1796770356407-167",
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-12-08T18:00:00.000Z",
+      "id": "github-1796868070488-13",
+      "title": "[fiendpelicanmarch/OllamaDesktop] Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+      "url": "https://github.com/fiendpelicanmarch/OllamaDesktop",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-09T23:12:19.000Z",
       "scoreSignals": {
-        "sourceAuthority": 20
+        "sourceAuthority": 12,
+        "upvotes": 592
       },
-      "rawTextSnippet": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
-      "score": 65,
+      "rawTextSnippet": "Windows desktop interface for Ollama with local LLM chat, model management, conversation history and portable mode.",
+      "githubMeta": {
+        "stars": 592,
+        "language": null,
+        "topics": [
+          "ai",
+          "chatbot",
+          "desktop-app",
+          "llm",
+          "local-llm",
+          "ollama"
+        ]
+      },
+      "score": 77,
       "scoreBreakdown": {
         "freshness": 30,
-        "authority": 20,
-        "engagement": 0,
+        "authority": 12,
+        "engagement": 20,
         "novelty": 15,
         "businessImpact": 0
-      },
-      "cluster": "AI Safety & Regulation",
-      "summary": "• What happened: OpenAI utilizes Codex to enhance its coordinated response to software vulnerabilities.  \n• Why it matters: This approach improves risk assessment and defense testing before patches are deployed.  \n• Business opportunity: Companies can adopt similar strategies to strengthen their cybersecurity measures and reduce vulnerability exposure."
-    },
-    {
-      "id": "rss-1796770354999-145",
-      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
-      "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T19:45:07.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 16
-      },
-      "rawTextSnippet": "Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.",
-      "score": 64,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 16,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
       },
       "cluster": "Large Language Models",
-      "summary": "• What happened: Anthropic has prohibited the use of its AI, Claude, for researching vulnerabilities in popular encryption algorithms.  \n• Why it matters: This move aims to enhance security and prevent potential misuse of AI in compromising encryption.  \n• Business opportunity: Companies can develop alternative AI tools focused on ethical security research and encryption testing."
+      "summary": "• What happened: Ollama launched a Windows desktop interface featuring local LLM chat and model management.  \n• Why it matters: This development enhances user accessibility and functionality for managing AI models on Windows.  \n• Business opportunity: Companies can leverage this interface to streamline AI integration and improve user engagement with local LLMs."
     },
     {
-      "id": "rss-1796770354999-149",
-      "title": "Google&#8217;s Nano Banana 3 adds layers to take on pro image editing",
-      "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+      "id": "rss-1796868077587-50",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
+      "publishedAt": "2026-12-09T22:19:32.000Z",
       "scoreSignals": {
         "sourceAuthority": 16
       },
-      "rawTextSnippet": "The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.",
+      "rawTextSnippet": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "score": 70,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 16,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 9
+      },
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: AI drug discovery startup Valkai achieved a $1.5 billion valuation following a Series B funding round.  \n• Why it matters: The significant valuation underscores investor confidence in AI-driven solutions for pharmaceuticals.  \n• Business opportunity: There is potential for partnerships and investments in AI technologies to enhance drug development processes."
+    },
+    {
+      "id": "hn-1796868092879-161",
+      "title": "Anthropic announces Explore, a Claude artifacts app store",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-09T21:50:25.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 41,
+        "comments": 24
+      },
+      "rawTextSnippet": "Anthropic announces Explore, a Claude artifacts app store",
+      "hnMeta": {
+        "points": 41,
+        "comments": 24,
+        "hnUrl": "https://news.ycombinator.com/item?id=50829443"
+      },
+      "score": 69,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 10,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: Anthropic launched Explore, an app store for Claude artifacts.  \n• Why it matters: This move enhances user accessibility to AI tools and resources.  \n• Business opportunity: Companies can develop and monetize applications within the Claude ecosystem."
+    },
+    {
+      "id": "rss-1796868077587-59",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T16:30:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 16
+      },
+      "rawTextSnippet": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+      "score": 66,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 16,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 9
+      },
+      "cluster": "Funding & Acquisitions"
+    },
+    {
+      "id": "rss-1796868077587-49",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "url": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T22:26:39.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 16
+      },
+      "rawTextSnippet": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.",
       "score": 64,
       "scoreBreakdown": {
         "freshness": 30,
@@ -981,78 +1096,23 @@
         "novelty": 15,
         "businessImpact": 3
       },
-      "cluster": "AI Safety & Regulation",
-      "summary": "• What happened: Google launched Nano Banana 3, enhancing image editing with improved object differentiation and multi-layer capabilities.  \n• Why it matters: This advancement positions Google to compete more effectively in the professional image editing market.  \n• Business opportunity: Companies can leverage these features to create innovative editing tools and services for professionals and enthusiasts."
-    },
-    {
-      "id": "hn-1796770350731-108",
-      "title": "Show HN: Hotline – Text or call local Claude Code and Codex from your phone",
-      "url": "https://github.com/1broseidon/hotline",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-08T19:39:22.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 5,
-        "comments": 5
-      },
-      "rawTextSnippet": "Hi HN, I’m George, I like to build (relatively) beautiful things. This is yet another agent team, like Grok bot, but it’s my take on it. It’s self hosted, supports a lot of complex features like: an agent gets it’s own browser, it’s own computer (separate repo, also open source), supports sharing se…",
-      "hnMeta": {
-        "points": 5,
-        "comments": 5,
-        "hnUrl": "https://news.ycombinator.com/item?id=50813415"
-      },
-      "score": 64,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "Large Language Models"
-    },
-    {
-      "id": "hn-1796770353716-132",
-      "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-08T19:08:47.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 21,
-        "comments": 7
-      },
-      "rawTextSnippet": "Anthropic restricts Claude AI models from being used to break cryptography",
-      "hnMeta": {
-        "points": 21,
-        "comments": 7,
-        "hnUrl": "https://news.ycombinator.com/item?id=50812926"
-      },
-      "score": 64,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "Large Language Models"
+      "cluster": "AI Tools & Products"
     }
   ],
   "redditSignals": [],
   "research": [
     {
-      "id": "arxiv-1796770347830-37",
-      "title": "MedNav: Navigating Guideline Graphs for Evidence-Grounded Surgical Procedure Coding",
-      "url": "https://arxiv.org/abs/2612.11687v1",
+      "id": "arxiv-1796868113883-224",
+      "title": "Recovery, Transfer and Forgetting with On-Policy Distillation",
+      "url": "https://arxiv.org/abs/2612.13544v1",
       "source": "arXiv",
-      "publishedAt": "2026-12-07T18:53:35.000Z",
+      "publishedAt": "2026-12-08T17:20:56.000Z",
       "scoreSignals": {
         "sourceAuthority": 15
       },
-      "rawTextSnippet": "Procedure coding turns each operative note into Current Procedural Terminology (CPT) codes that determine reimbursement and compliance, so every code must follow from documented facts and obey interacting billing rules that change every year. We present MedNav, which grounds large language model (LL…",
+      "rawTextSnippet": "On-policy distillation (OPD) is a crucial part of modern language model post-training, allowing practitioners to combine multiple experts into a single model and to train performant small models by distilling from larger teachers. Yet little is known about what a student actually inherits from its t…",
       "arxivMeta": {
-        "authors": "Amir Aghdam, Shawn Bonk, Mahdi Alizadeh",
+        "authors": "Ashutosh Adhikari, Florian Strub, Tom Hosking",
         "categories": [
           "cs.AI",
           "cs.CL",
@@ -1070,101 +1130,17 @@
       "cluster": "Large Language Models"
     },
     {
-      "id": "arxiv-1796770347830-38",
-      "title": "The AI Efficient Market Hypothesis: Ensemble Arbitrage and Model Monoculture",
-      "url": "https://arxiv.org/abs/2612.11677v1",
+      "id": "arxiv-1796868113881-201",
+      "title": "AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+      "url": "https://arxiv.org/abs/2612.13684v1",
       "source": "arXiv",
-      "publishedAt": "2026-12-07T18:51:25.000Z",
+      "publishedAt": "2026-12-08T18:56:50.000Z",
       "scoreSignals": {
         "sourceAuthority": 15
       },
-      "rawTextSnippet": "In a competitive market for AI models, should it be possible to substantially outperform the best single model at a given price simply by combining cheaper models already on the market? Motivated by the no-arbitrage principle underlying the efficient market hypothesis from finance and economics, we …",
+      "rawTextSnippet": "We introduce AmphionLive, an open-source full-duplex voice interaction agent, releasing the data, models, and a live agent harness. Following the interaction model paradigm, AmphionLive pairs a fast, always-on spoken frontend with an asynchronous backend LLM agent, handling direct conversation and t…",
       "arxivMeta": {
-        "authors": "Surbhi Goel, Meena Jagadeesan, Michael Kearns, Sophia Pi, Aaron Roth",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 48,
-      "scoreBreakdown": {
-        "freshness": 15,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "General AI"
-    },
-    {
-      "id": "arxiv-1796770347831-44",
-      "title": "SindhiLLM: Continued Pretraining, Supervised Fine-Tuning, and Vocabulary Compatibility in Adapting TinyLlama to Sindhi",
-      "url": "https://arxiv.org/abs/2612.11651v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07T18:40:21.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "SindhiLLM adapts TinyLlama-1.1B to Sindhi through continued pretraining, or CPT, on text from 3.91 million rows and supervised fine-tuning, or SFT, on 155,136 instructions. Both used low-rank adaptation and a rebuilt 42,681-entry vocabulary. From pretrained TinyLlama to SFT, classifiers fitted to fr…",
-      "arxivMeta": {
-        "authors": "Mubashir Ali Jamali, Danish Mahdi",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 48,
-      "scoreBreakdown": {
-        "freshness": 15,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "Research & Benchmarks"
-    },
-    {
-      "id": "arxiv-1796770347831-56",
-      "title": "Cyber Security in the Age of Attack Agents: A Timeline and Analysis of Agentic Offensive Frameworks, 2024 to 2026",
-      "url": "https://arxiv.org/abs/2612.11607v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07T18:12:18.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "The emergence of agentic offensive frameworks, i.e., open-source tools which hand the conduct of an intrusion to a large language model, was a remarkable development which, in the second half of 2026, moved from research prototypes to the routine tooling of cyber-criminals and state-linked actors al…",
-      "arxivMeta": {
-        "authors": "Xavier Bellekens",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 48,
-      "scoreBreakdown": {
-        "freshness": 15,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "AI Agents & Automation"
-    },
-    {
-      "id": "arxiv-1796770347830-30",
-      "title": "EVATalk: Accurate and Diverse Speech-driven 3D Facial Animation Synthesis with Empirical Variational Autoencoders",
-      "url": "https://arxiv.org/abs/2612.11716v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-07T18:59:56.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "Speech-driven 3D facial animation is a one-to-many problem. Speech largely determines the lip motion, whereas upper-face expressions and head pose vary freely. Deterministic methods cannot model this one-to-many mapping. Generative methods can, but they trade lip accuracy against sample diversity, a…",
-      "arxivMeta": {
-        "authors": "Ananta R. Bhattarai, Helge Rhodin, Vladislav Golyanik, Kaede Shiohara",
+        "authors": "Jiaqi Li, Yutong Bian, Yanglin Zhang, Zihao Wang, Wancheng Niu, Luoyuan Zhang, Junjie Ma, Yingda Shen, Yuxiang Wang, Zhizheng Wu",
         "categories": [
           "cs.AI",
           "cs.CL",
@@ -1179,20 +1155,125 @@
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "General AI"
+      "cluster": "Large Language Models"
+    },
+    {
+      "id": "arxiv-1796868113882-202",
+      "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+      "url": "https://arxiv.org/abs/2612.13678v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-08T18:55:21.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several objects move together. We a…",
+      "arxivMeta": {
+        "authors": "Niladri Shekhar Dutt, Hyeonho Jeong, Niloy J. Mitra, Jakub Fiser",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 45,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Generative AI & Media"
+    },
+    {
+      "id": "arxiv-1796868113882-203",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "url": "https://arxiv.org/abs/2612.13675v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-08T18:54:25.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "As agents built on foundation models take on complex interactive tasks, getting more supervision out of a limited number of environment interactions has become important for reinforcement learning (RL) of such agents. Auxiliary environment-prediction methods often train the agent to reconstruct the …",
+      "arxivMeta": {
+        "authors": "Yaoyin Zhang, Chongjun Tu, Zhibo Wang, Wei Cheng, Shuang Li, Difan Zou, Gang Yu",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 45,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Agents & Automation"
+    },
+    {
+      "id": "arxiv-1796868113882-204",
+      "title": "Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+      "url": "https://arxiv.org/abs/2612.13673v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-08T18:53:15.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judge…",
+      "arxivMeta": {
+        "authors": "Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 45,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models"
     }
   ],
   "funding": [
     {
-      "id": "rss-1796770354999-156",
-      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
-      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "id": "rss-1796868077587-50",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T11:00:00.000Z",
+      "publishedAt": "2026-12-09T22:19:32.000Z",
       "scoreSignals": {
         "sourceAuthority": 16
       },
-      "rawTextSnippet": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting that its hard-earned engineering know-how will keep it ahead.",
+      "rawTextSnippet": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.",
+      "score": 70,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 16,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 9
+      },
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: AI drug discovery startup Valkai secured a Series B funding round, achieving a $1.5 billion valuation.  \n• Why it matters: The investment from prominent firms like Sequoia, Index, and a16z highlights growing confidence in AI-driven healthcare solutions.  \n• Business opportunity: There is potential for partnerships in the pharmaceutical industry to leverage AI for faster drug development."
+    },
+    {
+      "id": "rss-1796868077587-59",
+      "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+      "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T16:30:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 16
+      },
+      "rawTextSnippet": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
       "score": 66,
       "scoreBreakdown": {
         "freshness": 26,
@@ -1201,61 +1282,40 @@
         "novelty": 15,
         "businessImpact": 9
       },
-      "cluster": "AI Hardware & Chips",
-      "summary": "• What happened: Inco AI, a startup, raised $45 million to enhance AI inference speed using AI agents.  \n• Why it matters: The technology aims to reduce costs and improve efficiency in AI operations, addressing a critical industry need.  \n• Business opportunity: Companies can leverage Inco's expertise to optimize their AI systems, potentially leading to significant cost savings and performance gains."
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: Billionaire Chamath Palihapitiya is investing heavily in Arizona as a potential AI data center hub.  \n• Why it matters: This investment highlights the growing demand for AI infrastructure amid challenges in other regions.  \n• Business opportunity: Companies can explore partnerships or investments in Arizona's emerging AI data center ecosystem."
     },
     {
-      "id": "rss-1796770354999-155",
-      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
-      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "id": "rss-1796868077587-52",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "publishedAt": "2026-12-09T21:17:22.000Z",
       "scoreSignals": {
         "sourceAuthority": 16
       },
-      "rawTextSnippet": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
-      "score": 63,
-      "scoreBreakdown": {
-        "freshness": 26,
-        "authority": 16,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 6
-      },
-      "cluster": "Large Language Models",
-      "summary": "• What happened: Bites, an AI-native food ordering startup, raised $6 million to enhance its platform.  \n• Why it matters: The startup aims to disrupt the online food delivery market by connecting consumers directly with restaurants, bypassing third-party services.  \n• Business opportunity: There is potential for growth in the direct-to-consumer food ordering space, leveraging AI for improved customer experiences."
-    },
-    {
-      "id": "rss-1796770354999-143",
-      "title": "Concept raises $18M to teach AI agents how to be good coworkers",
-      "url": "https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T20:32:13.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 16
-      },
-      "rawTextSnippet": "“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing link within agents today”",
-      "score": 61,
+      "rawTextSnippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+      "score": 64,
       "scoreBreakdown": {
         "freshness": 30,
         "authority": 16,
         "engagement": 0,
         "novelty": 15,
-        "businessImpact": 0
+        "businessImpact": 3
       },
-      "cluster": "AI Agents & Automation",
-      "summary": "• What happened: Concept secured $18M in funding to develop AI agents that understand workplace dynamics.  \n• Why it matters: This innovation addresses a critical gap in AI capabilities, enhancing collaboration between humans and machines.  \n• Business opportunity: Companies can leverage this technology to improve team efficiency and integration of AI in the workplace."
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: World Mechanics launched with $30 million to analyze neural networks behind generative AI.  \n• Why it matters: Understanding AI's interaction with the physical world can enhance robotics and automation.  \n• Business opportunity: Companies can leverage insights to improve AI applications in various industries, including manufacturing and logistics."
     },
     {
-      "id": "rss-1796770354999-153",
-      "title": "Roblox brings its AI game creation tool Build to the US",
-      "url": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+      "id": "rss-1796868077587-60",
+      "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+      "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-08T15:41:08.000Z",
+      "publishedAt": "2026-12-09T15:25:26.000Z",
       "scoreSignals": {
         "sourceAuthority": 16
       },
-      "rawTextSnippet": "Roblox says Build has been used by more than 1.3 million players who have used it create more than 300,000 games.",
+      "rawTextSnippet": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
       "score": 60,
       "scoreBreakdown": {
         "freshness": 26,
@@ -1264,28 +1324,28 @@
         "novelty": 15,
         "businessImpact": 3
       },
-      "cluster": "Funding & Acquisitions"
+      "cluster": "AI Agents & Automation"
     },
     {
-      "id": "rss-1796770356407-169",
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-12-08T05:00:00.000Z",
+      "id": "rss-1796868077587-58",
+      "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
       "scoreSignals": {
-        "sourceAuthority": 20
+        "sourceAuthority": 16
       },
-      "rawTextSnippet": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "score": 60,
+      "rawTextSnippet": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+      "score": 57,
       "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 20,
+        "freshness": 26,
+        "authority": 16,
         "engagement": 0,
         "novelty": 15,
-        "businessImpact": 3
+        "businessImpact": 0
       },
-      "cluster": "Large Language Models"
+      "cluster": "AI in Enterprise"
     }
   ],
-  "dailyBrief": "In today's AI landscape, Anthropic is making headlines with its first payment in a record £1.1 billion settlement, raising questions about the future of AI regulation and corporate accountability. Meanwhile, Senators at Jensen Huang's recent hearing have received $1.2 million in donations related to Anthropic, highlighting the intersection of politics and AI funding. Additionally, the company has faced backlash for banning cryptography research using its Claude model, prompting concerns among researchers about the implications for innovation in secure communications. As the debate over AI governance intensifies, businesses must navigate these evolving regulations and funding dynamics to remain competitive and compliant in a rapidly changing environment."
+  "dailyBrief": "In today's AI landscape, Anthropic is taking proactive measures to prevent its Claude model from being exploited for security breaches, highlighting the ongoing tension between innovation and cybersecurity. Meanwhile, the launch of a Windows desktop interface for Ollama is set to enhance local LLM chat capabilities, allowing businesses to manage models and conversations more efficiently. Additionally, the unofficial release of a self-contained Windows distribution of the Freqtrade crypto trading bot introduces a user-friendly web interface and sample strategies, potentially democratizing access to automated trading for smaller investors. Lastly, Google is advancing its AI initiatives with the Ultra plan, aimed at enhancing coding agents, which could significantly streamline software development processes across industries."
 }
