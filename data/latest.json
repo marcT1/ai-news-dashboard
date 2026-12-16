@@ -1,380 +1,573 @@
 {
   "topNews": [
     {
-      "id": "hn-1797326039489-196",
+      "id": "hn-1797398788147-109",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-16T00:36:57.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 563,
+        "comments": 228
+      },
+      "rawTextSnippet": "https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...",
+      "hnMeta": {
+        "points": 563,
+        "comments": 228,
+        "hnUrl": "https://news.ycombinator.com/item?id=50913048"
+      },
+      "score": 84,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 25,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Open Source AI",
+      "summary": "• What happened: Congress is urged to safeguard open-source and open-weight AI.  \n• Why it matters: Protecting these technologies fosters innovation and accessibility in AI development.  \n• Business opportunity: Companies can invest in open-source AI solutions to enhance collaboration and drive growth."
+    },
+    {
+      "id": "hn-1797398788147-115",
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-15T19:14:36.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 717,
+        "comments": 273
+      },
+      "rawTextSnippet": "OpenPilot 1.0",
+      "hnMeta": {
+        "points": 717,
+        "comments": 273,
+        "hnUrl": "https://news.ycombinator.com/item?id=50909348"
+      },
+      "score": 80,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 14,
+        "engagement": 25,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "General AI",
+      "summary": "• What happened: OpenPilot 1.0 was released, enhancing autonomous driving capabilities.  \n• Why it matters: This update positions OpenPilot as a competitive player in the autonomous vehicle market.  \n• Business opportunity: Companies can leverage OpenPilot's technology to develop advanced driver-assistance systems and improve vehicle safety."
+    },
+    {
+      "id": "hn-1797398783761-20",
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-16T03:26:39.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 79,
+        "comments": 45
+      },
+      "rawTextSnippet": "AI attack tools are making margin calls on tech debt",
+      "hnMeta": {
+        "points": 79,
+        "comments": 45,
+        "hnUrl": "https://news.ycombinator.com/item?id=50914441"
+      },
+      "score": 69,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 10,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Tools & Products",
+      "summary": "• What happened: AI attack tools are increasingly identifying and exploiting vulnerabilities in outdated technology.  \n• Why it matters: This trend highlights the urgent need for companies to address their tech debt to avoid security risks.  \n• Business opportunity: Firms can capitalize on this by offering solutions for tech debt remediation and enhanced cybersecurity."
+    },
+    {
+      "id": "hn-1797398785248-63",
+      "title": "Way faster lossless compression with LLMs",
+      "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-16T01:42:12.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 74,
+        "comments": 26
+      },
+      "rawTextSnippet": "Way faster lossless compression with LLMs",
+      "hnMeta": {
+        "points": 74,
+        "comments": 26,
+        "hnUrl": "https://news.ycombinator.com/item?id=50913660"
+      },
+      "score": 69,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 10,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: Researchers developed a new method for lossless data compression using large language models (LLMs).  \n• Why it matters: This advancement significantly increases compression speed while maintaining data integrity, enhancing efficiency in data storage and transmission.  \n• Business opportunity: Companies can leverage this technology to improve data management solutions, reduce storage costs, and enhance performance in various applications."
+    },
+    {
+      "id": "hn-1797398792513-204",
       "title": "Gemini Agent",
       "url": "https://gemini.google/overview/agent/",
       "source": "Hacker News",
       "publishedAt": "2026-12-14T17:12:31.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 526,
-        "comments": 259
+        "upvotes": 625,
+        "comments": 318
       },
       "rawTextSnippet": "Gemini Agent",
       "hnMeta": {
-        "points": 526,
-        "comments": 259,
+        "points": 625,
+        "comments": 318,
         "hnUrl": "https://news.ycombinator.com/item?id=50893169"
       },
-      "score": 76,
+      "score": 69,
       "scoreBreakdown": {
-        "freshness": 22,
+        "freshness": 15,
         "authority": 14,
         "engagement": 25,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "Large Language Models",
-      "summary": "• What happened: Gemini Agent has been launched as a new AI tool.  \n• Why it matters: It represents a significant advancement in AI capabilities and applications.  \n• Business opportunity: Companies can leverage Gemini Agent to enhance automation and improve decision-making processes."
+      "summary": "• What happened: Gemini Agent was introduced as a new AI tool.  \n• Why it matters: It enhances automation and efficiency in various tasks.  \n• Business opportunity: Companies can leverage Gemini Agent to optimize operations and reduce costs."
     },
     {
-      "id": "hn-1797326029980-61",
-      "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-      "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+      "id": "github-1797398785413-80",
+      "title": "[walidboulanouar/freefall] The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-15T00:03:35.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 12,
+        "upvotes": 9418
+      },
+      "rawTextSnippet": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "githubMeta": {
+        "stars": 9418,
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "gemini",
+          "llm",
+          "macos",
+          "mcp",
+          "open-source",
+          "openai",
+          "swift",
+          "swiftui",
+          "voice-assistant"
+        ]
+      },
+      "score": 67,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 12,
+        "engagement": 25,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Agents & Automation",
+      "summary": "• What happened: An open-source alternative to OpenAI Skydive, named Freefall, has emerged as a top project on GitHub.  \n• Why it matters: This tool enhances user interaction by integrating voice and screen capabilities for macOS, making AI more accessible.  \n• Business opportunity: Companies can leverage Freefall to develop customized AI solutions that improve user engagement and productivity."
+    },
+    {
+      "id": "hn-1797398788147-119",
+      "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
       "source": "Hacker News",
-      "publishedAt": "2026-12-15T06:22:19.000Z",
+      "publishedAt": "2026-12-15T16:30:49.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 4,
-        "comments": 9
+        "upvotes": 146,
+        "comments": 102
       },
-      "rawTextSnippet": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+      "rawTextSnippet": "ChatGPT: Chat, Work and Codex now share usage limits",
       "hnMeta": {
-        "points": 4,
-        "comments": 9,
-        "hnUrl": "https://news.ycombinator.com/item?id=50901583"
+        "points": 146,
+        "comments": 102,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906936"
       },
-      "score": 64,
+      "score": 66,
       "scoreBreakdown": {
-        "freshness": 30,
+        "freshness": 22,
         "authority": 14,
-        "engagement": 5,
+        "engagement": 15,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: ChatGPT's Chat, Work, and Codex features now have shared usage limits.  \n• Why it matters: This change aims to streamline user experience and resource allocation across the platform.  \n• Business opportunity: Companies can leverage this unified approach to optimize productivity and enhance collaboration tools."
+    },
+    {
+      "id": "hn-1797398788147-121",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-15T16:19:24.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 185,
+        "comments": 110
+      },
+      "rawTextSnippet": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "hnMeta": {
+        "points": 185,
+        "comments": 110,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906767"
+      },
+      "score": 66,
+      "scoreBreakdown": {
+        "freshness": 22,
+        "authority": 14,
+        "engagement": 15,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "General AI",
-      "summary": "• What happened: Epic Games' COO stated that AI could feasibly create a game similar to GTA 6.  \n• Why it matters: This suggests a significant shift in game development capabilities, potentially lowering costs and time.  \n• Business opportunity: Companies can explore AI-driven game development to innovate and reduce production barriers."
+      "summary": "• What happened: The integration of Anthropic and OpenAI SDKs increased a Go binary's size by 75 MB.  \n• Why it matters: This significant increase in size can impact deployment efficiency and resource management for developers.  \n• Business opportunity: Companies can explore optimizing SDKs to reduce binary sizes, enhancing performance and user experience."
     },
     {
-      "id": "hn-1797326035192-112",
-      "title": "Beal's Conjecture Solved [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+      "id": "hn-1797398789589-130",
+      "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "source": "Hacker News",
-      "publishedAt": "2026-12-15T08:37:12.000Z",
+      "publishedAt": "2026-12-15T17:29:55.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 13,
-        "comments": 4
+        "upvotes": 43,
+        "comments": 8
       },
-      "rawTextSnippet": "Beal's Conjecture Solved [pdf]",
+      "rawTextSnippet": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
       "hnMeta": {
-        "points": 13,
-        "comments": 4,
-        "hnUrl": "https://news.ycombinator.com/item?id=50902382"
+        "points": 43,
+        "comments": 8,
+        "hnUrl": "https://news.ycombinator.com/item?id=50907830"
       },
-      "score": 64,
+      "score": 65,
       "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "General AI",
-      "summary": "• What happened: Beal's Conjecture, a longstanding mathematical problem, has been solved.  \n• Why it matters: This resolution could lead to advancements in number theory and cryptography.  \n• Business opportunity: Companies in tech and finance may explore new algorithms or security protocols based on the findings."
-    },
-    {
-      "id": "hn-1797326036658-130",
-      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
-      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-15T07:26:51.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 4,
-        "comments": 5
-      },
-      "rawTextSnippet": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
-      "hnMeta": {
-        "points": 4,
-        "comments": 5,
-        "hnUrl": "https://news.ycombinator.com/item?id=50901955"
-      },
-      "score": 64,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: TIME's CEO made an investment in Anthropic prior to Amodei receiving the \"Person of the Year\" title.  \n• Why it matters: This investment highlights the growing significance of AI leaders in shaping industry narratives and recognition.  \n• Business opportunity: Companies can leverage AI advancements and leadership recognition to enhance brand credibility and attract investment."
-    },
-    {
-      "id": "rss-1797326029670-0",
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-15T08:24:23.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 18
-      },
-      "rawTextSnippet": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To unders…",
-      "score": 63,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 18,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "Generative AI & Media",
-      "summary": "• What happened: Robots have advanced in planning but struggle with executing tasks effectively.  \n• Why it matters: Improving robots' movement capabilities is crucial for their practical application in various industries.  \n• Business opportunity: There is potential for developing training systems that enhance robotic movement and execution skills."
-    },
-    {
-      "id": "hn-1797326029980-57",
-      "title": "Thoughts on the viability of encrypted security scanning for AI agents?",
-      "url": "https://beta.skytalelabs.com/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-15T07:45:18.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 1,
-        "comments": 1
-      },
-      "rawTextSnippet": "Thoughts on the viability of encrypted security scanning for AI agents?",
-      "hnMeta": {
-        "points": 1,
-        "comments": 1,
-        "hnUrl": "https://news.ycombinator.com/item?id=50902076"
-      },
-      "score": 62,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "AI Agents & Automation",
-      "summary": "• What happened: Discussions emerged regarding the effectiveness of encrypted security scanning for AI agents.  \n• Why it matters: Ensuring AI security is crucial as vulnerabilities can lead to significant risks.  \n• Business opportunity: Developing robust encrypted scanning solutions could meet the growing demand for secure AI applications."
-    },
-    {
-      "id": "hn-1797326029980-60",
-      "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
-      "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-15T06:32:48.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 4,
-        "comments": 0
-      },
-      "rawTextSnippet": "Nvidia halts China shipments of AI chips that comply with US export rules",
-      "hnMeta": {
-        "points": 4,
-        "comments": 0,
-        "hnUrl": "https://news.ycombinator.com/item?id=50901636"
-      },
-      "score": 62,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "AI Hardware & Chips",
-      "summary": "• What happened: Nvidia has stopped shipments of AI chips to China that meet US export regulations.  \n• Why it matters: This move reflects ongoing tensions between the US and China over technology and trade.  \n• Business opportunity: Companies may explore alternative markets or develop new products to fill the gap left by Nvidia's withdrawal."
-    },
-    {
-      "id": "hn-1797326033646-101",
-      "title": "Show HN: CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment",
-      "url": "https://github.com/BlackBadHope/causal-damper",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-15T05:46:49.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 1,
-        "comments": 0
-      },
-      "rawTextSnippet": "Show HN: CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment",
-      "hnMeta": {
-        "points": 1,
-        "comments": 0,
-        "hnUrl": "https://news.ycombinator.com/item?id=50901389"
-      },
-      "score": 62,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "AI Agents & Automation",
-      "summary": "• What happened: CausalDamper, a zero-dependency command-line interface, was introduced to address AI-agent pull request churn and abandonment.  \n• Why it matters: This tool aims to streamline AI development processes, reducing inefficiencies in code management.  \n• Business opportunity: Companies can leverage CausalDamper to enhance their AI project workflows and improve collaboration among developers."
-    },
-    {
-      "id": "rss-1797326029670-3",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-14T10:00:00.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 18
-      },
-      "rawTextSnippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st…",
-      "score": 61,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 18,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 6
-      },
-      "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: Doctors are being paid $500 an hour to create AI clones for market research.  \n• Why it matters: This approach offers drug companies a cost-effective and efficient alternative to traditional doctor interviews.  \n• Business opportunity: Startups can capitalize on the demand for AI-generated insights in the pharmaceutical industry."
-    },
-    {
-      "id": "hn-1797326036658-135",
-      "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-14T20:58:22.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 32,
-        "comments": 22
-      },
-      "rawTextSnippet": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
-      "hnMeta": {
-        "points": 32,
-        "comments": 22,
-        "hnUrl": "https://news.ycombinator.com/item?id=50897003"
-      },
-      "score": 61,
-      "scoreBreakdown": {
-        "freshness": 22,
+        "freshness": 26,
         "authority": 14,
         "engagement": 10,
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "Open Source AI",
-      "summary": "• What happened: Anthropic has released intentionally obfuscated Lean proofs for their claims.  \n• Why it matters: This move highlights the importance of transparency and verification in AI research.  \n• Business opportunity: Companies can leverage these proofs to enhance their own AI verification processes and build trust with users."
+      "cluster": "Large Language Models",
+      "summary": "• What happened: Authorities disrupted a deceptive recruitment operation utilizing Claude for Russia's war efforts.  \n• Why it matters: This highlights the potential misuse of AI technologies in manipulative practices.  \n• Business opportunity: Companies can develop ethical AI solutions to prevent exploitation in recruitment and other sensitive areas."
+    },
+    {
+      "id": "hn-1797398792513-192",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-15T22:07:20.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 307,
+        "comments": 93
+      },
+      "rawTextSnippet": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...",
+      "hnMeta": {
+        "points": 307,
+        "comments": 93,
+        "hnUrl": "https://news.ycombinator.com/item?id=50911482"
+      },
+      "score": 65,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 14,
+        "engagement": 15,
+        "novelty": 10,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: Gemini Decision 2 was launched, enhancing AI decision-making capabilities.  \n• Why it matters: This advancement could significantly improve efficiency and accuracy in various industries.  \n• Business opportunity: Companies can leverage this technology to optimize operations and gain a competitive edge."
     }
   ],
   "trendingTopics": [
     {
-      "name": "General AI",
-      "itemCount": 58,
-      "trendScore": 208,
-      "whyTrending": "58 stories across Hacker, OpenAI, MIT, 39 in the last 24h.",
+      "name": "Large Language Models",
+      "itemCount": 66,
+      "trendScore": 211,
+      "whyTrending": "66 stories across Hacker, OpenAI, DeepMind, 39 in the last 24h.",
       "topStory": {
-        "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-        "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai"
+        "title": "Way faster lossless compression with LLMs",
+        "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
       },
       "items": [
         {
-          "id": "hn-1797326029980-61",
-          "title": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
-          "url": "https://www.ign.com/articles/epic-games-coo-says-making-a-game-like-gta-6-is-not-out-of-reach-for-ai",
+          "id": "hn-1797398785248-63",
+          "title": "Way faster lossless compression with LLMs",
+          "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-15T06:22:19.000Z",
+          "publishedAt": "2026-12-16T01:42:12.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 4,
-            "comments": 9
+            "upvotes": 74,
+            "comments": 26
           },
-          "rawTextSnippet": "Epic Games COO Says Making a Game Like GTA 6 Is 'Not Out of Reach' for AI",
+          "rawTextSnippet": "Way faster lossless compression with LLMs",
           "hnMeta": {
-            "points": 4,
-            "comments": 9,
-            "hnUrl": "https://news.ycombinator.com/item?id=50901583"
+            "points": 74,
+            "comments": 26,
+            "hnUrl": "https://news.ycombinator.com/item?id=50913660"
           },
-          "score": 64,
+          "score": 69,
           "scoreBreakdown": {
             "freshness": 30,
-            "authority": 14,
-            "engagement": 5,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "General AI"
-        },
-        {
-          "id": "hn-1797326035192-112",
-          "title": "Beal's Conjecture Solved [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T08:37:12.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 13,
-            "comments": 4
-          },
-          "rawTextSnippet": "Beal's Conjecture Solved [pdf]",
-          "hnMeta": {
-            "points": 13,
-            "comments": 4,
-            "hnUrl": "https://news.ycombinator.com/item?id=50902382"
-          },
-          "score": 64,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 5,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "General AI"
-        },
-        {
-          "id": "hn-1797326036658-139",
-          "title": "Anthropic boss says 'we don't know how' AI models work",
-          "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-14T15:29:52.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 32,
-            "comments": 16
-          },
-          "rawTextSnippet": "Anthropic boss says 'we don't know how' AI models work",
-          "hnMeta": {
-            "points": 32,
-            "comments": 16,
-            "hnUrl": "https://news.ycombinator.com/item?id=50891403"
-          },
-          "score": 61,
-          "scoreBreakdown": {
-            "freshness": 22,
             "authority": 14,
             "engagement": 10,
             "novelty": 15,
             "businessImpact": 0
           },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "hn-1797398792513-204",
+          "title": "Gemini Agent",
+          "url": "https://gemini.google/overview/agent/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-14T17:12:31.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 625,
+            "comments": 318
+          },
+          "rawTextSnippet": "Gemini Agent",
+          "hnMeta": {
+            "points": 625,
+            "comments": 318,
+            "hnUrl": "https://news.ycombinator.com/item?id=50893169"
+          },
+          "score": 69,
+          "scoreBreakdown": {
+            "freshness": 15,
+            "authority": 14,
+            "engagement": 25,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "hn-1797398788147-119",
+          "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-15T16:30:49.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 146,
+            "comments": 102
+          },
+          "rawTextSnippet": "ChatGPT: Chat, Work and Codex now share usage limits",
+          "hnMeta": {
+            "points": 146,
+            "comments": 102,
+            "hnUrl": "https://news.ycombinator.com/item?id=50906936"
+          },
+          "score": 66,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 14,
+            "engagement": 15,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "hn-1797398789589-130",
+          "title": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+          "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-15T17:29:55.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 43,
+            "comments": 8
+          },
+          "rawTextSnippet": "Disrupting Claude's use in a deceptive recruitment operation for Russia's war",
+          "hnMeta": {
+            "points": 43,
+            "comments": 8,
+            "hnUrl": "https://news.ycombinator.com/item?id=50907830"
+          },
+          "score": 65,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 14,
+            "engagement": 10,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "hn-1797398792513-192",
+          "title": "Gemini Decision 2",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-15T22:07:20.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 307,
+            "comments": 93
+          },
+          "rawTextSnippet": "https:&#x2F;&#x2F;artificialanalysis.ai&#x2F;evaluations&#x2F;artificial-analysi...",
+          "hnMeta": {
+            "points": 307,
+            "comments": 93,
+            "hnUrl": "https://news.ycombinator.com/item?id=50911482"
+          },
+          "score": 65,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 14,
+            "engagement": 15,
+            "novelty": 10,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        }
+      ]
+    },
+    {
+      "name": "General AI",
+      "itemCount": 51,
+      "trendScore": 207,
+      "whyTrending": "51 stories across Hacker, OpenAI, TechCrunch, 35 in the last 24h.",
+      "topStory": {
+        "title": "OpenPilot 1.0",
+        "url": "https://blog.comma.ai/openpilot1.0/"
+      },
+      "items": [
+        {
+          "id": "hn-1797398788147-115",
+          "title": "OpenPilot 1.0",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-15T19:14:36.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 717,
+            "comments": 273
+          },
+          "rawTextSnippet": "OpenPilot 1.0",
+          "hnMeta": {
+            "points": 717,
+            "comments": 273,
+            "hnUrl": "https://news.ycombinator.com/item?id=50909348"
+          },
+          "score": 80,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 14,
+            "engagement": 25,
+            "novelty": 15,
+            "businessImpact": 0
+          },
           "cluster": "General AI"
         },
         {
-          "id": "hn-1797326036658-132",
-          "title": "A Short Note About Dario, His Horse, and the End of the World",
-          "url": "https://henrymichaelson1.substack.com/p/anthropic-update-a-short-note-about",
+          "id": "hn-1797398788147-121",
+          "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+          "url": "https://jo3-l.dev/posts/chonky-sdk/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-15T02:03:24.000Z",
+          "publishedAt": "2026-12-15T16:19:24.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 15,
-            "comments": 4
+            "upvotes": 185,
+            "comments": 110
           },
-          "rawTextSnippet": "A Short Note About Dario, His Horse, and the End of the World",
+          "rawTextSnippet": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
           "hnMeta": {
-            "points": 15,
-            "comments": 4,
-            "hnUrl": "https://news.ycombinator.com/item?id=50899994"
+            "points": 185,
+            "comments": 110,
+            "hnUrl": "https://news.ycombinator.com/item?id=50906767"
+          },
+          "score": 66,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 14,
+            "engagement": 15,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "General AI"
+        },
+        {
+          "id": "hn-1797398783761-27",
+          "title": "Jina-Decision-v1: A General Decision Model That Leads on Security",
+          "url": "https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T02:31:23.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 2,
+            "comments": 0
+          },
+          "rawTextSnippet": "Jina-Decision-v1: A General Decision Model That Leads on Security",
+          "hnMeta": {
+            "points": 2,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=50914039"
+          },
+          "score": 62,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 3
+          },
+          "cluster": "General AI"
+        },
+        {
+          "id": "rss-1797398792481-171",
+          "title": "The judgement bubble",
+          "url": "https://openai.com/index/the-judgement-bubble",
+          "source": "OpenAI Blog",
+          "publishedAt": "2026-12-15T18:00:00.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 20
+          },
+          "rawTextSnippet": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+          "score": 61,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 20,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "General AI"
+        },
+        {
+          "id": "hn-1797398789589-129",
+          "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "url": "https://www.bbc.com/news/articles/cq1436k00yvlo",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-15T20:03:04.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 5,
+            "comments": 3
+          },
+          "rawTextSnippet": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+          "hnMeta": {
+            "points": 5,
+            "comments": 3,
+            "hnUrl": "https://news.ycombinator.com/item?id=50909946"
           },
           "score": 60,
           "scoreBreakdown": {
@@ -385,290 +578,94 @@
             "businessImpact": 0
           },
           "cluster": "General AI"
-        },
-        {
-          "id": "hn-1797326029980-44",
-          "title": "Burnham plans to embed AI across UK public services and economy",
-          "url": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T09:06:41.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 2,
-            "comments": 0
-          },
-          "rawTextSnippet": "Burnham plans to embed AI across UK public services and economy",
-          "hnMeta": {
-            "points": 2,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50902588"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "General AI"
-        }
-      ]
-    },
-    {
-      "name": "Large Language Models",
-      "itemCount": 54,
-      "trendScore": 191,
-      "whyTrending": "54 stories across Hacker, OpenAI, arXiv, 30 in the last 24h.",
-      "topStory": {
-        "title": "Gemini Agent",
-        "url": "https://gemini.google/overview/agent/"
-      },
-      "items": [
-        {
-          "id": "hn-1797326039489-196",
-          "title": "Gemini Agent",
-          "url": "https://gemini.google/overview/agent/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-14T17:12:31.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 526,
-            "comments": 259
-          },
-          "rawTextSnippet": "Gemini Agent",
-          "hnMeta": {
-            "points": 526,
-            "comments": 259,
-            "hnUrl": "https://news.ycombinator.com/item?id=50893169"
-          },
-          "score": 76,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 14,
-            "engagement": 25,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1797326031925-75",
-          "title": "Go Contributions in the LLM Era",
-          "url": "https://go.dev/blog/llm-era",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T06:18:45.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 5,
-            "comments": 1
-          },
-          "rawTextSnippet": "Go Contributions in the LLM Era",
-          "hnMeta": {
-            "points": 5,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=50901564"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1797326033646-99",
-          "title": "Parallel – run many Claude Code agents side by side, each in its own worktree",
-          "url": "https://github.com/tjag01/parallel",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T06:44:32.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 2,
-            "comments": 0
-          },
-          "rawTextSnippet": "Parallel – run many Claude Code agents side by side, each in its own worktree",
-          "hnMeta": {
-            "points": 2,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50901688"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1797326035192-111",
-          "title": "Bringing Chat and Work Together in ChatGPT",
-          "url": "https://help.openai.com/en/articles/20001733-bringing-chat-and-work-together-in-chatgpt",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T09:07:34.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 0
-          },
-          "rawTextSnippet": "Bringing Chat and Work Together in ChatGPT",
-          "hnMeta": {
-            "points": 1,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50902595"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1797326036658-131",
-          "title": "Claude Code v2.1.347 adds /eval-builder and blocks destructive rm on home dirs",
-          "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T03:27:20.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 0
-          },
-          "rawTextSnippet": "Claude Code v2.1.347 adds /eval-builder and blocks destructive rm on home dirs",
-          "hnMeta": {
-            "points": 1,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50900561"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
         }
       ]
     },
     {
       "name": "AI Agents & Automation",
-      "itemCount": 33,
-      "trendScore": 188,
-      "whyTrending": "33 stories across Hacker, OpenAI, arXiv, 26 in the last 24h.",
+      "itemCount": 35,
+      "trendScore": 194,
+      "whyTrending": "35 stories across GitHub, OpenAI, Hacker, 28 in the last 24h.",
       "topStory": {
-        "title": "Thoughts on the viability of encrypted security scanning for AI agents?",
-        "url": "https://beta.skytalelabs.com/"
+        "title": "[walidboulanouar/freefall] The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+        "url": "https://github.com/walidboulanouar/freefall"
       },
       "items": [
         {
-          "id": "hn-1797326029980-57",
-          "title": "Thoughts on the viability of encrypted security scanning for AI agents?",
-          "url": "https://beta.skytalelabs.com/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T07:45:18.000Z",
+          "id": "github-1797398785413-80",
+          "title": "[walidboulanouar/freefall] The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "url": "https://github.com/walidboulanouar/freefall",
+          "source": "GitHub Trending",
+          "publishedAt": "2026-12-15T00:03:35.000Z",
           "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 1
+            "sourceAuthority": 12,
+            "upvotes": 9418
           },
-          "rawTextSnippet": "Thoughts on the viability of encrypted security scanning for AI agents?",
-          "hnMeta": {
-            "points": 1,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=50902076"
+          "rawTextSnippet": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+          "githubMeta": {
+            "stars": 9418,
+            "language": "Python",
+            "topics": [
+              "ai-agent",
+              "claude",
+              "computer-use",
+              "gemini",
+              "llm",
+              "macos",
+              "mcp",
+              "open-source",
+              "openai",
+              "swift",
+              "swiftui",
+              "voice-assistant"
+            ]
           },
-          "score": 62,
+          "score": 67,
           "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 3
-          },
-          "cluster": "AI Agents & Automation"
-        },
-        {
-          "id": "hn-1797326033646-101",
-          "title": "Show HN: CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment",
-          "url": "https://github.com/BlackBadHope/causal-damper",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T05:46:49.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 0
-          },
-          "rawTextSnippet": "Show HN: CausalDamper – Zero-dep CLI for AI-agent PR churn and abandonment",
-          "hnMeta": {
-            "points": 1,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50901389"
-          },
-          "score": 62,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 3
-          },
-          "cluster": "AI Agents & Automation"
-        },
-        {
-          "id": "hn-1797326029980-53",
-          "title": "I built an MCP server for mitmproxy to let AI agents inspect HTTP traffic",
-          "url": "https://github.com/lups2000/mitmproxy-MCP",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T07:59:17.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 0
-          },
-          "rawTextSnippet": "I built an MCP server for mitmproxy to let AI agents inspect HTTP traffic",
-          "hnMeta": {
-            "points": 1,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50902141"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
+            "freshness": 15,
+            "authority": 12,
+            "engagement": 25,
             "novelty": 15,
             "businessImpact": 0
           },
           "cluster": "AI Agents & Automation"
         },
         {
-          "id": "hn-1797326029980-56",
-          "title": "Korea launches free AI agents nationwide",
-          "url": "https://www.koreajoongangdaily.com/business/korea-launches-free-ai-agents-nationwide/13023255",
+          "id": "rss-1797398792481-173",
+          "title": "AI use is accelerating. So is the gap between companies.",
+          "url": "https://openai.com/index/enterprise-ai-in-2027",
+          "source": "OpenAI Blog",
+          "publishedAt": "2026-12-15T06:00:00.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 20
+          },
+          "rawTextSnippet": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+          "score": 60,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 20,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 3
+          },
+          "cluster": "AI Agents & Automation"
+        },
+        {
+          "id": "hn-1797398783761-10",
+          "title": "The Superpowers plugin is probably making your AI coding agent worse",
+          "url": "https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-15T07:52:13.000Z",
+          "publishedAt": "2026-12-16T04:54:24.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 3,
-            "comments": 1
+            "comments": 0
           },
-          "rawTextSnippet": "Korea launches free AI agents nationwide",
+          "rawTextSnippet": "The Superpowers plugin is probably making your AI coding agent worse",
           "hnMeta": {
             "points": 3,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=50902111"
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=50915073"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -681,21 +678,48 @@
           "cluster": "AI Agents & Automation"
         },
         {
-          "id": "hn-1797326033646-94",
-          "title": "Agent Orange",
-          "url": "https://en.wikipedia.org/wiki/Agent_Orange",
+          "id": "hn-1797398783761-11",
+          "title": "Isolating, observing and controlling AI agents",
+          "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7",
           "source": "Hacker News",
-          "publishedAt": "2026-12-15T09:11:46.000Z",
+          "publishedAt": "2026-12-16T04:34:51.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 1,
             "comments": 0
           },
-          "rawTextSnippet": "Agent Orange",
+          "rawTextSnippet": "Isolating, observing and controlling AI agents",
           "hnMeta": {
             "points": 1,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50902633"
+            "hnUrl": "https://news.ycombinator.com/item?id=50914916"
+          },
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Agents & Automation"
+        },
+        {
+          "id": "hn-1797398783761-23",
+          "title": "OSWorld 2.0: Benchmarking Computer-Use Agents on Long-Horizon Real-World Tasks",
+          "url": "https://osworld-v2.xlang.ai/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T02:52:53.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 2,
+            "comments": 0
+          },
+          "rawTextSnippet": "OSWorld 2.0: Benchmarking Computer-Use Agents on Long-Horizon Real-World Tasks",
+          "hnMeta": {
+            "points": 2,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=50914197"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -711,30 +735,57 @@
     },
     {
       "name": "AI Hardware & Chips",
-      "itemCount": 13,
-      "trendScore": 132,
-      "whyTrending": "13 stories across Hacker, TechCrunch, GitHub, 7 in the last 24h.",
+      "itemCount": 14,
+      "trendScore": 142,
+      "whyTrending": "14 stories across Hacker, TechCrunch, arXiv, 8 in the last 24h.",
       "topStory": {
-        "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
-        "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/"
+        "title": "Wikimedia says its hardware costs have tripled, AI bot traffic isn't helping",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots"
       },
       "items": [
         {
-          "id": "hn-1797326029980-60",
-          "title": "Nvidia halts China shipments of AI chips that comply with US export rules",
-          "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+          "id": "hn-1797398783761-29",
+          "title": "Wikimedia says its hardware costs have tripled, AI bot traffic isn't helping",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1056516/wikimedia-wikipedia-hardware-costs-ai-bots",
           "source": "Hacker News",
-          "publishedAt": "2026-12-15T06:32:48.000Z",
+          "publishedAt": "2026-12-16T02:14:10.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 4,
+            "upvotes": 9,
+            "comments": 3
+          },
+          "rawTextSnippet": "Wikimedia says its hardware costs have tripled, AI bot traffic isn't helping",
+          "hnMeta": {
+            "points": 9,
+            "comments": 3,
+            "hnUrl": "https://news.ycombinator.com/item?id=50913909"
+          },
+          "score": 64,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 5,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Hardware & Chips"
+        },
+        {
+          "id": "hn-1797398789589-125",
+          "title": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
+          "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T05:22:52.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 1,
             "comments": 0
           },
-          "rawTextSnippet": "Nvidia halts China shipments of AI chips that comply with US export rules",
+          "rawTextSnippet": "Nscale's Anthropic data center on hold as Nvidia's austerity bites",
           "hnMeta": {
-            "points": 4,
+            "points": 1,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50901636"
+            "hnUrl": "https://news.ycombinator.com/item?id=50915278"
           },
           "score": 62,
           "scoreBreakdown": {
@@ -747,100 +798,73 @@
           "cluster": "AI Hardware & Chips"
         },
         {
-          "id": "hn-1797326029980-46",
-          "title": "Automated Checking of GPU Megakernels with Task Decomposition",
-          "url": "https://blog.mlc.ai/2026/12/14/automated-checking-of-gpu-megakernels-with-task-decomposition",
+          "id": "hn-1797398783761-25",
+          "title": "Nepal's Proposed AI Data Centre Should Pay Rent in GPUs",
+          "url": "https://www.jonathanclarke.ie/2026/12/10/nepal-ai-data-centre-should-pay-rent-in-gpus.html",
           "source": "Hacker News",
-          "publishedAt": "2026-12-15T08:36:45.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 0
-          },
-          "rawTextSnippet": "Automated Checking of GPU Megakernels with Task Decomposition",
-          "hnMeta": {
-            "points": 1,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50902379"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Hardware & Chips"
-        },
-        {
-          "id": "hn-1797326031925-77",
-          "title": "Llama.cpp vs. Ollama: measured on the same 8 GB AMD GPU",
-          "url": "https://kextcache.com/llama-cpp-vs-ollama/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-15T04:14:43.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 3,
-            "comments": 0
-          },
-          "rawTextSnippet": "Llama.cpp vs. Ollama: measured on the same 8 GB AMD GPU",
-          "hnMeta": {
-            "points": 3,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50900864"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Hardware & Chips"
-        },
-        {
-          "id": "rss-1797326036993-149",
-          "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-          "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-14T17:00:00.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 16
-          },
-          "rawTextSnippet": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-          "score": 56,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 16,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 3
-          },
-          "cluster": "AI Hardware & Chips"
-        },
-        {
-          "id": "hn-1797326035192-117",
-          "title": "The New Nuclear Arms Race – Nvidia, Palantir, OpenAI, and Thiel [video]",
-          "url": "https://www.youtube.com/watch?v=Y-kiLFQFKF4",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-14T23:16:57.000Z",
+          "publishedAt": "2026-12-16T02:40:33.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 2,
             "comments": 0
           },
-          "rawTextSnippet": "The New Nuclear Arms Race – Nvidia, Palantir, OpenAI, and Thiel [video]",
+          "rawTextSnippet": "Nepal's Proposed AI Data Centre Should Pay Rent in GPUs",
           "hnMeta": {
             "points": 2,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50898664"
+            "hnUrl": "https://news.ycombinator.com/item?id=50914110"
           },
-          "score": 55,
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Hardware & Chips"
+        },
+        {
+          "id": "hn-1797398788147-110",
+          "title": "SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin on perf per watt",
+          "url": "https://twitter.com/semianalysis_/status/2132922319513239687",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-15T23:57:17.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 5,
+            "comments": 0
+          },
+          "rawTextSnippet": "SemiAnalysis: OpenAI's Jalapeño chip beats Nvidia's Vera Rubin on perf per watt",
+          "hnMeta": {
+            "points": 5,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=50912671"
+          },
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Hardware & Chips"
+        },
+        {
+          "id": "rss-1797398791067-147",
+          "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-15T21:34:10.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 16
+          },
+          "rawTextSnippet": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+          "score": 57,
           "scoreBreakdown": {
             "freshness": 26,
-            "authority": 14,
+            "authority": 16,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
@@ -850,435 +874,252 @@
       ]
     },
     {
-      "name": "Research & Benchmarks",
-      "itemCount": 15,
-      "trendScore": 128,
-      "whyTrending": "15 stories across MIT, OpenAI, arXiv, 7 in the last 24h.",
+      "name": "AI Tools & Products",
+      "itemCount": 14,
+      "trendScore": 139,
+      "whyTrending": "14 stories across Hacker, TechCrunch, DeepMind, 7 in the last 24h.",
       "topStory": {
-        "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-        "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/"
+        "title": "AI attack tools are making margin calls on tech debt",
+        "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
       },
       "items": [
         {
-          "id": "rss-1797326029670-2",
-          "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-          "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-          "source": "MIT Technology Review",
-          "publishedAt": "2026-12-14T13:10:00.000Z",
+          "id": "hn-1797398783761-20",
+          "title": "AI attack tools are making margin calls on tech debt",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T03:26:39.000Z",
           "scoreSignals": {
-            "sourceAuthority": 18
+            "sourceAuthority": 14,
+            "upvotes": 79,
+            "comments": 45
           },
-          "rawTextSnippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. …",
-          "score": 58,
+          "rawTextSnippet": "AI attack tools are making margin calls on tech debt",
+          "hnMeta": {
+            "points": 79,
+            "comments": 45,
+            "hnUrl": "https://news.ycombinator.com/item?id=50914441"
+          },
+          "score": 69,
           "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 18,
-            "engagement": 0,
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 10,
             "novelty": 15,
-            "businessImpact": 3
+            "businessImpact": 0
           },
-          "cluster": "Research & Benchmarks"
+          "cluster": "AI Tools & Products"
         },
         {
-          "id": "rss-1797326038354-173",
-          "title": "Preserving human understanding in the age of superintelligence",
-          "url": "https://openai.com/index/preserving-human-understanding",
-          "source": "OpenAI Blog",
-          "publishedAt": "2026-12-14T12:00:00.000Z",
+          "id": "rss-1797398791067-144",
+          "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
+          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-16T03:42:00.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 16
+          },
+          "rawTextSnippet": "Muse app will be available only on iOS in India at launch",
+          "score": 61,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 16,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Tools & Products"
+        },
+        {
+          "id": "rss-1797398793760-209",
+          "title": "Lyria 4: Evolving music generation into co-production",
+          "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+          "source": "DeepMind Blog",
+          "publishedAt": "2026-12-15T18:01:30.000Z",
           "scoreSignals": {
             "sourceAuthority": 20
           },
-          "rawTextSnippet": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-          "score": 57,
+          "rawTextSnippet": "",
+          "score": 61,
           "scoreBreakdown": {
-            "freshness": 22,
+            "freshness": 26,
             "authority": 20,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "Research & Benchmarks"
+          "cluster": "AI Tools & Products"
         },
         {
-          "id": "arxiv-1797326029884-18",
-          "title": "Training-Seed Sensitivity in NeuralBoneReg: A Training- Free Distance-Grid Alternative",
-          "url": "https://arxiv.org/abs/2612.22913v1",
-          "source": "arXiv",
-          "publishedAt": "2026-12-14T18:52:09.000Z",
+          "id": "hn-1797398783761-18",
+          "title": "Huawei says it shipped more than 1M Ascend AI products in 2026",
+          "url": "https://thenextweb.com/news/huawei-says-it-shipped-more-than-1-million-ascend-ai-products-in-2026",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T03:42:06.000Z",
           "scoreSignals": {
-            "sourceAuthority": 15
+            "sourceAuthority": 14,
+            "upvotes": 1,
+            "comments": 0
           },
-          "rawTextSnippet": "Matching a preoperative human bone model with incomplete and noisy intraoperative points is an important task in computer-assisted orthopedic surgery. However, the similar shapes of long bones can make registration difficult by creating local minima. The NeuralBoneReg method learns an unsigned dista…",
-          "arxivMeta": {
-            "authors": "Hamed Amini, Shohreh Kasaei",
-            "categories": [
-              "cs.AI",
-              "cs.CL",
-              "stat.ML"
-            ]
+          "rawTextSnippet": "Huawei says it shipped more than 1M Ascend AI products in 2026",
+          "hnMeta": {
+            "points": 1,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=50914551"
           },
-          "score": 52,
+          "score": 59,
           "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 15,
+            "freshness": 30,
+            "authority": 14,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "Research & Benchmarks"
+          "cluster": "AI Tools & Products"
         },
         {
-          "id": "arxiv-1797326029884-20",
-          "title": "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
-          "url": "https://arxiv.org/abs/2612.22897v1",
-          "source": "arXiv",
-          "publishedAt": "2026-12-14T18:46:28.000Z",
+          "id": "hn-1797398786698-91",
+          "title": "US environment agency shutting down key tool to fight climate crisis",
+          "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-16T04:21:27.000Z",
           "scoreSignals": {
-            "sourceAuthority": 15
+            "sourceAuthority": 14,
+            "upvotes": 3,
+            "comments": 0
           },
-          "rawTextSnippet": "DeepPCB is a benchmark of 14 printed circuit board (PCB) layout tasks drawn from 11 open-source hardware designs. Where components are placed and how they are connected affect how signals propagate, how power reaches each component, and how heat dissipates. Our electrical engineers defined 107 crite…",
-          "arxivMeta": {
-            "authors": "Loren Ashfield, Daniel Rupawalla",
-            "categories": [
-              "cs.AI",
-              "cs.CL",
-              "stat.ML"
-            ]
+          "rawTextSnippet": "US environment agency shutting down key tool to fight climate crisis",
+          "hnMeta": {
+            "points": 3,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=50914838"
           },
-          "score": 52,
+          "score": 59,
           "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 15,
+            "freshness": 30,
+            "authority": 14,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "Research & Benchmarks"
-        },
-        {
-          "id": "arxiv-1797326029885-24",
-          "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
-          "url": "https://arxiv.org/abs/2612.22815v1",
-          "source": "arXiv",
-          "publishedAt": "2026-12-14T18:01:33.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 15
-          },
-          "rawTextSnippet": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information …",
-          "arxivMeta": {
-            "authors": "Francesco Compagno, Daira Pinto Prieto, Jan-Christoph Kalo, Paul Groth",
-            "categories": [
-              "cs.AI",
-              "cs.CL",
-              "stat.ML"
-            ]
-          },
-          "score": 52,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 15,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Research & Benchmarks"
+          "cluster": "AI Tools & Products"
         }
       ]
     }
   ],
   "toolLaunches": [
     {
-      "id": "hn-1797326036658-135",
-      "title": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
-      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+      "id": "hn-1797398788147-109",
+      "title": "We call upon Congress to protect open source and open-weight A.I.",
+      "url": "https://openintelligence.foundation/protect-open-models/",
       "source": "Hacker News",
-      "publishedAt": "2026-12-14T20:58:22.000Z",
+      "publishedAt": "2026-12-16T00:36:57.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 32,
-        "comments": 22
+        "upvotes": 563,
+        "comments": 228
       },
-      "rawTextSnippet": "Anthropic releases intentionally obfuscated Lean proofs for claimed statements",
+      "rawTextSnippet": "https:&#x2F;&#x2F;web.archive.org&#x2F;web&#x2F;20261216004833&#x2F;https:&#x2F;&#x2F;openintel...",
       "hnMeta": {
-        "points": 32,
-        "comments": 22,
-        "hnUrl": "https://news.ycombinator.com/item?id=50897003"
+        "points": 563,
+        "comments": 228,
+        "hnUrl": "https://news.ycombinator.com/item?id=50913048"
       },
-      "score": 61,
+      "score": 84,
       "scoreBreakdown": {
-        "freshness": 22,
+        "freshness": 30,
         "authority": 14,
-        "engagement": 10,
+        "engagement": 25,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "Open Source AI",
-      "summary": "• What happened: Anthropic has released intentionally obfuscated Lean proofs for their claimed statements.  \n• Why it matters: This move raises questions about transparency and trust in AI research methodologies.  \n• Business opportunity: Companies could develop tools to enhance clarity and accessibility of AI proofs, improving trust and collaboration in the field."
+      "summary": "• What happened: Congress is urged to safeguard open source and open-weight AI initiatives.  \n• Why it matters: Protecting these resources fosters innovation and accessibility in AI development.  \n• Business opportunity: Companies can invest in open-source AI solutions to enhance collaboration and drive growth."
     },
     {
-      "id": "hn-1797326036658-139",
-      "title": "Anthropic boss says 'we don't know how' AI models work",
-      "url": "https://www.bbc.com/news/articles/cr0qjxl5dkwdo",
+      "id": "github-1797398785413-80",
+      "title": "[walidboulanouar/freefall] The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "url": "https://github.com/walidboulanouar/freefall",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-15T00:03:35.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 12,
+        "upvotes": 9418
+      },
+      "rawTextSnippet": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "githubMeta": {
+        "stars": 9418,
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "claude",
+          "computer-use",
+          "gemini",
+          "llm",
+          "macos",
+          "mcp",
+          "open-source",
+          "openai",
+          "swift",
+          "swiftui",
+          "voice-assistant"
+        ]
+      },
+      "score": 67,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 12,
+        "engagement": 25,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Agents & Automation",
+      "summary": "• What happened: An open-source alternative to OpenAI Skydive, named Freefall, has gained popularity on GitHub.  \n• Why it matters: It offers a versatile voice and screen agent for macOS that is compatible with any model.  \n• Business opportunity: Developers can leverage this tool to create innovative applications in voice interaction and screen sharing."
+    },
+    {
+      "id": "hn-1797398788147-121",
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
       "source": "Hacker News",
-      "publishedAt": "2026-12-14T15:29:52.000Z",
+      "publishedAt": "2026-12-15T16:19:24.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 32,
-        "comments": 16
+        "upvotes": 185,
+        "comments": 110
       },
-      "rawTextSnippet": "Anthropic boss says 'we don't know how' AI models work",
+      "rawTextSnippet": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
       "hnMeta": {
-        "points": 32,
-        "comments": 16,
-        "hnUrl": "https://news.ycombinator.com/item?id=50891403"
+        "points": 185,
+        "comments": 110,
+        "hnUrl": "https://news.ycombinator.com/item?id=50906767"
       },
-      "score": 61,
+      "score": 66,
       "scoreBreakdown": {
         "freshness": 22,
         "authority": 14,
-        "engagement": 10,
+        "engagement": 15,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "General AI",
-      "summary": "• What happened: Anthropic's CEO stated that the workings of AI models remain largely unknown.  \n• Why it matters: This highlights the ongoing challenges in understanding AI systems, raising concerns about their reliability and safety.  \n• Business opportunity: Companies can invest in research to improve AI transparency and develop more interpretable models."
+      "summary": "• What happened: The integration of Anthropic and OpenAI SDKs increased a Go binary's size by 75 MB.  \n• Why it matters: This significant increase in size could impact deployment efficiency and resource management for developers.  \n• Business opportunity: Companies could develop optimized SDKs or tools to minimize binary sizes and improve performance."
     },
     {
-      "id": "rss-1797326036993-145",
-      "title": "Oracle thumbs its nose at AI bears, says it&#8217;s &#8216;fully funded&#8217; through 2030 for its AI build-out",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-15T00:46:47.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 16
-      },
-      "rawTextSnippet": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
-      "score": 60,
-      "scoreBreakdown": {
-        "freshness": 26,
-        "authority": 16,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "AI Tools & Products",
-      "summary": "• What happened: Oracle announced it is fully funded for its AI initiatives through 2030.  \n• Why it matters: This demonstrates Oracle's commitment to AI despite skepticism in the market.  \n• Business opportunity: Companies can explore partnerships with Oracle to leverage its AI advancements and infrastructure."
-    },
-    {
-      "id": "hn-1797326029980-45",
-      "title": "Open-weight models are a powerful check on market leaders",
-      "url": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/",
+      "id": "hn-1797398783761-15",
+      "title": "Ask HN: Is the mood tense?",
+      "url": "https://news.ycombinator.com/item?id=50914832",
       "source": "Hacker News",
-      "publishedAt": "2026-12-15T09:00:11.000Z",
+      "publishedAt": "2026-12-16T04:20:38.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 3,
-        "comments": 0
+        "upvotes": 7,
+        "comments": 6
       },
-      "rawTextSnippet": "Open-weight models are a powerful check on market leaders",
+      "rawTextSnippet": "Hello Hackernews, I know this is probably a very vague question but I just want to make sure I am not the only one who feels like this since the proliferation of AI, that software development in general has shifted from fairly relaxed to rather tense. I have feel the change across many open source p…",
       "hnMeta": {
-        "points": 3,
-        "comments": 0,
-        "hnUrl": "https://news.ycombinator.com/item?id=50902547"
-      },
-      "score": 59,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "General AI"
-    },
-    {
-      "id": "hn-1797326029980-54",
-      "title": "Show HN: Browser-local bulk product photo resizer (700 images, zero upload)",
-      "url": "https://zenvasko.ai/tools/product-photos/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-15T07:58:43.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 1,
-        "comments": 0
-      },
-      "rawTextSnippet": "Show HN: Browser-local bulk product photo resizer (700 images, zero upload)",
-      "hnMeta": {
-        "points": 1,
-        "comments": 0,
-        "hnUrl": "https://news.ycombinator.com/item?id=50902137"
-      },
-      "score": 59,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "AI Tools & Products"
-    }
-  ],
-  "redditSignals": [],
-  "research": [
-    {
-      "id": "arxiv-1797326029886-37",
-      "title": "ActiveTool Discovery and Retrieval for LLM Agents: From Relevance toExecution",
-      "url": "https://arxiv.org/abs/2612.22756v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-14T17:31:57.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "LLM agents discover tools in large catalogs such as Model Context Protocol (MCP) servers and Agent Skills, where the capabilities needed for execution may be semantically distant from the task description. We study active tool discovery as an acquisition-control problem, separating which capability …",
-      "arxivMeta": {
-        "authors": "Mohammad Asadolahi, Amirfarhad Farhadi, Azadeh Zamanifar, Touraj BaniRostam, Samira Talebi",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 55,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "Large Language Models"
-    },
-    {
-      "id": "arxiv-1797326029886-39",
-      "title": "Explainable Federated Model for Carbon Emission Monitoring and Policy Support",
-      "url": "https://arxiv.org/abs/2612.22748v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-14T17:29:51.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "Carbon emission is a common by-product of today intensive developments in multiple sectors that utilize natural resources. Undoubtedly, the unchecked emissions from direct and indirect sources significantly contribute to global warming and climate change. Therefore, regular monitoring and assessment…",
-      "arxivMeta": {
-        "authors": "Aleakhya Pandetia, Pranav M. Pawar, Mithun Mukherjeea, Raja Muthalagu",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 55,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "AI Safety & Regulation"
-    },
-    {
-      "id": "arxiv-1797326029883-10",
-      "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
-      "url": "https://arxiv.org/abs/2612.22959v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-14T18:59:36.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "Agentic robots have rapidly gained traction in robot manipulation. An LLM agent perceives the scene through tools and controls the arm with analytic primitives, often with a frozen vision-language-action model (VLA) as one more primitive. Such systems are robust where end-to-end policies are not. Ho…",
-      "arxivMeta": {
-        "authors": "Wenrui Bao, Anh Dao, Chetan Choudhary, Huanrui Yang, Di Wu, Yuzhang Shang",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 52,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "AI Agents & Automation"
-    },
-    {
-      "id": "arxiv-1797326029883-11",
-      "title": "Silent Completion: What Language Models Do with Unstated Physical Premises",
-      "url": "https://arxiv.org/abs/2612.22952v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-14T18:59:13.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "Physics problems often leave standard idealisations unstated, such as a frictionless ramp or a uniform rod, and a solver can match the reference key simply by filling in the usual convention. Final-answer grading cannot see that choice. We study this silent completion across four frontier language m…",
-      "arxivMeta": {
-        "authors": "Arkan Kautsar, Shibo Jin",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 52,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "Large Language Models"
-    },
-    {
-      "id": "arxiv-1797326029884-12",
-      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-      "url": "https://arxiv.org/abs/2612.22951v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-14T18:59:05.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models generate realistic detail but keep no explicit world state…",
-      "arxivMeta": {
-        "authors": "Canyu Zhao, Xunzhi Xiang, Zhu Yu, Wenbo Hu, Kunhao Liu, Hao Chen, Mingyu Liu, Weijie Wang, Hua Geng, Duochao Shi, Liyang Li, Ying Shan, Chunhua Shen",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 52,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "AI Agents & Automation"
-    }
-  ],
-  "funding": [
-    {
-      "id": "hn-1797326036658-130",
-      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
-      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-15T07:26:51.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 4,
-        "comments": 5
-      },
-      "rawTextSnippet": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
-      "hnMeta": {
-        "points": 4,
-        "comments": 5,
-        "hnUrl": "https://news.ycombinator.com/item?id=50901955"
+        "points": 7,
+        "comments": 6,
+        "hnUrl": "https://news.ycombinator.com/item?id=50914832"
       },
       "score": 64,
       "scoreBreakdown": {
@@ -1288,91 +1129,298 @@
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: TIME's CEO made an investment in AI company Anthropic prior to naming co-founder Dario Amodei \"Person of the Year.\"  \n• Why it matters: This highlights the growing influence of AI leaders and their recognition in mainstream media.  \n• Business opportunity: Companies can explore partnerships with AI firms to leverage emerging technologies and enhance their market presence."
+      "cluster": "Open Source AI"
     },
     {
-      "id": "rss-1797326029670-3",
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-14T10:00:00.000Z",
+      "id": "hn-1797398783761-27",
+      "title": "Jina-Decision-v1: A General Decision Model That Leads on Security",
+      "url": "https://jina.ai/news/jina-decision-v1-a-general-decision-model-that-leads-on-security/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-16T02:31:23.000Z",
       "scoreSignals": {
-        "sourceAuthority": 18
+        "sourceAuthority": 14,
+        "upvotes": 2,
+        "comments": 0
       },
-      "rawTextSnippet": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st…",
+      "rawTextSnippet": "Jina-Decision-v1: A General Decision Model That Leads on Security",
+      "hnMeta": {
+        "points": 2,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=50914039"
+      },
+      "score": 62,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 3
+      },
+      "cluster": "General AI"
+    }
+  ],
+  "redditSignals": [],
+  "research": [
+    {
+      "id": "arxiv-1797398784368-47",
+      "title": "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+      "url": "https://arxiv.org/abs/2612.25039v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-15T18:20:59.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "A memory plugin inside another agent's harness does not own the transcript: the host replays, retries, merges and restarts it. How can such a plugin show that it loses no message and stores no silent copy? Our answer: against a definition of one message occurrence and an audit of its store against t…",
+      "arxivMeta": {
+        "authors": "Andrew Ryan",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 59,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 3
+      },
+      "cluster": "AI Agents & Automation"
+    },
+    {
+      "id": "arxiv-1797398784367-31",
+      "title": "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+      "url": "https://arxiv.org/abs/2612.25148v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-15T18:59:39.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Referring video object segmentation aims to segment and follow the object described by a sentence throughout a video. A tracker must preserve the target's identity through motion, disappearance, and interactions with similar objects, since a mistaken association can persist across many frames. We pr…",
+      "arxivMeta": {
+        "authors": "Ardalan Aryashad, Parsa Razmara, Tina Khezresmaeilzadeh, Sajjad Ghiasvand, Seyedarmin Azizi",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 56,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Agents & Automation"
+    },
+    {
+      "id": "arxiv-1797398784367-32",
+      "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+      "url": "https://arxiv.org/abs/2612.25144v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-15T18:59:02.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Visual reconstruction tools for real2sim recover object shapes, but appearance alone does not uniquely determine interaction physics properties like friction or mass distribution. We introduce PokeBot, a cheap and accessible framework which turns human-driven pokes with force reading and single-phon…",
+      "arxivMeta": {
+        "authors": "Yuze Cai, Zehao Wen, Justin Ely, Tuhin Basu, Yash Jangir, Homanga Bharadhwaj",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 56,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Tools & Products"
+    },
+    {
+      "id": "arxiv-1797398784367-33",
+      "title": "SafeUMM: Safety Alignment of Unified Multimodal Models with Learned Refinement and Utility-Aware Rewards",
+      "url": "https://arxiv.org/abs/2612.25141v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-15T18:58:43.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Unified multimodal models (UMMs) integrate multimodal understanding and image generation within a single model, but improving safety across both capabilities while preserving utility remains challenging. Our analysis shows that directly optimizing both tasks with GRPO and safety rewards improves und…",
+      "arxivMeta": {
+        "authors": "Viet Nguyen, Chi Tran, Anh Nguyen, Vishal M. Patel",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 56,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Safety & Regulation"
+    },
+    {
+      "id": "arxiv-1797398784367-34",
+      "title": "The Case for Machine Cognition",
+      "url": "https://arxiv.org/abs/2612.25135v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-15T18:57:25.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Learnt artificial systems now display capabilities that invite cognitive description (analogy, planning, apparent theory of mind) alongside failures that no human or animal would show. Research on these systems spans machine learning, psychology, neuroscience, linguistics, and philosophy, each with …",
+      "arxivMeta": {
+        "authors": "Adrian de Wynter, Mervat Abassy, Dominika Agnieszka Długosz, Xiangjue Dong, Karolina Drożdż, Anubhav Jangra, Jiseon Kim, Wei Li, Afra Mashhadi, Trung V. Phan, Kunal Samanta, Sunayana Samavedam, Tangming Yuan",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 56,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Research & Benchmarks"
+    }
+  ],
+  "funding": [
+    {
+      "id": "rss-1797398791067-145",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T23:48:41.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 16
+      },
+      "rawTextSnippet": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "score": 61,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 16,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: Allstate acknowledged that a significant tech outage was triggered by AI-driven cyberattacks.  \n• Why it matters: The incident highlights vulnerabilities in cybersecurity, particularly related to AI technologies.  \n• Business opportunity: Companies can invest in advanced cybersecurity solutions to protect against AI-related threats."
+    },
+    {
+      "id": "rss-1797398791067-146",
+      "title": "Goodfire, one of OpenAI&#8217;s safety auditors, raises $200M at $2.1B valuation",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T23:35:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 16
+      },
+      "rawTextSnippet": "Goodfire, launched in 2024, was one of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "score": 61,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 16,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Safety & Regulation",
+      "summary": "• What happened: Goodfire, a safety auditor for OpenAI, raised $200M at a $2.1B valuation.  \n• Why it matters: This funding underscores the growing importance of AI safety and regulation in the tech industry.  \n• Business opportunity: Companies can invest in AI safety solutions to meet regulatory demands and enhance trust in AI technologies."
+    },
+    {
+      "id": "hn-1797398789590-138",
+      "title": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+      "url": "https://www.gadgetreview.com/times-ceo-reportedly-invested-in-anthropic-before-naming-amodei-person-of-the-year-author-received-grant",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-15T07:26:51.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 46,
+        "comments": 11
+      },
+      "rawTextSnippet": "TIME's CEO Invested in Anthropic Before Amodei Named \"Person of the Year\"",
+      "hnMeta": {
+        "points": 46,
+        "comments": 11,
+        "hnUrl": "https://news.ycombinator.com/item?id=50901955"
+      },
       "score": 61,
       "scoreBreakdown": {
         "freshness": 22,
-        "authority": 18,
+        "authority": 14,
+        "engagement": 10,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: TIME's CEO made an investment in AI company Anthropic prior to naming its co-founder, Dario Amodei, \"Person of the Year.\"  \n• Why it matters: This highlights the growing influence of AI leaders in mainstream media and business recognition.  \n• Business opportunity: Companies can explore partnerships or investments in AI firms to leverage the increasing importance of AI in various sectors."
+    },
+    {
+      "id": "rss-1797398791067-152",
+      "title": "Freebuff raises $15M as it bets ads can pay for free AI tools",
+      "url": "https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-15T14:00:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 16
+      },
+      "rawTextSnippet": "The Y Combinator-backed startup says it has 1 million users and a $7.5 million annual run rate.",
+      "score": 59,
+      "scoreBreakdown": {
+        "freshness": 22,
+        "authority": 16,
         "engagement": 0,
         "novelty": 15,
         "businessImpact": 6
       },
-      "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: Doctors are being compensated $500 an hour to develop AI clones for market research.  \n• Why it matters: This approach offers drug companies a cost-effective and efficient alternative to traditional market research methods.  \n• Business opportunity: Startups can capitalize on this trend by creating AI solutions that replicate medical professionals' insights."
+      "cluster": "Funding & Acquisitions"
     },
     {
-      "id": "rss-1797326029670-2",
-      "title": "The Download: AI clones of doctors and not-quite-breakthroughs",
-      "url": "https://www.technologyreview.com/2026/12/14/1152778/the-download-the-download-ai-doctor-clones-not-quite-breakthroughs/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-14T13:10:00.000Z",
+      "id": "arxiv-1797398784368-46",
+      "title": "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs",
+      "url": "https://arxiv.org/abs/2612.25052v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-15T18:29:18.000Z",
       "scoreSignals": {
-        "sourceAuthority": 18
+        "sourceAuthority": 15
       },
-      "rawTextSnippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. Doctors are getting paid $500 an hour to create AI clones of themselves Drug companies pay doctors billions of dollars each year for market research. …",
-      "score": 58,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 18,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
+      "rawTextSnippet": "Purpose - Large language models (LLMs) can tackle math problems, yet evaluating model accuracy alone overlooks any potential stereotypes conveyed through LLMs' textual responses. Here, we investigate the cross-modal stability of some math-related gender biases in synthetic personas generated by 14 L…",
+      "arxivMeta": {
+        "authors": "Luisa Porzio, Ali Aghazadeh Ardebili, Francesco Gariboldi, Anthony Tricarico, Massimo Stella",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
       },
-      "cluster": "Research & Benchmarks",
-      "summary": "• What happened: Doctors are being compensated to develop AI clones of themselves for market research.  \n• Why it matters: This trend highlights the intersection of AI technology and healthcare, potentially transforming medical practices.  \n• Business opportunity: There is potential for startups to innovate in AI-driven healthcare solutions and personalized medicine."
-    },
-    {
-      "id": "rss-1797326036993-146",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-14T20:41:52.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 16
-      },
-      "rawTextSnippet": "Perplexity's pivot to enterprise AI is working.",
       "score": 56,
       "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 16,
+        "freshness": 26,
+        "authority": 15,
         "engagement": 0,
         "novelty": 15,
-        "businessImpact": 3
+        "businessImpact": 0
       },
-      "cluster": "AI in Enterprise"
-    },
-    {
-      "id": "rss-1797326036993-149",
-      "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
-      "url": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 16
-      },
-      "rawTextSnippet": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
-      "score": 56,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 16,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "AI Hardware & Chips"
+      "cluster": "Large Language Models"
     }
   ],
-  "dailyBrief": "In today's AI landscape, the launch of Gemini Agent has sparked discussions on its potential to revolutionize user interaction across platforms, emphasizing the need for businesses to adapt quickly to these advancements. Meanwhile, Epic Games' COO has suggested that creating a game akin to GTA 6 using AI is increasingly feasible, indicating a shift in the gaming industry that could lower production costs and timeframes. In a notable investment move, TIME's CEO backed Anthropic prior to the recognition of co-founder Dario Amodei as \"Person of the Year,\" highlighting the growing importance of ethical AI development. Additionally, research indicates that while AI has enabled robots to think more effectively, there remains a critical gap in their physical movement capabilities, suggesting opportunities for innovation in robotics that could enhance operational efficiencies across various sectors."
+  "dailyBrief": "Today, the call for Congress to safeguard open-source and open-weight AI technologies highlights the growing concern over innovation and competition in the sector, as businesses increasingly rely on these tools for efficiency. Meanwhile, the release of OpenPilot 1.0 signals advancements in autonomous driving technology, potentially reshaping transportation and logistics industries. Additionally, the emergence of AI attack tools is forcing companies to confront their technical debt, emphasizing the need for robust cybersecurity measures. In data management, researchers have unveiled a significantly faster lossless compression method utilizing large language models (LLMs), which could revolutionize data storage and transmission costs. Finally, the introduction of the Gemini Agent showcases the ongoing evolution of AI capabilities, further driving investment and strategic planning across various sectors."
 }
