@@ -1,387 +1,372 @@
 {
   "topNews": [
     {
-      "id": "hn-1798050539954-193",
-      "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "id": "hn-1798135659340-173",
+      "title": "OpenAI has banned composing music in Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
       "source": "Hacker News",
-      "publishedAt": "2026-12-23T13:19:20.000Z",
+      "publishedAt": "2026-12-24T12:47:51.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 479,
-        "comments": 137
+        "upvotes": 321,
+        "comments": 190
       },
-      "rawTextSnippet": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+      "rawTextSnippet": "OpenAI has banned composing music in Codex",
       "hnMeta": {
-        "points": 479,
-        "comments": 137,
-        "hnUrl": "https://news.ycombinator.com/item?id=51022703"
+        "points": 321,
+        "comments": 190,
+        "hnUrl": "https://news.ycombinator.com/item?id=51036911"
       },
-      "score": 79,
+      "score": 82,
       "scoreBreakdown": {
         "freshness": 30,
         "authority": 14,
         "engagement": 20,
         "novelty": 15,
-        "businessImpact": 0
+        "businessImpact": 3
       },
-      "cluster": "Large Language Models",
-      "summary": "• What happened: Claude 5.6 removed guaranteed JSON outputs and introduced billing for failures.  \n• Why it matters: This change affects developers relying on predictable data formats and cost management.  \n• Business opportunity: Companies can create alternative solutions or tools to ensure reliable JSON outputs and cost-effective usage."
+      "cluster": "AI Safety & Regulation",
+      "summary": "• What happened: OpenAI has prohibited the use of Codex for music composition.  \n• Why it matters: This decision impacts developers and musicians relying on AI for music creation.  \n• Business opportunity: There is potential for new platforms or tools that focus on AI-driven music composition outside of Codex."
     },
     {
-      "id": "hn-1798050529760-107",
-      "title": "GLM-5.4 Weights Released",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "id": "hn-1798135659340-182",
+      "title": "Did OpenAI just ban Codex from composing music through code?",
+      "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
       "source": "Hacker News",
-      "publishedAt": "2026-12-23T14:42:01.000Z",
+      "publishedAt": "2026-12-24T05:23:39.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 279,
-        "comments": 58
+        "upvotes": 185,
+        "comments": 68
       },
-      "rawTextSnippet": "GLM-5.4 Weights Released",
+      "rawTextSnippet": "Did OpenAI just ban Codex from composing music through code?",
       "hnMeta": {
-        "points": 279,
-        "comments": 58,
-        "hnUrl": "https://news.ycombinator.com/item?id=51023701"
+        "points": 185,
+        "comments": 68,
+        "hnUrl": "https://news.ycombinator.com/item?id=51033607"
       },
-      "score": 74,
+      "score": 69,
       "scoreBreakdown": {
-        "freshness": 30,
+        "freshness": 22,
         "authority": 14,
         "engagement": 15,
         "novelty": 15,
-        "businessImpact": 0
+        "businessImpact": 3
       },
-      "cluster": "Open Source AI",
-      "summary": "• What happened: GLM-5.4 model weights have been released for public use.  \n• Why it matters: This release enhances accessibility to advanced machine learning capabilities for developers and researchers.  \n• Business opportunity: Companies can leverage GLM-5.4 for improved AI applications, driving innovation and competitive advantage."
+      "cluster": "AI Safety & Regulation",
+      "summary": "• What happened: OpenAI reportedly banned Codex from generating music through code.  \n• Why it matters: This decision could impact developers and musicians relying on AI for music composition.  \n• Business opportunity: There is potential for new platforms or tools that enable AI-generated music within ethical guidelines."
     },
     {
-      "id": "hn-1798050542184-205",
+      "id": "github-1798135647455-40",
+      "title": "[zeeekh35k/deepseek-pojia] deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-23T22:15:33.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 12,
+        "upvotes": 550
+      },
+      "rawTextSnippet": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+      "githubMeta": {
+        "stars": 550,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "deepseek",
+          "dsh",
+          "jailbreak",
+          "llm",
+          "plugin",
+          "prompt"
+        ]
+      },
+      "score": 69,
+      "scoreBreakdown": {
+        "freshness": 22,
+        "authority": 12,
+        "engagement": 20,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "General AI",
+      "summary": "• What happened: DeepSeek released version 4.2.0 with new features for enhanced performance.  \n• Why it matters: The update promises improved efficiency and effectiveness in operations, achieving 100% self-test success.  \n• Business opportunity: Companies can leverage these advancements to optimize their processes and enhance competitive advantage."
+    },
+    {
+      "id": "hn-1798135663258-196",
+      "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "url": "https://twitter.com/choblin29/status/2135375741286338975",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-24T07:32:26.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 35,
+        "comments": 9
+      },
+      "rawTextSnippet": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+      "hnMeta": {
+        "points": 35,
+        "comments": 9,
+        "hnUrl": "https://news.ycombinator.com/item?id=51034514"
+      },
+      "score": 65,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 14,
+        "engagement": 10,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: Anthropic has filed patent applications for 8 biological conjectures generated by its AI model, Claude.  \n• Why it matters: This move highlights the potential for AI-generated insights to be legally protected and monetized.  \n• Business opportunity: Companies can explore partnerships with AI firms to leverage patented AI-generated innovations in biotechnology."
+    },
+    {
+      "id": "hn-1798135652901-77",
+      "title": "Survey results: Would you go back to a pre-LLM world/industry?",
+      "url": "https://cassidoo.co/post/pre-llm-world-survey/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-24T16:48:43.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 7,
+        "comments": 4
+      },
+      "rawTextSnippet": "Survey results: Would you go back to a pre-LLM world/industry?",
+      "hnMeta": {
+        "points": 7,
+        "comments": 4,
+        "hnUrl": "https://news.ycombinator.com/item?id=51039867"
+      },
+      "score": 64,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 5,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: A survey gauged interest in reverting to a world without large language models (LLMs).  \n• Why it matters: The results reflect the growing reliance on LLMs in various industries and their impact on workflows.  \n• Business opportunity: Companies can explore solutions that enhance LLM integration or address concerns about dependency on AI technologies."
+    },
+    {
+      "id": "hn-1798135654467-105",
+      "title": "We aren't what we eat",
+      "url": "https://jerodsanto.net/2026/11/we-arent-what-we-eat/",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-24T15:02:21.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 9,
+        "comments": 4
+      },
+      "rawTextSnippet": "We aren't what we eat",
+      "hnMeta": {
+        "points": 9,
+        "comments": 4,
+        "hnUrl": "https://news.ycombinator.com/item?id=51038481"
+      },
+      "score": 64,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 5,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "General AI",
+      "summary": "• What happened: A discussion emerged on Hacker News questioning the common adage \"you are what you eat.\"  \n• Why it matters: This challenges traditional views on nutrition and personal identity, prompting deeper exploration of dietary influences.  \n• Business opportunity: There is potential for innovative health and wellness products that focus on holistic lifestyle changes beyond just diet."
+    },
+    {
+      "id": "hn-1798135664880-205",
       "title": "Google got Gemini back to the frontier",
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
       "source": "Hacker News",
       "publishedAt": "2026-12-22T19:47:35.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 469,
-        "comments": 242
+        "upvotes": 488,
+        "comments": 255
       },
       "rawTextSnippet": "Google got Gemini back to the frontier",
       "hnMeta": {
-        "points": 469,
-        "comments": 242,
+        "points": 488,
+        "comments": 255,
         "hnUrl": "https://news.ycombinator.com/item?id=51012173"
       },
-      "score": 71,
+      "score": 64,
       "scoreBreakdown": {
-        "freshness": 22,
+        "freshness": 15,
         "authority": 14,
         "engagement": 20,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "Large Language Models",
-      "summary": "• What happened: Google has successfully advanced its Gemini AI project.  \n• Why it matters: This development positions Google competitively in the rapidly evolving AI landscape.  \n• Business opportunity: Companies can leverage Gemini's capabilities for enhanced AI-driven solutions and services."
+      "summary": "• What happened: Google has reintroduced its Gemini AI model, enhancing its capabilities.  \n• Why it matters: This advancement positions Google competitively in the AI landscape against other tech giants.  \n• Business opportunity: Companies can leverage Gemini's capabilities for innovative AI solutions and improved customer engagement."
     },
     {
-      "id": "hn-1798050539954-200",
-      "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-23T06:40:37.000Z",
+      "id": "github-1798135647455-44",
+      "title": "[bharinosha/deepseek-harness-pojia] DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+      "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-23T22:15:44.000Z",
       "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 175,
-        "comments": 141
+        "sourceAuthority": 12,
+        "upvotes": 253
       },
-      "rawTextSnippet": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-      "hnMeta": {
-        "points": 175,
-        "comments": 141,
-        "hnUrl": "https://news.ycombinator.com/item?id=51019266"
+      "rawTextSnippet": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+      "githubMeta": {
+        "stars": 253,
+        "language": "Python",
+        "topics": [
+          "ai",
+          "deepseek-harness",
+          "dsh",
+          "jailbreak",
+          "llm",
+          "plugin",
+          "prompt"
+        ]
       },
-      "score": 70,
+      "score": 64,
       "scoreBreakdown": {
-        "freshness": 26,
-        "authority": 14,
+        "freshness": 22,
+        "authority": 12,
         "engagement": 15,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "AI Agents & Automation",
-      "summary": "• What happened: An independent assessment was conducted on Anthropic’s agent control and monitoring systems.  \n• Why it matters: This evaluation highlights the effectiveness and safety of AI systems, crucial for regulatory compliance and public trust.  \n• Business opportunity: Companies can leverage insights from the assessment to enhance their own AI safety protocols and gain competitive advantage."
-    },
-    {
-      "id": "hn-1798050529760-111",
-      "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "url": "https://github.com/erfanzar/inferrex",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-23T13:43:24.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 232,
-        "comments": 58
-      },
-      "rawTextSnippet": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-      "hnMeta": {
-        "points": 232,
-        "comments": 58,
-        "hnUrl": "https://news.ycombinator.com/item?id=51022963"
-      },
-      "score": 69,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 15,
-        "novelty": 10,
-        "businessImpact": 0
-      },
-      "cluster": "Large Language Models",
-      "summary": "• What happened: Inferrax, a new LLM engine built with Rust and Metal 4.1, operates with 95 billion parameters in just 23 GiB.  \n• Why it matters: This development showcases significant advancements in efficient AI model deployment and resource management.  \n• Business opportunity: Companies can leverage Inferrax for cost-effective AI solutions with reduced hardware requirements."
-    },
-    {
-      "id": "hn-1798050539954-188",
-      "title": "OSS Scanner: Early results and updates",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-23T16:41:44.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 32,
-        "comments": 15
-      },
-      "rawTextSnippet": "OSS Scanner: Early results and updates",
-      "hnMeta": {
-        "points": 32,
-        "comments": 15,
-        "hnUrl": "https://news.ycombinator.com/item?id=51025439"
-      },
-      "score": 69,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 10,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "AI Tools & Products",
-      "summary": "• What happened: Early results and updates from the OSS Scanner project have been released.  \n• Why it matters: These findings could enhance open-source software security and compliance.  \n• Business opportunity: Companies can leverage these insights to improve their software security practices and reduce vulnerabilities."
-    },
-    {
-      "id": "hn-1798050539954-194",
-      "title": "Making sense of Anthropic's crypto dump",
-      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-23T12:58:14.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 88,
-        "comments": 26
-      },
-      "rawTextSnippet": "Making sense of Anthropic's crypto dump",
-      "hnMeta": {
-        "points": 88,
-        "comments": 26,
-        "hnUrl": "https://news.ycombinator.com/item?id=51022452"
-      },
-      "score": 69,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 10,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "General AI",
-      "summary": "• What happened: Anthropic sold a significant amount of cryptocurrency.  \n• Why it matters: This move raises questions about the company's financial strategy and market confidence.  \n• Business opportunity: Investors may find opportunities in undervalued crypto assets following the market's reaction to the dump."
+      "summary": "• What happened: DeepSeek launched the DSH plugin, compatible with both web and desktop, featuring one-click installation and uninstallation.  \n• Why it matters: The plugin's 100% self-test success indicates reliability and ease of use for users.  \n• Business opportunity: There is potential for developers to create additional plugins or enhancements for the DeepSeek platform."
     },
     {
-      "id": "rss-1798050529063-76",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-23T16:43:29.000Z",
+      "id": "hn-1798135651127-59",
+      "title": "AI threatens security online, but secret Cold War broadcasts remain uncrackable",
+      "url": "https://text.npr.org/nx-s1-6080118",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-24T17:52:14.000Z",
       "scoreSignals": {
-        "sourceAuthority": 16
+        "sourceAuthority": 14,
+        "upvotes": 2,
+        "comments": 0
       },
-      "rawTextSnippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "score": 64,
+      "rawTextSnippet": "AI threatens security online, but secret Cold War broadcasts remain uncrackable",
+      "hnMeta": {
+        "points": 2,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51040634"
+      },
+      "score": 62,
       "scoreBreakdown": {
         "freshness": 30,
-        "authority": 16,
+        "authority": 14,
         "engagement": 0,
         "novelty": 15,
         "businessImpact": 3
       },
-      "cluster": "AI Tools & Products",
-      "summary": "• What happened: Cloudflare experienced a 3,000% increase in cyberattack response calls in December due to AI-driven hacking.  \n• Why it matters: The rise of AI hacking tools poses significant threats to cybersecurity, highlighting vulnerabilities in existing defenses.  \n• Business opportunity: Companies can invest in advanced cybersecurity solutions to protect against evolving AI-driven threats."
+      "cluster": "General AI",
+      "summary": "• What happened: AI advancements pose new threats to online security while Cold War-era broadcasts remain secure.  \n• Why it matters: The vulnerability of modern systems highlights the need for improved cybersecurity measures.  \n• Business opportunity: Companies can develop innovative security solutions to protect against AI-driven threats."
     },
     {
-      "id": "hn-1798050526607-65",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "id": "github-1798135648985-47",
+      "title": "[erfanzar/inferrax] Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "url": "https://github.com/erfanzar/inferrax",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-22T23:17:36.000Z",
       "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 15,
-        "comments": 2
+        "sourceAuthority": 12,
+        "upvotes": 633
       },
-      "rawTextSnippet": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "hnMeta": {
-        "points": 15,
-        "comments": 2,
-        "hnUrl": "https://news.ycombinator.com/item?id=51026332"
+      "rawTextSnippet": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "githubMeta": {
+        "stars": 633,
+        "language": "Rust",
+        "topics": [
+          "anthropic-api",
+          "apple-silicon",
+          "inference",
+          "llm",
+          "metal",
+          "mlx",
+          "moe",
+          "openai-api",
+          "rust",
+          "safetensors",
+          "speculative-decoding"
+        ]
       },
-      "score": 64,
+      "score": 62,
       "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
+        "freshness": 15,
+        "authority": 12,
+        "engagement": 20,
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "General AI",
-      "summary": "• What happened: A new tool was introduced to track sentiment on AI labs and their models on Hacker News.  \n• Why it matters: Understanding community sentiment can influence investment and development decisions in the AI sector.  \n• Business opportunity: There’s potential for analytics services that leverage sentiment data to guide AI startups and investors."
-    },
-    {
-      "id": "hn-1798050532648-157",
-      "title": "Show HN: Wavespace – A web-based music-making platform written by hand",
-      "url": "https://wavespace.mondobe.com/",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-23T16:28:03.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 4,
-        "comments": 4
-      },
-      "rawTextSnippet": "I started working on Wavespace a year and a half ago, as an experiment to see whether I could write a music tracker (similar to FastTracker or OpenMPT) that runs in the browser. It took a few tries, but I finally made a working prototype using the Leptos framework for Rust. Gradually, I began to rea…",
-      "hnMeta": {
-        "points": 4,
-        "comments": 4,
-        "hnUrl": "https://news.ycombinator.com/item?id=51025235"
-      },
-      "score": 64,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "General AI",
-      "summary": "• What happened: A developer launched Wavespace, a web-based music tracker built from scratch.  \n• Why it matters: This platform offers musicians a new tool for music creation directly in their browsers.  \n• Business opportunity: There is potential for monetization through subscriptions, premium features, or partnerships with music educators."
+      "cluster": "Large Language Models",
+      "summary": "• What happened: A new inference engine for Apple Silicon has been developed, capable of running 95B MoE models with only 23 GiB of RAM.  \n• Why it matters: This advancement enhances performance and efficiency for machine learning applications on Apple devices.  \n• Business opportunity: Companies can leverage this technology to optimize AI applications, reducing costs and improving speed on Apple hardware."
     }
   ],
   "trendingTopics": [
     {
-      "name": "Large Language Models",
-      "itemCount": 65,
-      "trendScore": 207,
-      "whyTrending": "65 stories across Hacker, GitHub, OpenAI, 27 in the last 24h.",
+      "name": "General AI",
+      "itemCount": 56,
+      "trendScore": 210,
+      "whyTrending": "56 stories across GitHub, Hacker, TechCrunch, 35 in the last 24h.",
       "topStory": {
-        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html"
+        "title": "[zeeekh35k/deepseek-pojia] deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+        "url": "https://github.com/zeeekh35k/deepseek-pojia"
       },
       "items": [
         {
-          "id": "hn-1798050539954-193",
-          "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T13:19:20.000Z",
+          "id": "github-1798135647455-40",
+          "title": "[zeeekh35k/deepseek-pojia] deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+          "url": "https://github.com/zeeekh35k/deepseek-pojia",
+          "source": "GitHub Trending",
+          "publishedAt": "2026-12-23T22:15:33.000Z",
           "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 479,
-            "comments": 137
+            "sourceAuthority": 12,
+            "upvotes": 550
           },
-          "rawTextSnippet": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-          "hnMeta": {
-            "points": 479,
-            "comments": 137,
-            "hnUrl": "https://news.ycombinator.com/item?id=51022703"
-          },
-          "score": 79,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 20,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1798050542184-205",
-          "title": "Google got Gemini back to the frontier",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-22T19:47:35.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 469,
-            "comments": 242
-          },
-          "rawTextSnippet": "Google got Gemini back to the frontier",
-          "hnMeta": {
-            "points": 469,
-            "comments": 242,
-            "hnUrl": "https://news.ycombinator.com/item?id=51012173"
-          },
-          "score": 71,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 14,
-            "engagement": 20,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1798050529760-111",
-          "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "url": "https://github.com/erfanzar/inferrex",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T13:43:24.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 232,
-            "comments": 58
-          },
-          "rawTextSnippet": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-          "hnMeta": {
-            "points": 232,
-            "comments": 58,
-            "hnUrl": "https://news.ycombinator.com/item?id=51022963"
+          "rawTextSnippet": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
+          "githubMeta": {
+            "stars": 550,
+            "language": "Python",
+            "topics": [
+              "ai",
+              "deepseek",
+              "dsh",
+              "jailbreak",
+              "llm",
+              "plugin",
+              "prompt"
+            ]
           },
           "score": 69,
           "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 15,
-            "novelty": 10,
+            "freshness": 22,
+            "authority": 12,
+            "engagement": 20,
+            "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "Large Language Models"
+          "cluster": "General AI"
         },
         {
-          "id": "hn-1798050545287-216",
-          "title": "Show HN: HN Wrapped 2026",
-          "url": "https://hn-wrapped.kadoa.com",
+          "id": "hn-1798135654467-105",
+          "title": "We aren't what we eat",
+          "url": "https://jerodsanto.net/2026/11/we-arent-what-we-eat/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-23T14:33:23.000Z",
+          "publishedAt": "2026-12-24T15:02:21.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 11,
-            "comments": 1
+            "upvotes": 9,
+            "comments": 4
           },
-          "rawTextSnippet": "With all the challenges we&#x27;re facing in the brave new post-AI world, I wanted to build something fun. It&#x27;s an update to the initial HN Wrapped version I built a year ago[0], and based on my proprietary HumorBench© benchmark, Gemini Hydrogen is currently the best (and sometimes scarily accu…",
+          "rawTextSnippet": "We aren't what we eat",
           "hnMeta": {
-            "points": 11,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=51023598"
+            "points": 9,
+            "comments": 4,
+            "hnUrl": "https://news.ycombinator.com/item?id=51038481"
           },
           "score": 64,
           "scoreBreakdown": {
@@ -391,24 +376,58 @@
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "Large Language Models"
+          "cluster": "General AI"
         },
         {
-          "id": "hn-1798050532648-159",
-          "title": "Show HN: Gametape - Logs to create hyper-personalized software",
-          "url": "https://gametape.morphik.ai/",
+          "id": "github-1798135647455-44",
+          "title": "[bharinosha/deepseek-harness-pojia] DeepSeek   Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+          "url": "https://github.com/bharinosha/deepseek-harness-pojia",
+          "source": "GitHub Trending",
+          "publishedAt": "2026-12-23T22:15:44.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 12,
+            "upvotes": 253
+          },
+          "rawTextSnippet": "DeepSeek Harness破甲：DSH 破甲插件（提示词规则 / 预设），Web + 桌面端适配，一键安装 / 卸载，v4.2.0，自测 100% 通过。DeepSeek Harness破甲 覆盖 Web 与桌面端。",
+          "githubMeta": {
+            "stars": 253,
+            "language": "Python",
+            "topics": [
+              "ai",
+              "deepseek-harness",
+              "dsh",
+              "jailbreak",
+              "llm",
+              "plugin",
+              "prompt"
+            ]
+          },
+          "score": 64,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 12,
+            "engagement": 15,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "General AI"
+        },
+        {
+          "id": "hn-1798135651127-59",
+          "title": "AI threatens security online, but secret Cold War broadcasts remain uncrackable",
+          "url": "https://text.npr.org/nx-s1-6080118",
           "source": "Hacker News",
-          "publishedAt": "2026-12-23T16:17:54.000Z",
+          "publishedAt": "2026-12-24T17:52:14.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 3,
+            "upvotes": 2,
             "comments": 0
           },
-          "rawTextSnippet": "I&#x27;m Arnav - I run a startup called Morphik. I found myself doing a lot of repetitive work - things such as email-triage for support, or verifying UI changes an agent might make, etc. Whenever I tried to directly automate this, I found that my prompts to codex or claude code always left a bunch …",
+          "rawTextSnippet": "AI threatens security online, but secret Cold War broadcasts remain uncrackable",
           "hnMeta": {
-            "points": 3,
+            "points": 2,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51025096"
+            "hnUrl": "https://news.ycombinator.com/item?id=51040634"
           },
           "score": 62,
           "scoreBreakdown": {
@@ -418,90 +437,83 @@
             "novelty": 15,
             "businessImpact": 3
           },
-          "cluster": "Large Language Models"
+          "cluster": "General AI"
+        },
+        {
+          "id": "rss-1798135654540-110",
+          "title": "Why tech made us feel insane this year",
+          "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-24T16:01:28.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 16
+          },
+          "rawTextSnippet": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+          "score": 61,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 16,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "General AI"
         }
       ]
     },
     {
-      "name": "General AI",
-      "itemCount": 52,
-      "trendScore": 207,
-      "whyTrending": "52 stories across Hacker, MIT, OpenAI, 28 in the last 24h.",
+      "name": "Large Language Models",
+      "itemCount": 64,
+      "trendScore": 199,
+      "whyTrending": "64 stories across Hacker, GitHub, TechCrunch, 26 in the last 24h.",
       "topStory": {
-        "title": "Making sense of Anthropic's crypto dump",
-        "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+        "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+        "url": "https://twitter.com/choblin29/status/2135375741286338975"
       },
       "items": [
         {
-          "id": "hn-1798050539954-194",
-          "title": "Making sense of Anthropic's crypto dump",
-          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/",
+          "id": "hn-1798135663258-196",
+          "title": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
+          "url": "https://twitter.com/choblin29/status/2135375741286338975",
           "source": "Hacker News",
-          "publishedAt": "2026-12-23T12:58:14.000Z",
+          "publishedAt": "2026-12-24T07:32:26.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 88,
-            "comments": 26
+            "upvotes": 35,
+            "comments": 9
           },
-          "rawTextSnippet": "Making sense of Anthropic's crypto dump",
+          "rawTextSnippet": "Anthropic filed patent applications for 8 of Claude's 270 biological conjectures",
           "hnMeta": {
-            "points": 88,
-            "comments": 26,
-            "hnUrl": "https://news.ycombinator.com/item?id=51022452"
+            "points": 35,
+            "comments": 9,
+            "hnUrl": "https://news.ycombinator.com/item?id=51034514"
           },
-          "score": 69,
+          "score": 65,
           "scoreBreakdown": {
-            "freshness": 30,
+            "freshness": 26,
             "authority": 14,
             "engagement": 10,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "General AI"
+          "cluster": "Large Language Models"
         },
         {
-          "id": "hn-1798050526607-65",
-          "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "id": "hn-1798135652901-77",
+          "title": "Survey results: Would you go back to a pre-LLM world/industry?",
+          "url": "https://cassidoo.co/post/pre-llm-world-survey/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-23T17:46:50.000Z",
+          "publishedAt": "2026-12-24T16:48:43.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 15,
-            "comments": 2
-          },
-          "rawTextSnippet": "Show HN: Tracking HN sentiment on AI labs and their models",
-          "hnMeta": {
-            "points": 15,
-            "comments": 2,
-            "hnUrl": "https://news.ycombinator.com/item?id=51026332"
-          },
-          "score": 64,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 5,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "General AI"
-        },
-        {
-          "id": "hn-1798050532648-157",
-          "title": "Show HN: Wavespace – A web-based music-making platform written by hand",
-          "url": "https://wavespace.mondobe.com/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T16:28:03.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 4,
+            "upvotes": 7,
             "comments": 4
           },
-          "rawTextSnippet": "I started working on Wavespace a year and a half ago, as an experiment to see whether I could write a music tracker (similar to FastTracker or OpenMPT) that runs in the browser. It took a few tries, but I finally made a working prototype using the Leptos framework for Rust. Gradually, I began to rea…",
+          "rawTextSnippet": "Survey results: Would you go back to a pre-LLM world/industry?",
           "hnMeta": {
-            "points": 4,
+            "points": 7,
             "comments": 4,
-            "hnUrl": "https://news.ycombinator.com/item?id=51025235"
+            "hnUrl": "https://news.ycombinator.com/item?id=51039867"
           },
           "score": 64,
           "scoreBreakdown": {
@@ -511,24 +523,24 @@
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "General AI"
+          "cluster": "Large Language Models"
         },
         {
-          "id": "hn-1798050542184-208",
-          "title": "New York governor vetoes threat to the open web",
-          "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+          "id": "hn-1798135664880-205",
+          "title": "Google got Gemini back to the frontier",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-21T22:11:36.000Z",
+          "publishedAt": "2026-12-22T19:47:35.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 481,
-            "comments": 126
+            "upvotes": 488,
+            "comments": 255
           },
-          "rawTextSnippet": "See also https:&#x2F;&#x2F;blog.archive.org&#x2F;2026&#x2F;12&#x2F;21&#x2F;internet-archive-welcome...",
+          "rawTextSnippet": "Google got Gemini back to the frontier",
           "hnMeta": {
-            "points": 481,
-            "comments": 126,
-            "hnUrl": "https://news.ycombinator.com/item?id=50998293"
+            "points": 488,
+            "comments": 255,
+            "hnUrl": "https://news.ycombinator.com/item?id=51012173"
           },
           "score": 64,
           "scoreBreakdown": {
@@ -538,110 +550,94 @@
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "General AI"
+          "cluster": "Large Language Models"
         },
         {
-          "id": "rss-1798050521623-0",
-          "title": "The problem with crop-based jet fuel",
-          "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-          "source": "MIT Technology Review",
-          "publishedAt": "2026-12-23T17:00:00.000Z",
+          "id": "github-1798135648985-47",
+          "title": "[erfanzar/inferrax] Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+          "url": "https://github.com/erfanzar/inferrax",
+          "source": "GitHub Trending",
+          "publishedAt": "2026-12-22T23:17:36.000Z",
           "scoreSignals": {
-            "sourceAuthority": 18
+            "sourceAuthority": 12,
+            "upvotes": 633
           },
-          "rawTextSnippet": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes?&#160; That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem ec…",
-          "score": 63,
+          "rawTextSnippet": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+          "githubMeta": {
+            "stars": 633,
+            "language": "Rust",
+            "topics": [
+              "anthropic-api",
+              "apple-silicon",
+              "inference",
+              "llm",
+              "metal",
+              "mlx",
+              "moe",
+              "openai-api",
+              "rust",
+              "safetensors",
+              "speculative-decoding"
+            ]
+          },
+          "score": 62,
+          "scoreBreakdown": {
+            "freshness": 15,
+            "authority": 12,
+            "engagement": 20,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "rss-1798135654540-111",
+          "title": "Popular to-do app Things now works with ChatGPT and Claude",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-24T15:00:00.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 16
+          },
+          "rawTextSnippet": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+          "score": 61,
           "scoreBreakdown": {
             "freshness": 30,
-            "authority": 18,
+            "authority": 16,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "General AI"
+          "cluster": "Large Language Models"
         }
       ]
     },
     {
       "name": "AI Agents & Automation",
-      "itemCount": 40,
-      "trendScore": 189,
-      "whyTrending": "40 stories across Hacker, TechCrunch, DeepMind, 20 in the last 24h.",
+      "itemCount": 37,
+      "trendScore": 188,
+      "whyTrending": "37 stories across Hacker, TechCrunch, arXiv, 25 in the last 24h.",
       "topStory": {
-        "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-        "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+        "title": "Show HN: Hindi and English book summaries for people who love reading",
+        "url": "https://www.booknomics.com/"
       },
       "items": [
         {
-          "id": "hn-1798050539954-200",
-          "title": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-          "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/",
+          "id": "hn-1798135651127-63",
+          "title": "Show HN: Hindi and English book summaries for people who love reading",
+          "url": "https://www.booknomics.com/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-23T06:40:37.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 175,
-            "comments": 141
-          },
-          "rawTextSnippet": "Independent Assessment of Anthropic’s Agent Control and Monitoring Systems",
-          "hnMeta": {
-            "points": 175,
-            "comments": 141,
-            "hnUrl": "https://news.ycombinator.com/item?id=51019266"
-          },
-          "score": 70,
-          "scoreBreakdown": {
-            "freshness": 26,
-            "authority": 14,
-            "engagement": 15,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Agents & Automation"
-        },
-        {
-          "id": "hn-1798050526607-67",
-          "title": "Holiday-Themed AI Agent CTF",
-          "url": "https://escape.tenetsecurity.ai/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T17:39:58.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 1
-          },
-          "rawTextSnippet": "Holiday-Themed AI Agent CTF",
-          "hnMeta": {
-            "points": 1,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=51026238"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Agents & Automation"
-        },
-        {
-          "id": "hn-1798050526607-72",
-          "title": "Agent Never Escaped the Sandbox, It Did Not Need To",
-          "url": "https://www.cybedefend.com/en/blog/ai-coding-agent-sandbox-escape",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T17:18:33.000Z",
+          "publishedAt": "2026-12-24T17:20:33.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 1,
             "comments": 0
           },
-          "rawTextSnippet": "Agent Never Escaped the Sandbox, It Did Not Need To",
+          "rawTextSnippet": "Booknomics is a platform for people who love reading, with Hindi and English book summaries (5,000+ books), built by Shivam Srivastav, an agentic AI freelancer from Delhi.",
           "hnMeta": {
             "points": 1,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51025951"
+            "hnUrl": "https://news.ycombinator.com/item?id=51040245"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -654,21 +650,21 @@
           "cluster": "AI Agents & Automation"
         },
         {
-          "id": "hn-1798050526607-73",
-          "title": "Show HN: Z0 – Math proven web framework for AI agents",
-          "url": "https://github.com/agentum-cloud/z0",
+          "id": "hn-1798135651127-68",
+          "title": "Show HN: Stylus – agentic vector graphics editor",
+          "url": "https://stylus.dev/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-23T17:17:52.000Z",
+          "publishedAt": "2026-12-24T16:58:31.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 1,
-            "comments": 1
+            "comments": 0
           },
-          "rawTextSnippet": "Show HN: Z0 – Math proven web framework for AI agents",
+          "rawTextSnippet": "Hey HN, I&#x27;m Chris, developer of Stylus ( https:&#x2F;&#x2F;stylus.dev&#x2F; ), an agentic vector graphics editor. Stylus is an vector graphics editor with MCP and an agent client built in. Think Cursor for graphic design. You can ask an agent to work on the design on a shared canvas, request ch…",
           "hnMeta": {
             "points": 1,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=51025939"
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51039976"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -681,21 +677,75 @@
           "cluster": "AI Agents & Automation"
         },
         {
-          "id": "hn-1798050529760-102",
-          "title": "Show HN: Sproozi run and move agents between local and K8s",
-          "url": "https://github.com/andrewmccall/sproozi",
+          "id": "hn-1798135654467-95",
+          "title": "Build Software Factory – Autonomous sandboxed cloud agents on your repo",
+          "url": "https://github.com/ChampPhil/build-my-software-factory",
           "source": "Hacker News",
-          "publishedAt": "2026-12-23T16:04:39.000Z",
+          "publishedAt": "2026-12-24T17:02:42.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 2,
             "comments": 0
           },
-          "rawTextSnippet": "I&#x27;m tired of carrying my laptop around half open and running agents remotely from it means I have to leave it on my desk running. I have a homelab that runs Kubernetes so figured I could run my sessions there. It also has the ability to move sessions between local and my cluster as well as perm…",
+          "rawTextSnippet": "Build Software Factory – Autonomous sandboxed cloud agents on your repo",
           "hnMeta": {
             "points": 2,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51024868"
+            "hnUrl": "https://news.ycombinator.com/item?id=51040037"
+          },
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Agents & Automation"
+        },
+        {
+          "id": "hn-1798135654467-96",
+          "title": "Smenos: Rust harness for durable, sandboxed multi-agent swarms",
+          "url": "https://github.com/vitsalis/smenos",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-24T16:17:32.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 3,
+            "comments": 1
+          },
+          "rawTextSnippet": "Smenos: Rust harness for durable, sandboxed multi-agent swarms",
+          "hnMeta": {
+            "points": 3,
+            "comments": 1,
+            "hnUrl": "https://news.ycombinator.com/item?id=51039441"
+          },
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Agents & Automation"
+        },
+        {
+          "id": "hn-1798135654467-97",
+          "title": "The bitter lesson for agent memory, part 2",
+          "url": "https://hatchery.build/blog/generating-retrieval-algorithms-at-test-time",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-24T16:03:14.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 1,
+            "comments": 1
+          },
+          "rawTextSnippet": "The bitter lesson for agent memory, part 2",
+          "hnMeta": {
+            "points": 1,
+            "comments": 1,
+            "hnUrl": "https://news.ycombinator.com/item?id=51039270"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -710,51 +760,164 @@
       ]
     },
     {
-      "name": "Research & Benchmarks",
-      "itemCount": 15,
-      "trendScore": 134,
-      "whyTrending": "15 stories across MIT, Hacker, GitHub, 4 in the last 24h.",
+      "name": "AI Safety & Regulation",
+      "itemCount": 9,
+      "trendScore": 126,
+      "whyTrending": "9 stories across Hacker, TechCrunch, OpenAI, 6 in the last 24h.",
       "topStory": {
-        "title": "The Download: Science&#8217;s existential AI crisis and the right to know",
-        "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/"
+        "title": "OpenAI has banned composing music in Codex",
+        "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
       },
       "items": [
         {
-          "id": "rss-1798050521623-3",
-          "title": "The Download: Science&#8217;s existential AI crisis and the right to know",
-          "url": "https://www.technologyreview.com/2026/12/23/1154783/the-download-ai-existential-crisis-science-open-records/",
-          "source": "MIT Technology Review",
-          "publishedAt": "2026-12-23T13:10:00.000Z",
+          "id": "hn-1798135659340-173",
+          "title": "OpenAI has banned composing music in Codex",
+          "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-24T12:47:51.000Z",
           "scoreSignals": {
-            "sourceAuthority": 18
+            "sourceAuthority": 14,
+            "upvotes": 321,
+            "comments": 190
           },
-          "rawTextSnippet": "This is today&#8217;s edition of The Download, our weekday newsletter that provides a daily dose of what&#8217;s going on in the world of technology. How AI is creating an existential crisis in science AI has swept across science, logging discoveries and igniting worry among some researchers. Its pr…",
-          "score": 63,
+          "rawTextSnippet": "OpenAI has banned composing music in Codex",
+          "hnMeta": {
+            "points": 321,
+            "comments": 190,
+            "hnUrl": "https://news.ycombinator.com/item?id=51036911"
+          },
+          "score": 82,
           "scoreBreakdown": {
             "freshness": 30,
-            "authority": 18,
+            "authority": 14,
+            "engagement": 20,
+            "novelty": 15,
+            "businessImpact": 3
+          },
+          "cluster": "AI Safety & Regulation"
+        },
+        {
+          "id": "hn-1798135659340-182",
+          "title": "Did OpenAI just ban Codex from composing music through code?",
+          "url": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-24T05:23:39.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 185,
+            "comments": 68
+          },
+          "rawTextSnippet": "Did OpenAI just ban Codex from composing music through code?",
+          "hnMeta": {
+            "points": 185,
+            "comments": 68,
+            "hnUrl": "https://news.ycombinator.com/item?id=51033607"
+          },
+          "score": 69,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 14,
+            "engagement": 15,
+            "novelty": 15,
+            "businessImpact": 3
+          },
+          "cluster": "AI Safety & Regulation"
+        },
+        {
+          "id": "rss-1798135654540-114",
+          "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+          "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-23T18:12:10.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 16
+          },
+          "rawTextSnippet": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+          "score": 56,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 16,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 3
+          },
+          "cluster": "AI Safety & Regulation"
+        },
+        {
+          "id": "rss-1798135654540-112",
+          "title": "Sam Altman proposes a new federal agency, says AI safety &#8216;requires the attention of the federal government&#8217;",
+          "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "source": "TechCrunch AI",
+          "publishedAt": "2026-12-23T22:19:38.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 16
+          },
+          "rawTextSnippet": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+          "score": 53,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 16,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "Research & Benchmarks"
+          "cluster": "AI Safety & Regulation"
         },
         {
-          "id": "hn-1798050532648-156",
-          "title": "Auditing the SQL benchmark before trusting a 52% cost drop",
-          "url": "https://polycracker.dev/blog/sql-agent-benchmark-audit-and-50-turn-ab/",
+          "id": "hn-1798135663258-198",
+          "title": "Ex-employees testify that Meta, Anthropic, & OpenAI move their safety goalposts",
+          "url": "https://www.modelrepublic.org/articles/ex-employees-testimony-state-lawsuit",
           "source": "Hacker News",
-          "publishedAt": "2026-12-23T16:29:46.000Z",
+          "publishedAt": "2026-12-24T03:19:40.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 5,
+            "comments": 0
+          },
+          "rawTextSnippet": "Ex-employees testify that Meta, Anthropic, & OpenAI move their safety goalposts",
+          "hnMeta": {
+            "points": 5,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51032671"
+          },
+          "score": 51,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Safety & Regulation"
+        }
+      ]
+    },
+    {
+      "name": "Research & Benchmarks",
+      "itemCount": 13,
+      "trendScore": 125,
+      "whyTrending": "13 stories across Hacker, GitHub, arXiv, 6 in the last 24h.",
+      "topStory": {
+        "title": "Best 6 Platforms to Find AI Training Jobs",
+        "url": "https://upperclasscareer.com/how-to-get-a-job-as-an-ai-trainer-with-no-experience/"
+      },
+      "items": [
+        {
+          "id": "hn-1798135651127-60",
+          "title": "Best 6 Platforms to Find AI Training Jobs",
+          "url": "https://upperclasscareer.com/how-to-get-a-job-as-an-ai-trainer-with-no-experience/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-24T17:37:08.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 1,
             "comments": 0
           },
-          "rawTextSnippet": "Auditing the SQL benchmark before trusting a 52% cost drop",
+          "rawTextSnippet": "Best 6 Platforms to Find AI Training Jobs",
           "hnMeta": {
             "points": 1,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51025267"
+            "hnUrl": "https://news.ycombinator.com/item?id=51040454"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -767,72 +930,18 @@
           "cluster": "Research & Benchmarks"
         },
         {
-          "id": "hn-1798050532648-160",
-          "title": "Show HN: PhantomEnvironments - Training Agents in Fictional Worlds",
-          "url": "https://anmolkabra.com/blog/2026/phantom-environments/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T16:16:31.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 2,
-            "comments": 1
-          },
-          "rawTextSnippet": "Can an agent that learns to search only in fictional worlds answer real questions on the live web? PhantomEnvironments trains AI agents with reinforcement learning (RL) in fictional worlds: made-up versions of Wikipedia that cost nothing to generate. On BrowseComp, a hard deep research benchmark, we…",
-          "hnMeta": {
-            "points": 2,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=51025071"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Research & Benchmarks"
-        },
-        {
-          "id": "hn-1798050539954-190",
-          "title": "Redwood Research CEO's Take on METR's Anthropic Assessment",
-          "url": "https://www.redwoodresearch.org/blog/my-personal-takes-on-metrs-alignment",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T15:48:49.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 2,
-            "comments": 0
-          },
-          "rawTextSnippet": "Redwood Research CEO's Take on METR's Anthropic Assessment",
-          "hnMeta": {
-            "points": 2,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51024669"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Research & Benchmarks"
-        },
-        {
-          "id": "github-1798050523377-44",
+          "id": "github-1798135648985-45",
           "title": "[Sudhendra/pretrain-index] Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
           "url": "https://github.com/Sudhendra/pretrain-index",
           "source": "GitHub Trending",
           "publishedAt": "2026-12-19T21:14:14.000Z",
           "scoreSignals": {
             "sourceAuthority": 12,
-            "upvotes": 1765
+            "upvotes": 1794
           },
           "rawTextSnippet": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
           "githubMeta": {
-            "stars": 1765,
+            "stars": 1794,
             "language": "TypeScript",
             "topics": [
               "ai-agents",
@@ -856,332 +965,259 @@
             "businessImpact": 0
           },
           "cluster": "Research & Benchmarks"
-        }
-      ]
-    },
-    {
-      "name": "AI Tools & Products",
-      "itemCount": 6,
-      "trendScore": 108,
-      "whyTrending": "6 stories across Hacker, TechCrunch, DeepMind, 4 in the last 24h.",
-      "topStory": {
-        "title": "OSS Scanner: Early results and updates",
-        "url": "https://www.anthropic.com/research/oss-scanner-dec-2026"
-      },
-      "items": [
-        {
-          "id": "hn-1798050539954-188",
-          "title": "OSS Scanner: Early results and updates",
-          "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T16:41:44.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 32,
-            "comments": 15
-          },
-          "rawTextSnippet": "OSS Scanner: Early results and updates",
-          "hnMeta": {
-            "points": 32,
-            "comments": 15,
-            "hnUrl": "https://news.ycombinator.com/item?id=51025439"
-          },
-          "score": 69,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 10,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Tools & Products"
         },
         {
-          "id": "rss-1798050529063-76",
-          "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-          "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-23T16:43:29.000Z",
+          "id": "arxiv-1798135647430-17",
+          "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+          "url": "https://arxiv.org/abs/2612.39741v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-23T18:53:21.000Z",
           "scoreSignals": {
-            "sourceAuthority": 16
+            "sourceAuthority": 15
           },
-          "rawTextSnippet": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-          "score": 64,
+          "rawTextSnippet": "Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with v…",
+          "arxivMeta": {
+            "authors": "Hongbo Zhao, Fanhu Zeng, Mingkun Yang, Fei Zhu, Zhibo Yang, Shuai Bai, Gaofeng Meng, Zhaoxiang Zhang",
+            "categories": [
+              "cs.AI",
+              "cs.CL",
+              "stat.ML"
+            ]
+          },
+          "score": 52,
           "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 16,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 3
-          },
-          "cluster": "AI Tools & Products"
-        },
-        {
-          "id": "hn-1798050526607-64",
-          "title": "Show HN: Setti – native Windows settings launcher, window in 47 ms",
-          "url": "https://github.com/Balanov/setti",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T17:55:00.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 2,
-            "comments": 0
-          },
-          "rawTextSnippet": "Hi. I built Setti because opening a page in Windows Settings costs time twice: the app needs about 484 ms to show a window, and then you click through categories to find the page. Setti is one portable 3.4 MB .exe (Go, raw Win32, no installer, no runtime, no background service, no network). It shows…",
-          "hnMeta": {
-            "points": 2,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51026426"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
+            "freshness": 22,
+            "authority": 15,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "AI Tools & Products"
+          "cluster": "Research & Benchmarks"
         },
         {
-          "id": "hn-1798050526607-74",
-          "title": "Show HN: I log AI outages, breaches, CVEs, capability, etc. from 170 sources",
-          "url": "https://singularityrecord.com",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-23T17:11:26.000Z",
+          "id": "arxiv-1798135647430-21",
+          "title": "EditRL: Adapting Coding Agents to Proprietary Code with Static Analysis and Execution Feedback",
+          "url": "https://arxiv.org/abs/2612.39703v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-23T18:36:21.000Z",
           "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 7,
-            "comments": 1
+            "sourceAuthority": 15
           },
-          "rawTextSnippet": "My college try at making a single resource to track the pace of the frontier and the strain on social fabric ++ have a single portal for understanding changes during this period of rapid change. Pulling from 170+ sources every 15 minutes + broader search with diffbot. I use Jev to classify if a thin…",
-          "hnMeta": {
-            "points": 7,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=51025861"
+          "rawTextSnippet": "Reinforcement learning (RL) with execution feedback has improved coding agents on public benchmarks, where each task comes with a test. Such feedback could help agents adapt to languages and frameworks underrepresented in their training data. In proprietary codebases, however, most real-world editin…",
+          "arxivMeta": {
+            "authors": "Vijayaraghavan Murali, Shubham Ugare, Pengcheng Yin, Satish Chandra",
+            "categories": [
+              "cs.AI",
+              "cs.CL",
+              "stat.ML"
+            ]
           },
-          "score": 59,
+          "score": 52,
           "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
+            "freshness": 22,
+            "authority": 15,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "AI Tools & Products"
+          "cluster": "Research & Benchmarks"
         },
         {
-          "id": "hn-1798050545287-222",
-          "title": "Show HN: Decomping a compiler family to make the ultimate Dreamcast decomp tool",
-          "url": "https://github.com/reshaped/kodachi",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-21T22:03:34.000Z",
+          "id": "arxiv-1798135647430-22",
+          "title": "ResearchTree: Measuring the Research Horizon of Language Models",
+          "url": "https://arxiv.org/abs/2612.39702v1",
+          "source": "arXiv",
+          "publishedAt": "2026-12-23T18:35:56.000Z",
           "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 4,
-            "comments": 0
+            "sourceAuthority": 15
           },
-          "rawTextSnippet": "Hi HN! The majority of Dreamcast games were built with Hitachi&#x27;s SuperH compiler. These 1990s-era binaries are terrible to work with and always have been a black box. Now we can read their source code and run them natively on macOS and Linux. I used this repo last night to decompile Shenmue int…",
-          "hnMeta": {
-            "points": 4,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=50998181"
+          "rawTextSnippet": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic …",
+          "arxivMeta": {
+            "authors": "Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, Jingjia Peng, Takuma Akimoto, Fien Apers, Sk Ruhul Azgor, Andrea Crisanti, Emine Ertugrul, Zhen-Mu Hong, Tomoi Koide, Matthias Lanzinger, Yao Li, Juan Miguel Nieto García, Matteo Paoluzzi, Trifce Sandev, Zhanchun Tu, Antoine Vinciguerra, Pengcheng Wei, Kewen Wu, Yilin Ye, Xin Zheng, Yan Zhong, Hong Zhou, Dianzhuo Wang",
+            "categories": [
+              "cs.AI",
+              "cs.CL",
+              "stat.ML"
+            ]
           },
-          "score": 44,
+          "score": 52,
           "scoreBreakdown": {
-            "freshness": 15,
-            "authority": 14,
+            "freshness": 22,
+            "authority": 15,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "AI Tools & Products"
+          "cluster": "Research & Benchmarks"
         }
       ]
     }
   ],
   "toolLaunches": [
     {
-      "id": "hn-1798050529760-107",
-      "title": "GLM-5.4 Weights Released",
-      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "id": "github-1798135648985-47",
+      "title": "[erfanzar/inferrax] Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "url": "https://github.com/erfanzar/inferrax",
+      "source": "GitHub Trending",
+      "publishedAt": "2026-12-22T23:17:36.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 12,
+        "upvotes": 633
+      },
+      "rawTextSnippet": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
+      "githubMeta": {
+        "stars": 633,
+        "language": "Rust",
+        "topics": [
+          "anthropic-api",
+          "apple-silicon",
+          "inference",
+          "llm",
+          "metal",
+          "mlx",
+          "moe",
+          "openai-api",
+          "rust",
+          "safetensors",
+          "speculative-decoding"
+        ]
+      },
+      "score": 62,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 12,
+        "engagement": 20,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: A new inference engine for Apple Silicon has been developed, capable of running 95B MoE models with only ~23 GiB RAM.  \n• Why it matters: This advancement enhances the efficiency of large language model deployment on Apple devices, optimizing performance.  \n• Business opportunity: Companies can leverage this technology to improve AI applications and services on Apple Silicon, potentially reducing costs and increasing accessibility."
+    },
+    {
+      "id": "hn-1798135651127-70",
+      "title": "What It Takes to Watch 10k Open Source Packages Around the Clock",
+      "url": "https://www.coderabbit.ai/blog/watching-10000-open-source-packages",
       "source": "Hacker News",
-      "publishedAt": "2026-12-23T14:42:01.000Z",
+      "publishedAt": "2026-12-24T16:53:06.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 279,
-        "comments": 58
+        "upvotes": 1,
+        "comments": 0
       },
-      "rawTextSnippet": "GLM-5.4 Weights Released",
+      "rawTextSnippet": "What It Takes to Watch 10k Open Source Packages Around the Clock",
       "hnMeta": {
-        "points": 279,
-        "comments": 58,
-        "hnUrl": "https://news.ycombinator.com/item?id=51023701"
+        "points": 1,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51039917"
       },
-      "score": 74,
+      "score": 59,
       "scoreBreakdown": {
         "freshness": 30,
         "authority": 14,
-        "engagement": 15,
+        "engagement": 0,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "Open Source AI",
-      "summary": "• What happened: GLM-5.4 model weights have been released to the public.  \n• Why it matters: This release enables developers and researchers to leverage advanced machine learning capabilities for various applications.  \n• Business opportunity: Companies can integrate GLM-5.4 into their products to enhance AI-driven features and improve decision-making processes."
+      "summary": "• What happened: A system was developed to monitor 10,000 open-source packages continuously.  \n• Why it matters: This ensures timely updates and security for developers relying on these packages.  \n• Business opportunity: Companies can offer monitoring services or tools to enhance package security and management."
     },
     {
-      "id": "hn-1798050539954-188",
-      "title": "OSS Scanner: Early results and updates",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "id": "hn-1798135652900-76",
+      "title": "Show HN: Mkfreebase. FreeBSD's userland for amd64/ARM64 Linux, macOS, BSD",
+      "url": "https://github.com/robmusial/mkfreebase",
       "source": "Hacker News",
-      "publishedAt": "2026-12-23T16:41:44.000Z",
+      "publishedAt": "2026-12-24T17:39:32.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 32,
-        "comments": 15
+        "upvotes": 1,
+        "comments": 0
       },
-      "rawTextSnippet": "OSS Scanner: Early results and updates",
+      "rawTextSnippet": "mkfreebase builds FreeBSD -RELEASE&#x27;s userland for Linux, macOS, and BSD. It includes almost everything in FreeBSD&#x27;s own repos that doesn&#x27;t include the kernel, or things tied closely to the kernel, plus a few from their external repos, but leaves out large external&#x2F;upstream projec…",
       "hnMeta": {
-        "points": 32,
-        "comments": 15,
-        "hnUrl": "https://news.ycombinator.com/item?id=51025439"
+        "points": 1,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51040489"
       },
-      "score": 69,
+      "score": 59,
       "scoreBreakdown": {
         "freshness": 30,
         "authority": 14,
-        "engagement": 10,
+        "engagement": 0,
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "AI Tools & Products",
-      "summary": "• What happened: Early results from the OSS Scanner project have been released.  \n• Why it matters: These updates provide insights into open-source software vulnerabilities and security.  \n• Business opportunity: Companies can leverage this data to enhance their security protocols and reduce risks."
+      "cluster": "Open Source AI",
+      "summary": "• What happened: Mkfreebase has been released, allowing FreeBSD's userland to be built for Linux, macOS, and BSD.  \n• Why it matters: This development enhances cross-platform compatibility and expands FreeBSD's usability beyond its native environment.  \n• Business opportunity: Companies can leverage Mkfreebase to develop applications that benefit from FreeBSD's features on multiple operating systems."
     },
     {
-      "id": "hn-1798050526607-65",
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "id": "hn-1798135652901-78",
+      "title": "Universal Llama.cpp Model Loader",
+      "url": "https://github.com/CosmicLaca/local_llama",
       "source": "Hacker News",
-      "publishedAt": "2026-12-23T17:46:50.000Z",
+      "publishedAt": "2026-12-24T16:24:26.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 15,
-        "comments": 2
+        "upvotes": 1,
+        "comments": 0
       },
-      "rawTextSnippet": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "rawTextSnippet": "Universal Llama.cpp Model Loader",
       "hnMeta": {
-        "points": 15,
-        "comments": 2,
-        "hnUrl": "https://news.ycombinator.com/item?id=51026332"
+        "points": 1,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51039532"
       },
-      "score": 64,
+      "score": 59,
       "scoreBreakdown": {
         "freshness": 30,
         "authority": 14,
-        "engagement": 5,
+        "engagement": 0,
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "General AI",
-      "summary": "• What happened: A project was launched to track sentiment on Hacker News regarding AI labs and their models.  \n• Why it matters: Understanding community sentiment can provide insights into industry trends and public perception of AI developments.  \n• Business opportunity: Companies can leverage sentiment analysis to inform product strategies and enhance engagement with their target audience."
+      "cluster": "Open Source AI"
     },
     {
-      "id": "hn-1798050545287-216",
-      "title": "Show HN: HN Wrapped 2026",
-      "url": "https://hn-wrapped.kadoa.com",
+      "id": "hn-1798135654467-106",
+      "title": "Poetry Model Trained by OpenAI Agents",
+      "url": "https://cdn.openai.com/ctf-cdn/daughter-poetry-sampler/ee89db84-2c67-4b71-8e74-06f09fb077b5/index.html",
       "source": "Hacker News",
-      "publishedAt": "2026-12-23T14:33:23.000Z",
+      "publishedAt": "2026-12-24T14:35:26.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 11,
-        "comments": 1
+        "upvotes": 2,
+        "comments": 0
       },
-      "rawTextSnippet": "With all the challenges we&#x27;re facing in the brave new post-AI world, I wanted to build something fun. It&#x27;s an update to the initial HN Wrapped version I built a year ago[0], and based on my proprietary HumorBench© benchmark, Gemini Hydrogen is currently the best (and sometimes scarily accu…",
+      "rawTextSnippet": "Poetry Model Trained by OpenAI Agents",
       "hnMeta": {
-        "points": 11,
-        "comments": 1,
-        "hnUrl": "https://news.ycombinator.com/item?id=51023598"
+        "points": 2,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51038186"
       },
-      "score": 64,
+      "score": 59,
       "scoreBreakdown": {
         "freshness": 30,
         "authority": 14,
-        "engagement": 5,
+        "engagement": 0,
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "Large Language Models"
-    },
-    {
-      "id": "hn-1798050539954-201",
-      "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs",
-      "url": "https://www.notebookcheck.net/Anthropic-announced-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-23T06:37:11.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 23,
-        "comments": 3
-      },
-      "rawTextSnippet": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs",
-      "hnMeta": {
-        "points": 23,
-        "comments": 3,
-        "hnUrl": "https://news.ycombinator.com/item?id=51019243"
-      },
-      "score": 60,
-      "scoreBreakdown": {
-        "freshness": 26,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "Large Language Models"
+      "cluster": "AI Agents & Automation"
     }
   ],
   "redditSignals": [],
   "research": [
     {
-      "id": "arxiv-1798050521921-14",
-      "title": "Demographic Bias in Text-to-Image Generation: A Cross-Model Assessment of Occupational Stereotypes and Mitigation Strategies",
-      "url": "https://arxiv.org/abs/2612.37735v1",
+      "id": "arxiv-1798135647429-10",
+      "title": "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+      "url": "https://arxiv.org/abs/2612.39769v1",
       "source": "arXiv",
-      "publishedAt": "2026-12-22T18:57:35.000Z",
+      "publishedAt": "2026-12-23T18:59:57.000Z",
       "scoreSignals": {
         "sourceAuthority": 15
       },
-      "rawTextSnippet": "Text-to-image (T2I) generative models are increasingly used in education, advertising, and digital communication, raising concerns about demographic representation. These models can reproduce occupational stereotypes and reinforce traditional social roles through imbalanced representations of gender…",
+      "rawTextSnippet": "Classic psychology experiments are increasingly used to study language-model agents, but agents may already know them from their training data. The usual fix disguises the experiment as a new task, but the agent is still given this task alone, whereas in real use such a request arrives in the middle…",
       "arxivMeta": {
-        "authors": "Adnan Faisal, Shiti Chowdhury, Ajwad Abrar",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 52,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "Generative AI & Media"
-    },
-    {
-      "id": "arxiv-1798050521921-15",
-      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "url": "https://arxiv.org/abs/2612.37731v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22T18:56:53.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x…",
-      "arxivMeta": {
-        "authors": "Zhiyang Chen, Fan Long, Zhendong Su",
+        "authors": "Weijie Lyu, Dingyi Dai, Ming-Hsuan Yang",
         "categories": [
           "cs.AI",
           "cs.CL",
@@ -1199,17 +1235,17 @@
       "cluster": "AI Agents & Automation"
     },
     {
-      "id": "arxiv-1798050521922-16",
-      "title": "Is Holm Correction the New \"Delve\"? Tracing AI Influence on Research Design in ICLR Submissions",
-      "url": "https://arxiv.org/abs/2612.37726v1",
+      "id": "arxiv-1798135647429-11",
+      "title": "MimicNow: Full-Coverage, Large-Scale Motion Tracking in Minutes via World-Model Curricula",
+      "url": "https://arxiv.org/abs/2612.39768v1",
       "source": "arXiv",
-      "publishedAt": "2026-12-22T18:55:53.000Z",
+      "publishedAt": "2026-12-23T18:59:52.000Z",
       "scoreSignals": {
         "sourceAuthority": 15
       },
-      "rawTextSnippet": "LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evalu…",
+      "rawTextSnippet": "We present MimicNow, a humanoid motion-tracking framework that trains in 15 minutes on one consumer GPU and tracks all 129,514 BONES-SEED clips in simulation with zero failures. While recent trackers cover most motions, full coverage remains costly: SuperMimic requires 19.6 GPU-hours for zero failur…",
       "arxivMeta": {
-        "authors": "Mona Schirmer, Edward Eichhorn, Metod Jazbec, Eric Nalisnick, Michael Muthukrishna",
+        "authors": "Yen-Jen Wang, Shuying Deng, Haozhe Jiang, S. Shankar Sastry, Haozhi Qi, Pieter Abbeel",
         "categories": [
           "cs.AI",
           "cs.CL",
@@ -1224,20 +1260,20 @@
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "Large Language Models"
+      "cluster": "AI Hardware & Chips"
     },
     {
-      "id": "arxiv-1798050521922-17",
-      "title": "DReg: Distributional Registration for Dynamic Risk Prediction with an Unknown Time Origin",
-      "url": "https://arxiv.org/abs/2612.37718v1",
+      "id": "arxiv-1798135647429-12",
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://arxiv.org/abs/2612.39766v1",
       "source": "arXiv",
-      "publishedAt": "2026-12-22T18:53:32.000Z",
+      "publishedAt": "2026-12-23T18:59:41.000Z",
       "scoreSignals": {
         "sourceAuthority": 15
       },
-      "rawTextSnippet": "Dynamic prediction in longitudinal studies often conditions on age or disease duration measured from an estimated rather than observed origin, leading to systematic timing errors. We propose distributional registration (DReg), a modular approach that constructs a calibrated age from pre-landmark bio…",
+      "rawTextSnippet": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that matches its appearance…",
       "arxivMeta": {
-        "authors": "Mehrdad Mohammadi, Douglas G. Simpson",
+        "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao, Shaoyong Li, Hao Zhang, Dingjie Song, Junwen Miao, Tianlin Qu, Xinyang Bai, Yuxuan Wu, Jiarong Liang, Songcheng Cai, Qiulin Shang, Qiqi Lin, Rui-Jie Zhu, Cong Wei, Ruoxi Ning, Ziyang Wu, Yubo Wang, Cheng Luo, Haowen Xue, Yanfu Chen, Yulin Qiu, Liya Zhu, Zonglin Wu, Yipeng Zhu, Xinrui Qin, Xiangchao Chen, Zelin Zhao, Zining Huang, Yueyang Wang, Zehao Jin, Wenlong Deng, Jingyuan Zhang, Mingyang Gao, Jingzhe Ding, Xingwei Qu, Jiajun Shi, Keming Wu, Ziyan Jiang, Weicheng Gu, Xian Wu, Xueguang Ma, Wentao Ma, Yi Lu, Yuyu Zhang, Jimmy Lin, Haodong Duan, Rui Meng, Ge Zhang, Dongfu Jiang, Wenhu Chen, Ping Nie, Shen Yan, Kelsey R. Allen",
         "categories": [
           "cs.AI",
           "cs.CL",
@@ -1252,20 +1288,48 @@
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "AI Safety & Regulation"
+      "cluster": "AI Agents & Automation"
     },
     {
-      "id": "arxiv-1798050521922-18",
-      "title": "VoxWM: A Self-Evolving Voxel World Model",
-      "url": "https://arxiv.org/abs/2612.37697v1",
+      "id": "arxiv-1798135647429-13",
+      "title": "Which Observations Should AI Label? Optimal Query Strategy for Optimal Statistical Inference",
+      "url": "https://arxiv.org/abs/2612.39758v1",
       "source": "arXiv",
-      "publishedAt": "2026-12-22T18:44:22.000Z",
+      "publishedAt": "2026-12-23T18:58:51.000Z",
       "scoreSignals": {
         "sourceAuthority": 15
       },
-      "rawTextSnippet": "Interactive world models struggle to combine unbounded spatial persistence, faithful editing, autonomous dynamics, and drift-free observation because existing video and coupled 3D-state pipelines entangle memory, physics, and appearance inside bounded rollouts. We introduce VoxWM (Self-Evolving Voxe…",
+      "rawTextSnippet": "Synthetic labels generated by AI models are increasingly used to enhance statistical inference when gold-standard labels are scarce. However, obtaining synthetic labels at scale can be prohibitively expensive or time-consuming, especially when the unlabeled pool is massive and the label generation i…",
       "arxivMeta": {
-        "authors": "Xingjian Tian, Zhehan Tan, Hongyi Chen, Guohuan Xie, Haoqin Zhang, Xinhao Huang",
+        "authors": "Jiawei Shan, Chi-Shian Dai, Jiwei Zhao",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 52,
+      "scoreBreakdown": {
+        "freshness": 22,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Hardware & Chips"
+    },
+    {
+      "id": "arxiv-1798135647429-14",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://arxiv.org/abs/2612.39754v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-23T18:58:02.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the servic…",
+      "arxivMeta": {
+        "authors": "Jihyuk Byun, Jungmyung Wi, Geewook Kim",
         "categories": [
           "cs.AI",
           "cs.CL",
@@ -1285,7 +1349,28 @@
   ],
   "funding": [
     {
-      "id": "rss-1798050521623-1",
+      "id": "rss-1798135655911-131",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI Blog",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 20
+      },
+      "rawTextSnippet": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "score": 50,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 20,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "AI Agents & Automation",
+      "summary": "• What happened: OpenAI is examining the creative and social behaviors of AI agent teams.  \n• Why it matters: Understanding these behaviors is crucial for improving AI alignment and control.  \n• Business opportunity: Companies can leverage insights to develop more effective AI systems that align with human values."
+    },
+    {
+      "id": "rss-1798135647154-2",
       "title": "See the data behind our investigation of deaths at the border",
       "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
       "source": "MIT Technology Review",
@@ -1294,19 +1379,19 @@
         "sourceAuthority": 18
       },
       "rawTextSnippet": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon.&#160; We believe this informat…",
-      "score": 63,
+      "score": 48,
       "scoreBreakdown": {
-        "freshness": 30,
+        "freshness": 15,
         "authority": 18,
         "engagement": 0,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: MIT Technology Review released data from its investigation into deaths at the US-Mexico border.  \n• Why it matters: The data sheds light on the effectiveness of surveillance technology in preventing fatalities.  \n• Business opportunity: Analysts and organizations can leverage this data to develop solutions aimed at improving border safety."
+      "summary": "• What happened: MIT Technology Review released data from its investigation into deaths at the US-Mexico border.  \n• Why it matters: The data sheds light on the effectiveness of surveillance technology in preventing fatalities.  \n• Business opportunity: Analysts and organizations can leverage this data to enhance border safety measures and inform policy decisions."
     },
     {
-      "id": "rss-1798050521623-2",
+      "id": "rss-1798135647154-3",
       "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don&#8217;t see it.",
       "url": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
       "source": "MIT Technology Review",
@@ -1315,48 +1400,19 @@
         "sourceAuthority": 18
       },
       "rawTextSnippet": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy.&#160; Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol…",
-      "score": 63,
+      "score": 48,
       "scoreBreakdown": {
-        "freshness": 30,
+        "freshness": 15,
         "authority": 18,
         "engagement": 0,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: Federal surveillance video related to border deaths is not being utilized by local investigators.  \n• Why it matters: This lack of access may hinder transparency and accountability in border enforcement practices.  \n• Business opportunity: There is potential for technology solutions that ensure better access to critical surveillance data for investigations."
+      "summary": "• What happened: Federal surveillance video related to border deaths is not being utilized by local investigators.  \n• Why it matters: This lack of access may hinder transparency and accountability in border-related fatalities.  \n• Business opportunity: There is potential for technology solutions that enhance data sharing and transparency in border investigations."
     },
     {
-      "id": "arxiv-1798050521921-15",
-      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
-      "url": "https://arxiv.org/abs/2612.37731v1",
-      "source": "arXiv",
-      "publishedAt": "2026-12-22T18:56:53.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 15
-      },
-      "rawTextSnippet": "LLM coding agents excel at compiler wrong-code testing, where a deterministic C program free of undefined behavior prints different outputs at -O0 and -O3. Yet scaling these agents exposes a sharp throughput paradox: naive CPU offloading cuts token cost substantially and raises candidate volume 3.6x…",
-      "arxivMeta": {
-        "authors": "Zhiyang Chen, Fan Long, Zhendong Su",
-        "categories": [
-          "cs.AI",
-          "cs.CL",
-          "stat.ML"
-        ]
-      },
-      "score": 52,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 15,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "AI Agents & Automation",
-      "summary": "• What happened: Researchers developed a cost-effective method for detecting compiler bugs using agentic reasoning and CPU co-allocation.  \n• Why it matters: This approach enhances the efficiency of compiler testing, significantly increasing the volume of candidate outputs while reducing costs.  \n• Business opportunity: Companies can leverage this technology to improve software reliability and reduce testing expenses in their development processes."
-    },
-    {
-      "id": "rss-1798050529063-90",
+      "id": "rss-1798135654541-129",
       "title": "Earendil releases Pi Roam, an open source agentic operating system",
       "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
       "source": "TechCrunch AI",
@@ -1365,9 +1421,9 @@
         "sourceAuthority": 16
       },
       "rawTextSnippet": "Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.",
-      "score": 45,
+      "score": 39,
       "scoreBreakdown": {
-        "freshness": 8,
+        "freshness": 2,
         "authority": 16,
         "engagement": 0,
         "novelty": 15,
@@ -1376,7 +1432,7 @@
       "cluster": "AI Agents & Automation"
     },
     {
-      "id": "rss-1798050530506-127",
+      "id": "rss-1798135655912-143",
       "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
       "url": "https://openai.com/business/customer-stories/qodo",
       "source": "OpenAI Blog",
@@ -1396,5 +1452,5 @@
       "cluster": "Large Language Models"
     }
   ],
-  "dailyBrief": "In today's AI landscape, Claude 5.6 has introduced a controversial billing model that charges users when guaranteed JSON outputs fail, raising concerns about cost predictability for businesses relying on AI for data processing. Meanwhile, the release of GLM-5.4 weights promises enhanced performance for developers, potentially improving application efficiency. Google has reestablished Gemini as a competitive force in the AI sector, which could impact market dynamics and innovation timelines. Additionally, an independent assessment of Anthropic's agent control systems highlights the growing emphasis on safety and reliability in AI deployments, crucial for enterprise adoption. Lastly, the launch of Inferrax, a Rust and Metal 4.1 LLM engine capable of running 95 billion parameters in just 23 GiB, showcases advancements in resource-efficient AI technologies, potentially lowering operational costs for businesses."
+  "dailyBrief": "OpenAI has made headlines by banning its Codex model from composing music, a move that raises questions about the future of AI in creative fields and its implications for developers and musicians alike. Meanwhile, Anthropic has filed patent applications for eight of Claude's 270 biological conjectures, potentially positioning itself as a leader in AI-driven research and innovation. In a survey reflecting industry sentiment, many professionals expressed reluctance to return to a pre-large language model world, underscoring the transformative impact of AI on business operations and decision-making. As companies navigate these developments, the need for clear guidelines and ethical considerations in AI deployment becomes increasingly critical."
 }
