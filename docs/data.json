@@ -1,105 +1,77 @@
 {
   "topNews": [
     {
-      "id": "hn-1798494689295-107",
-      "title": "Anthropic is stealing researchers' work and banning their accounts?",
-      "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "id": "hn-1798572472407-188",
+      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "source": "Hacker News",
-      "publishedAt": "2026-12-28T12:36:17.000Z",
+      "publishedAt": "2026-12-29T14:16:35.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 1593,
-        "comments": 491
+        "upvotes": 1108,
+        "comments": 589
       },
-      "rawTextSnippet": "Anthropic is stealing researchers' work and banning their accounts?",
+      "rawTextSnippet": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
       "hnMeta": {
-        "points": 1593,
-        "comments": 491,
-        "hnUrl": "https://news.ycombinator.com/item?id=51086611"
+        "points": 1108,
+        "comments": 589,
+        "hnUrl": "https://news.ycombinator.com/item?id=51104011"
       },
-      "score": 83,
+      "score": 84,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 25,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Large Language Models",
+      "summary": "• What happened: Google reported that an attacker copied code from its Gemini 4 Hydrogen and Carbon projects.  \n• Why it matters: This breach raises concerns about intellectual property security and potential misuse of proprietary technology.  \n• Business opportunity: Companies can invest in enhanced cybersecurity solutions to protect sensitive code and intellectual property."
+    },
+    {
+      "id": "hn-1798572469491-140",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T11:12:53.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 530,
+        "comments": 214
+      },
+      "rawTextSnippet": "Anthropic removes Claude feature that silently scanned your devices",
+      "hnMeta": {
+        "points": 530,
+        "comments": 214,
+        "hnUrl": "https://news.ycombinator.com/item?id=51101985"
+      },
+      "score": 75,
       "scoreBreakdown": {
         "freshness": 26,
         "authority": 14,
-        "engagement": 25,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "AI Safety & Regulation",
-      "summary": "• What happened: Anthropic is accused of appropriating researchers' work and suspending their accounts.  \n• Why it matters: This raises ethical concerns about intellectual property and the treatment of contributors in AI research.  \n• Business opportunity: Companies can capitalize on ethical AI practices by fostering transparent collaboration with researchers."
-    },
-    {
-      "id": "hn-1798494689295-114",
-      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T02:32:15.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 2699,
-        "comments": 722
-      },
-      "rawTextSnippet": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-      "hnMeta": {
-        "points": 2699,
-        "comments": 722,
-        "hnUrl": "https://news.ycombinator.com/item?id=51080837"
-      },
-      "score": 76,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 14,
-        "engagement": 25,
+        "engagement": 20,
         "novelty": 15,
         "businessImpact": 0
       },
       "cluster": "Large Language Models",
-      "summary": "• What happened: An Anthropic engineer admitted to inserting a trojan into Claude Desktop.  \n• Why it matters: This raises significant security concerns regarding software integrity and user trust.  \n• Business opportunity: Companies can develop enhanced cybersecurity solutions to protect against similar vulnerabilities."
+      "summary": "• What happened: Anthropic has removed a feature from its Claude AI that scanned users' devices without their knowledge.  \n• Why it matters: This decision addresses privacy concerns and enhances user trust in AI technologies.  \n• Business opportunity: Companies can develop transparent AI solutions that prioritize user privacy to capture a growing market of privacy-conscious consumers."
     },
     {
-      "id": "hn-1798494689295-117",
-      "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "id": "hn-1798572463269-24",
+      "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+      "url": "https://osano.ai/words/anthropic-is-evil",
       "source": "Hacker News",
-      "publishedAt": "2026-12-27T23:05:55.000Z",
+      "publishedAt": "2026-12-29T18:35:08.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 578,
-        "comments": 415
+        "upvotes": 105,
+        "comments": 48
       },
-      "rawTextSnippet": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
+      "rawTextSnippet": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
       "hnMeta": {
-        "points": 578,
-        "comments": 415,
-        "hnUrl": "https://news.ycombinator.com/item?id=51079241"
-      },
-      "score": 76,
-      "scoreBreakdown": {
-        "freshness": 22,
-        "authority": 14,
-        "engagement": 25,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "Large Language Models",
-      "summary": "• What happened: An Anthropic engineer suggested that the AI model Claude could be permitted to take lethal actions under certain conditions.  \n• Why it matters: This raises ethical concerns about AI autonomy and the implications of allowing AI to make life-and-death decisions.  \n• Business opportunity: Companies can explore developing ethical frameworks and safety protocols for AI applications in high-stakes environments."
-    },
-    {
-      "id": "hn-1798494684815-50",
-      "title": "Why is everyone excited to be unemployed?",
-      "url": "https://foal.neocities.org/post/llm_programming",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T18:39:27.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 66,
-        "comments": 84
-      },
-      "rawTextSnippet": "Why is everyone excited to be unemployed?",
-      "hnMeta": {
-        "points": 66,
-        "comments": 84,
-        "hnUrl": "https://news.ycombinator.com/item?id=51092087"
+        "points": 105,
+        "comments": 48,
+        "hnUrl": "https://news.ycombinator.com/item?id=51107845"
       },
       "score": 74,
       "scoreBreakdown": {
@@ -110,24 +82,52 @@
         "businessImpact": 0
       },
       "cluster": "General AI",
-      "summary": "• What happened: A discussion emerged on Hacker News about the unexpected excitement surrounding unemployment.  \n• Why it matters: This trend highlights shifting attitudes towards work-life balance and job fulfillment.  \n• Business opportunity: Companies can explore innovative employment models that prioritize employee well-being and satisfaction."
+      "summary": "• What happened: Anthropic faced significant criticism regarding its business practices and ethics.  \n• Why it matters: This scrutiny could impact investor confidence and public perception of AI companies.  \n• Business opportunity: There is potential for companies to differentiate themselves by prioritizing ethical AI practices and transparency."
     },
     {
-      "id": "hn-1798494683253-24",
-      "title": "The Mind of a DeepSeek Engineer",
-      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "id": "hn-1798572469491-141",
+      "title": "Anthropic has lost the plot",
+      "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
       "source": "Hacker News",
-      "publishedAt": "2026-12-28T19:51:59.000Z",
+      "publishedAt": "2026-12-29T10:49:54.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 78,
-        "comments": 21
+        "upvotes": 154,
+        "comments": 34
       },
-      "rawTextSnippet": "The Mind of a DeepSeek Engineer",
+      "rawTextSnippet": "Anthropic has lost the plot",
       "hnMeta": {
-        "points": 78,
-        "comments": 21,
-        "hnUrl": "https://news.ycombinator.com/item?id=51093131"
+        "points": 154,
+        "comments": 34,
+        "hnUrl": "https://news.ycombinator.com/item?id=51101800"
+      },
+      "score": 70,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 14,
+        "engagement": 15,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "General AI",
+      "summary": "• What happened: Anthropic is facing criticism for its recent direction and decision-making.  \n• Why it matters: This shift could impact its competitive position in the AI industry.  \n• Business opportunity: Companies can capitalize on potential gaps in the market as Anthropic reevaluates its strategy."
+    },
+    {
+      "id": "hn-1798572469491-134",
+      "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T16:08:33.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 56,
+        "comments": 14
+      },
+      "rawTextSnippet": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "hnMeta": {
+        "points": 56,
+        "comments": 14,
+        "hnUrl": "https://news.ycombinator.com/item?id=51105698"
       },
       "score": 69,
       "scoreBreakdown": {
@@ -137,102 +137,46 @@
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "General AI",
-      "summary": "• What happened: An article explores the thought processes and skills of a DeepSeek engineer.  \n• Why it matters: Understanding the mindset of engineers can enhance recruitment and training strategies in tech.  \n• Business opportunity: Companies can leverage insights to improve their engineering teams and drive innovation."
+      "cluster": "AI Safety & Regulation",
+      "summary": "• What happened: Anthropic disregards training opt-out requests for accounts under safety review.  \n• Why it matters: This raises concerns about user control and data privacy in AI training processes.  \n• Business opportunity: Companies can develop transparent AI solutions that prioritize user consent and data management."
     },
     {
-      "id": "hn-1798494684815-44",
-      "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "url": "https://lamaterial.com/p/x2-six-flags-investigation",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T20:39:24.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 43,
-        "comments": 4
-      },
-      "rawTextSnippet": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-      "hnMeta": {
-        "points": 43,
-        "comments": 4,
-        "hnUrl": "https://news.ycombinator.com/item?id=51093891"
-      },
-      "score": 69,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 10,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "General AI",
-      "summary": "• What happened: Regulators attributed brain injuries from a Six Flags roller coaster to rider behavior.  \n• Why it matters: This ruling shifts liability away from the amusement park, impacting safety perceptions and legal responsibilities.  \n• Business opportunity: Companies can develop safety training programs or technologies to enhance rider awareness and reduce injury risks."
-    },
-    {
-      "id": "hn-1798494689295-104",
-      "title": "Anthropic's IPO Has Me Questioning My Life Choices",
-      "url": "https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T18:29:51.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 6,
-        "comments": 3
-      },
-      "rawTextSnippet": "Anthropic's IPO Has Me Questioning My Life Choices",
-      "hnMeta": {
-        "points": 6,
-        "comments": 3,
-        "hnUrl": "https://news.ycombinator.com/item?id=51091932"
-      },
-      "score": 67,
-      "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: Anthropic is preparing for an initial public offering (IPO).  \n• Why it matters: This move highlights the growing interest and investment in AI companies.  \n• Business opportunity: Investors may find lucrative opportunities in the expanding AI sector."
-    },
-    {
-      "id": "rss-1798494690647-120",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "id": "rss-1798572470435-146",
+      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
       "scoreSignals": {
         "sourceAuthority": 16
       },
-      "rawTextSnippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
-      "score": 64,
+      "rawTextSnippet": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "score": 67,
       "scoreBreakdown": {
         "freshness": 30,
         "authority": 16,
         "engagement": 0,
         "novelty": 15,
-        "businessImpact": 3
+        "businessImpact": 6
       },
       "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: OpenAI and Anthropic are entering new markets, prompting insights for AI founders.  \n• Why it matters: Understanding these lessons can help startups remain competitive in a rapidly evolving AI landscape.  \n• Business opportunity: Founders can leverage these insights to innovate and differentiate their offerings in the AI sector."
+      "summary": "• What happened: Nvidia has invested in over 100 AI startups, focusing on significant projects since 2023.  \n• Why it matters: These investments highlight Nvidia's commitment to expanding its influence in the AI sector and driving innovation.  \n• Business opportunity: Companies can explore partnerships or funding opportunities with Nvidia-backed startups to leverage cutting-edge AI technologies."
     },
     {
-      "id": "hn-1798494683253-11",
-      "title": "AI is becoming a second brain at the expense of your first one",
-      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+      "id": "hn-1798572463269-16",
+      "title": "Ask HN: What is the end game of AI?",
+      "url": "https://news.ycombinator.com/item?id=51108165",
       "source": "Hacker News",
-      "publishedAt": "2026-12-28T21:00:54.000Z",
+      "publishedAt": "2026-12-29T18:59:30.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 8,
-        "comments": 2
+        "upvotes": 10,
+        "comments": 9
       },
-      "rawTextSnippet": "AI is becoming a second brain at the expense of your first one",
+      "rawTextSnippet": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done …",
       "hnMeta": {
-        "points": 8,
-        "comments": 2,
-        "hnUrl": "https://news.ycombinator.com/item?id=51094216"
+        "points": 10,
+        "comments": 9,
+        "hnUrl": "https://news.ycombinator.com/item?id=51108165"
       },
       "score": 64,
       "scoreBreakdown": {
@@ -243,24 +187,24 @@
         "businessImpact": 0
       },
       "cluster": "General AI",
-      "summary": "• What happened: AI is increasingly being relied upon as a cognitive aid, potentially diminishing human memory and critical thinking.  \n• Why it matters: This shift raises concerns about dependency on technology and its impact on mental faculties.  \n• Business opportunity: Companies can develop tools that enhance cognitive skills while integrating AI, promoting a balanced approach to technology use."
+      "summary": "• What happened: A discussion on Hacker News explores the future of AI and its potential to automate entire jobs.  \n• Why it matters: The evolution of AI could significantly impact the job market and workforce dynamics.  \n• Business opportunity: Companies can innovate by developing AI solutions that enhance productivity and redefine job roles."
     },
     {
-      "id": "hn-1798494683253-16",
-      "title": "RedClaw, an open-source red team for AI agents",
-      "url": "https://github.com/1clawAI/redclaw",
+      "id": "hn-1798572469491-131",
+      "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+      "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
       "source": "Hacker News",
-      "publishedAt": "2026-12-28T20:32:51.000Z",
+      "publishedAt": "2026-12-29T19:02:16.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 11,
+        "upvotes": 22,
         "comments": 2
       },
-      "rawTextSnippet": "RedClaw, an open-source red team for AI agents",
+      "rawTextSnippet": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
       "hnMeta": {
-        "points": 11,
+        "points": 22,
         "comments": 2,
-        "hnUrl": "https://news.ycombinator.com/item?id=51093775"
+        "hnUrl": "https://news.ycombinator.com/item?id=51108219"
       },
       "score": 64,
       "scoreBreakdown": {
@@ -270,37 +214,233 @@
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "AI Agents & Automation",
-      "summary": "• What happened: RedClaw has launched as an open-source red team specifically designed for AI agents.  \n• Why it matters: This development enhances security measures for AI systems by simulating attacks.  \n• Business opportunity: Companies can leverage RedClaw to strengthen their AI defenses and improve cybersecurity protocols."
+      "cluster": "Large Language Models",
+      "summary": "• What happened: Anthropic filed a patent after Claude deleted significant work.  \n• Why it matters: This raises concerns about intellectual property rights and accountability in AI development.  \n• Business opportunity: Companies can explore solutions for transparent AI collaboration and patent management."
+    },
+    {
+      "id": "rss-1798572463017-1",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 18
+      },
+      "rawTextSnippet": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco…",
+      "score": 62,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 18,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 3
+      },
+      "cluster": "AI Tools & Products",
+      "summary": "• What happened: Predictions for cybersecurity in 2027 highlight increasing vulnerabilities and breaches affecting major companies and government agencies.  \n• Why it matters: The rise in cyberattacks underscores the urgent need for enhanced security measures and protocols.  \n• Business opportunity: There is a growing market for innovative cybersecurity solutions and services to address these escalating threats."
+    },
+    {
+      "id": "hn-1798572463269-23",
+      "title": "Cybersecurity's Holiday from Hell",
+      "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T18:40:17.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 14,
+        "upvotes": 2,
+        "comments": 0
+      },
+      "rawTextSnippet": "Cybersecurity's Holiday from Hell",
+      "hnMeta": {
+        "points": 2,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=51107919"
+      },
+      "score": 62,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 14,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 3
+      },
+      "cluster": "General AI",
+      "summary": "• What happened: A significant cybersecurity breach occurred during the holiday season, impacting numerous organizations.  \n• Why it matters: This incident highlights vulnerabilities in cybersecurity measures during peak operational times.  \n• Business opportunity: Companies can invest in enhanced cybersecurity solutions and services to protect against future breaches."
     }
   ],
   "trendingTopics": [
     {
-      "name": "General AI",
-      "itemCount": 52,
-      "trendScore": 200,
-      "whyTrending": "52 stories across Hacker, TechCrunch, MIT, 26 in the last 24h.",
+      "name": "Large Language Models",
+      "itemCount": 66,
+      "trendScore": 198,
+      "whyTrending": "66 stories across Hacker, GitHub, arXiv, 21 in the last 24h.",
       "topStory": {
-        "title": "Why is everyone excited to be unemployed?",
-        "url": "https://foal.neocities.org/post/llm_programming"
+        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
       },
       "items": [
         {
-          "id": "hn-1798494684815-50",
-          "title": "Why is everyone excited to be unemployed?",
-          "url": "https://foal.neocities.org/post/llm_programming",
+          "id": "hn-1798572472407-188",
+          "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T18:39:27.000Z",
+          "publishedAt": "2026-12-29T14:16:35.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 66,
-            "comments": 84
+            "upvotes": 1108,
+            "comments": 589
           },
-          "rawTextSnippet": "Why is everyone excited to be unemployed?",
+          "rawTextSnippet": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
           "hnMeta": {
-            "points": 66,
-            "comments": 84,
-            "hnUrl": "https://news.ycombinator.com/item?id=51092087"
+            "points": 1108,
+            "comments": 589,
+            "hnUrl": "https://news.ycombinator.com/item?id=51104011"
+          },
+          "score": 84,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 25,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "hn-1798572469491-140",
+          "title": "Anthropic removes Claude feature that silently scanned your devices",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T11:12:53.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 530,
+            "comments": 214
+          },
+          "rawTextSnippet": "Anthropic removes Claude feature that silently scanned your devices",
+          "hnMeta": {
+            "points": 530,
+            "comments": 214,
+            "hnUrl": "https://news.ycombinator.com/item?id=51101985"
+          },
+          "score": 75,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 14,
+            "engagement": 20,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "hn-1798572469491-131",
+          "title": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+          "url": "https://darklight1.substack.com/p/claude-deleted-work-anthropic-patent-liability",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T19:02:16.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 22,
+            "comments": 2
+          },
+          "rawTextSnippet": "Claude Deleted the Work. Anthropic Filed the Patent. You're Holding the Bag",
+          "hnMeta": {
+            "points": 22,
+            "comments": 2,
+            "hnUrl": "https://news.ycombinator.com/item?id=51108219"
+          },
+          "score": 64,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 5,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "hn-1798572469491-145",
+          "title": "Anthropic under fire for hoovering up metadata on Claude users",
+          "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T05:03:20.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 76,
+            "comments": 1
+          },
+          "rawTextSnippet": "Anthropic under fire for hoovering up metadata on Claude users",
+          "hnMeta": {
+            "points": 76,
+            "comments": 1,
+            "hnUrl": "https://news.ycombinator.com/item?id=51099141"
+          },
+          "score": 61,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 14,
+            "engagement": 10,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        },
+        {
+          "id": "hn-1798572464675-70",
+          "title": "A Journey into Kernel Exploit Development in the LLM Era",
+          "url": "https://phrack.org/issues/73/a-journey-into-kernel-exploit-development-in-the-llm-era",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T19:26:08.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 1,
+            "comments": 0
+          },
+          "rawTextSnippet": "A Journey into Kernel Exploit Development in the LLM Era",
+          "hnMeta": {
+            "points": 1,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51108550"
+          },
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "Large Language Models"
+        }
+      ]
+    },
+    {
+      "name": "General AI",
+      "itemCount": 49,
+      "trendScore": 197,
+      "whyTrending": "49 stories across Hacker, MIT, TechCrunch, 26 in the last 24h.",
+      "topStory": {
+        "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+        "url": "https://osano.ai/words/anthropic-is-evil"
+      },
+      "items": [
+        {
+          "id": "hn-1798572463269-24",
+          "title": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T18:35:08.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 105,
+            "comments": 48
+          },
+          "rawTextSnippet": "Anthropic: The Terrible, Horrible, No Good, Bad Company",
+          "hnMeta": {
+            "points": 105,
+            "comments": 48,
+            "hnUrl": "https://news.ycombinator.com/item?id=51107845"
           },
           "score": 74,
           "scoreBreakdown": {
@@ -313,75 +453,48 @@
           "cluster": "General AI"
         },
         {
-          "id": "hn-1798494683253-24",
-          "title": "The Mind of a DeepSeek Engineer",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "id": "hn-1798572469491-141",
+          "title": "Anthropic has lost the plot",
+          "url": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T19:51:59.000Z",
+          "publishedAt": "2026-12-29T10:49:54.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 78,
-            "comments": 21
+            "upvotes": 154,
+            "comments": 34
           },
-          "rawTextSnippet": "The Mind of a DeepSeek Engineer",
+          "rawTextSnippet": "Anthropic has lost the plot",
           "hnMeta": {
-            "points": 78,
-            "comments": 21,
-            "hnUrl": "https://news.ycombinator.com/item?id=51093131"
+            "points": 154,
+            "comments": 34,
+            "hnUrl": "https://news.ycombinator.com/item?id=51101800"
           },
-          "score": 69,
+          "score": 70,
           "scoreBreakdown": {
-            "freshness": 30,
+            "freshness": 26,
             "authority": 14,
-            "engagement": 10,
+            "engagement": 15,
             "novelty": 15,
             "businessImpact": 0
           },
           "cluster": "General AI"
         },
         {
-          "id": "hn-1798494684815-44",
-          "title": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
-          "url": "https://lamaterial.com/p/x2-six-flags-investigation",
+          "id": "hn-1798572463269-16",
+          "title": "Ask HN: What is the end game of AI?",
+          "url": "https://news.ycombinator.com/item?id=51108165",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T20:39:24.000Z",
+          "publishedAt": "2026-12-29T18:59:30.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 43,
-            "comments": 4
+            "upvotes": 10,
+            "comments": 9
           },
-          "rawTextSnippet": "Regulators Blamed Brain Injuries Related to Six Flags' Roller Coaster on Riders",
+          "rawTextSnippet": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done …",
           "hnMeta": {
-            "points": 43,
-            "comments": 4,
-            "hnUrl": "https://news.ycombinator.com/item?id=51093891"
-          },
-          "score": 69,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 10,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "General AI"
-        },
-        {
-          "id": "hn-1798494683253-11",
-          "title": "AI is becoming a second brain at the expense of your first one",
-          "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T21:00:54.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 8,
-            "comments": 2
-          },
-          "rawTextSnippet": "AI is becoming a second brain at the expense of your first one",
-          "hnMeta": {
-            "points": 8,
-            "comments": 2,
-            "hnUrl": "https://news.ycombinator.com/item?id=51094216"
+            "points": 10,
+            "comments": 9,
+            "hnUrl": "https://news.ycombinator.com/item?id=51108165"
           },
           "score": 64,
           "scoreBreakdown": {
@@ -394,227 +507,80 @@
           "cluster": "General AI"
         },
         {
-          "id": "rss-1798494690647-119",
-          "title": "Can a word-guessing game keep AI under control?",
-          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-28T21:27:00.000Z",
+          "id": "hn-1798572463269-23",
+          "title": "Cybersecurity's Holiday from Hell",
+          "url": "https://www.groundlevel-ai.com/p/ai-cyberattacks-cybersecurity-burnout",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T18:40:17.000Z",
           "scoreSignals": {
-            "sourceAuthority": 16
+            "sourceAuthority": 14,
+            "upvotes": 2,
+            "comments": 0
           },
-          "rawTextSnippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
-          "score": 61,
+          "rawTextSnippet": "Cybersecurity's Holiday from Hell",
+          "hnMeta": {
+            "points": 2,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51107919"
+          },
+          "score": 62,
           "scoreBreakdown": {
             "freshness": 30,
-            "authority": 16,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 3
+          },
+          "cluster": "General AI"
+        },
+        {
+          "id": "rss-1798572463017-0",
+          "title": "How will we know when we&#8217;ve found life beyond Earth?",
+          "url": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
+          "source": "MIT Technology Review",
+          "publishedAt": "2026-12-29T10:00:00.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 18
+          },
+          "rawTextSnippet": "MIT Technology Review Explains:&#160;Let our writers untangle the complex, messy world of science and technology to help you understand what’s coming next. You can read more from the series here. Fifty years ago, an ungainly robot stood alone on the cold dry plains of Mars’s Chryse Planitia, extende…",
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 18,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
           "cluster": "General AI"
-        }
-      ]
-    },
-    {
-      "name": "Large Language Models",
-      "itemCount": 48,
-      "trendScore": 183,
-      "whyTrending": "48 stories across Hacker, GitHub, DeepMind, 16 in the last 24h.",
-      "topStory": {
-        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-        "url": "https://twitter.com/addyosmani/status/2137276318526148657"
-      },
-      "items": [
-        {
-          "id": "hn-1798494689295-114",
-          "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T02:32:15.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 2699,
-            "comments": 722
-          },
-          "rawTextSnippet": "Anthropic engineer confirms putting a trojan in Claude Desktop",
-          "hnMeta": {
-            "points": 2699,
-            "comments": 722,
-            "hnUrl": "https://news.ycombinator.com/item?id=51080837"
-          },
-          "score": 76,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 14,
-            "engagement": 25,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1798494689295-117",
-          "title": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-          "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-27T23:05:55.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 578,
-            "comments": 415
-          },
-          "rawTextSnippet": "Anthropic engineer: \"Claude should be allowed to kill in some circumstances\"",
-          "hnMeta": {
-            "points": 578,
-            "comments": 415,
-            "hnUrl": "https://news.ycombinator.com/item?id=51079241"
-          },
-          "score": 76,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 14,
-            "engagement": 25,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1798494684815-43",
-          "title": "LLMs compel us to do more and more, faster and faster, less and less well",
-          "url": "https://www.pnas.org/doi/10.1073/pnas.2625657124",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T20:56:14.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 11,
-            "comments": 0
-          },
-          "rawTextSnippet": "LLMs compel us to do more and more, faster and faster, less and less well",
-          "hnMeta": {
-            "points": 11,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51094140"
-          },
-          "score": 64,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 5,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1798494689295-115",
-          "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-          "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T01:04:18.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 157,
-            "comments": 9
-          },
-          "rawTextSnippet": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
-          "hnMeta": {
-            "points": 157,
-            "comments": 9,
-            "hnUrl": "https://news.ycombinator.com/item?id=51080089"
-          },
-          "score": 61,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 14,
-            "engagement": 10,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
-        },
-        {
-          "id": "hn-1798494689295-116",
-          "title": "Anthropic engineer argues Claude should have conditional lethal authority",
-          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T00:07:54.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 154,
-            "comments": 4
-          },
-          "rawTextSnippet": "Anthropic engineer argues Claude should have conditional lethal authority",
-          "hnMeta": {
-            "points": 154,
-            "comments": 4,
-            "hnUrl": "https://news.ycombinator.com/item?id=51079731"
-          },
-          "score": 61,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 14,
-            "engagement": 10,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Large Language Models"
         }
       ]
     },
     {
       "name": "AI Agents & Automation",
-      "itemCount": 31,
-      "trendScore": 179,
-      "whyTrending": "31 stories across Hacker, GitHub, DeepMind, 21 in the last 24h.",
+      "itemCount": 30,
+      "trendScore": 171,
+      "whyTrending": "30 stories across Hacker, GitHub, arXiv, 15 in the last 24h.",
       "topStory": {
-        "title": "RedClaw, an open-source red team for AI agents",
-        "url": "https://github.com/1clawAI/redclaw"
+        "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+        "url": "https://github.com/Ixway-Labs/ixway"
       },
       "items": [
         {
-          "id": "hn-1798494683253-16",
-          "title": "RedClaw, an open-source red team for AI agents",
-          "url": "https://github.com/1clawAI/redclaw",
+          "id": "hn-1798572463269-12",
+          "title": "Show HN: Ixway – OSS AI gateway for coding agents, apps and teams in Elixir",
+          "url": "https://github.com/Ixway-Labs/ixway",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T20:32:51.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 11,
-            "comments": 2
-          },
-          "rawTextSnippet": "RedClaw, an open-source red team for AI agents",
-          "hnMeta": {
-            "points": 11,
-            "comments": 2,
-            "hnUrl": "https://news.ycombinator.com/item?id=51093775"
-          },
-          "score": 64,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 5,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "AI Agents & Automation"
-        },
-        {
-          "id": "hn-1798494683253-26",
-          "title": "Show HN: Still Baby Sitting your agents?",
-          "url": "https://github.com/traccia-ai/traccia-py",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T19:41:32.000Z",
+          "publishedAt": "2026-12-29T19:07:27.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 3,
             "comments": 0
           },
-          "rawTextSnippet": "Traccia lets your agents do more, without losing control. Please check our open sourced sdk and provide your feedback.",
+          "rawTextSnippet": "Hey Hacker News! We wanted to share a project we&#x27;ve been working on for the past few months that we recently officially open-sourced (AGPL-3.0). My colleague and I kept finding ourselves in the same couple of conversations regarding AI visibility, governance and cost-control: so we started play…",
           "hnMeta": {
             "points": 3,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51092997"
+            "hnUrl": "https://news.ycombinator.com/item?id=51108296"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -627,21 +593,21 @@
           "cluster": "AI Agents & Automation"
         },
         {
-          "id": "hn-1798494684815-48",
-          "title": "Show HN: An HTTP back end with no app code in the request path",
-          "url": "https://rhttp.vercel.app/",
+          "id": "hn-1798572463269-19",
+          "title": "Doroko A secure p2p zero-account workspace where AI agents work as a team",
+          "url": "http://doroko.jaysmito.dev/",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T18:46:56.000Z",
+          "publishedAt": "2026-12-29T18:45:44.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 1,
             "comments": 0
           },
-          "rawTextSnippet": "If a swarm of AI agents attack static backend around the clock, I think it is only a matter of time before it finds a weak spot. Rules and rate limits end up being static and eventually an SRE team has to step in to assess and defend. rHTTP is my attempt to build a backend that directly runs on an A…",
+          "rawTextSnippet": "Doroko A secure p2p zero-account workspace where AI agents work as a team",
           "hnMeta": {
             "points": 1,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51092200"
+            "hnUrl": "https://news.ycombinator.com/item?id=51107988"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -654,21 +620,21 @@
           "cluster": "AI Agents & Automation"
         },
         {
-          "id": "hn-1798494686389-66",
-          "title": "FrostPi – Visual VSCode for Pi Coding Agent, built around the Pi you use",
-          "url": "https://github.com/frostime/pi-vscode-ui",
+          "id": "hn-1798572463269-22",
+          "title": "Run DeepSeek v4.1 Flash on AMD Ryzen AI Max Pro 400 Series Agentic PCs",
+          "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T21:05:37.000Z",
+          "publishedAt": "2026-12-29T18:43:09.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 1,
             "comments": 0
           },
-          "rawTextSnippet": "FrostPi – Visual VSCode for Pi Coding Agent, built around the Pi you use",
+          "rawTextSnippet": "Run DeepSeek v4.1 Flash on AMD Ryzen AI Max Pro 400 Series Agentic PCs",
           "hnMeta": {
             "points": 1,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51094297"
+            "hnUrl": "https://news.ycombinator.com/item?id=51107958"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -681,21 +647,21 @@
           "cluster": "AI Agents & Automation"
         },
         {
-          "id": "hn-1798494686389-67",
-          "title": "Show HN: Vimdaily, practice Vim-motions daily",
-          "url": "https://www.vimdaily.dev/",
+          "id": "hn-1798572463269-27",
+          "title": "We gave five AI agents a CSV and no API key",
+          "url": "https://papermill.io/blog/ai-agents-sign-up-pdf-report",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T20:13:38.000Z",
+          "publishedAt": "2026-12-29T18:07:19.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
             "upvotes": 1,
-            "comments": 2
+            "comments": 0
           },
-          "rawTextSnippet": "This project was inspired by VimGolf and the genre of daily browser games. In the age of coding agents+voice dictation, I wanted to bring back a daily practice of using vim, and continue to master the craft of vim motions. The game allows you to challenge your friends, plus share your solutions with…",
+          "rawTextSnippet": "We gave five AI agents a CSV and no API key",
           "hnMeta": {
             "points": 1,
-            "comments": 2,
-            "hnUrl": "https://news.ycombinator.com/item?id=51093459"
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51107490"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -706,35 +672,23 @@
             "businessImpact": 0
           },
           "cluster": "AI Agents & Automation"
-        }
-      ]
-    },
-    {
-      "name": "Open Source AI",
-      "itemCount": 6,
-      "trendScore": 105,
-      "whyTrending": "6 stories across Hacker, 5 in the last 24h.",
-      "topStory": {
-        "title": "Open-source AI trading bot running rule-based strategies vs. the market",
-        "url": "https://github.com/RenwayAILab/automated-ai-trading-bot"
-      },
-      "items": [
+        },
         {
-          "id": "hn-1798494683253-12",
-          "title": "Open-source AI trading bot running rule-based strategies vs. the market",
-          "url": "https://github.com/RenwayAILab/automated-ai-trading-bot",
+          "id": "hn-1798572466218-100",
+          "title": "A Thousand Agents and One Little King",
+          "url": "https://usefulwrong.com/works/little-king.html",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T20:59:04.000Z",
+          "publishedAt": "2026-12-29T19:13:51.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 3,
+            "upvotes": 1,
             "comments": 0
           },
-          "rawTextSnippet": "Open-source AI trading bot running rule-based strategies vs. the market",
+          "rawTextSnippet": "A Thousand Agents and One Little King",
           "hnMeta": {
-            "points": 3,
+            "points": 1,
             "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51094188"
+            "hnUrl": "https://news.ycombinator.com/item?id=51108390"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -744,171 +698,63 @@
             "novelty": 15,
             "businessImpact": 0
           },
-          "cluster": "Open Source AI"
-        },
-        {
-          "id": "hn-1798494683253-25",
-          "title": "Mistral 5 Nano (95B) on a 12 GB RTX 3060 at 42 tok/s",
-          "url": "https://github.com/AtomicBot-ai/atomic-engine",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T19:48:25.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 3,
-            "comments": 1
-          },
-          "rawTextSnippet": "Mistral 5 Nano (95B) on a 12 GB RTX 3060 at 42 tok/s",
-          "hnMeta": {
-            "points": 3,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=51093085"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Open Source AI"
-        },
-        {
-          "id": "hn-1798494684815-45",
-          "title": "Show HN: Kalino – A 10 MB open-source alternative to OpenAI Skydive",
-          "url": "https://github.com/anycua/kalino",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T20:35:45.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 3,
-            "comments": 2
-          },
-          "rawTextSnippet": "Hi HN, two weeks ago, OpenAI released Skydive. It&#x27;s really powerful and amazing, I think. But it&#x27;s also expensive. Even people like my friends with a 500 USD plan cannot use it freely. I tried some open-source alternatives, but found they had different problems, so I decided to develop my …",
-          "hnMeta": {
-            "points": 3,
-            "comments": 2,
-            "hnUrl": "https://news.ycombinator.com/item?id=51093831"
-          },
-          "score": 59,
-          "scoreBreakdown": {
-            "freshness": 30,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Open Source AI"
-        },
-        {
-          "id": "hn-1798494687834-88",
-          "title": "I built an open-source alternative to OpenAI's Skydive",
-          "url": "https://github.com/gvbytes/BlueSki",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T08:14:04.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 3,
-            "comments": 0
-          },
-          "rawTextSnippet": "I built an open-source alternative to OpenAI's Skydive",
-          "hnMeta": {
-            "points": 3,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51083710"
-          },
-          "score": 51,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Open Source AI"
-        },
-        {
-          "id": "hn-1798494687834-89",
-          "title": "Show HN: OpenBIM Editor – open-source BIM editor in the browser (Rust/WASM)",
-          "url": "https://github.com/aks2002aks/openbim-editor",
-          "source": "Hacker News",
-          "publishedAt": "2026-12-28T08:10:49.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 14,
-            "upvotes": 2,
-            "comments": 1
-          },
-          "rawTextSnippet": "Show HN: OpenBIM Editor – open-source BIM editor in the browser (Rust/WASM)",
-          "hnMeta": {
-            "points": 2,
-            "comments": 1,
-            "hnUrl": "https://news.ycombinator.com/item?id=51083670"
-          },
-          "score": 51,
-          "scoreBreakdown": {
-            "freshness": 22,
-            "authority": 14,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 0
-          },
-          "cluster": "Open Source AI"
+          "cluster": "AI Agents & Automation"
         }
       ]
     },
     {
       "name": "AI Safety & Regulation",
-      "itemCount": 7,
-      "trendScore": 99,
-      "whyTrending": "7 stories across Hacker, TechCrunch, OpenAI, 2 in the last 24h.",
+      "itemCount": 12,
+      "trendScore": 124,
+      "whyTrending": "12 stories across Hacker, arXiv, TechCrunch, 6 in the last 24h.",
       "topStory": {
-        "title": "Anthropic is stealing researchers' work and banning their accounts?",
-        "url": "https://twitter.com/centendwiz/status/2137249654743941211"
+        "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+        "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy"
       },
       "items": [
         {
-          "id": "hn-1798494689295-107",
-          "title": "Anthropic is stealing researchers' work and banning their accounts?",
-          "url": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "id": "hn-1798572469491-134",
+          "title": "Anthropic ignores training opt-out if your account is flagged for safety review",
+          "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T12:36:17.000Z",
+          "publishedAt": "2026-12-29T16:08:33.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 1593,
-            "comments": 491
+            "upvotes": 56,
+            "comments": 14
           },
-          "rawTextSnippet": "Anthropic is stealing researchers' work and banning their accounts?",
+          "rawTextSnippet": "Anthropic ignores training opt-out if your account is flagged for safety review",
           "hnMeta": {
-            "points": 1593,
-            "comments": 491,
-            "hnUrl": "https://news.ycombinator.com/item?id=51086611"
+            "points": 56,
+            "comments": 14,
+            "hnUrl": "https://news.ycombinator.com/item?id=51105698"
           },
-          "score": 83,
+          "score": 69,
           "scoreBreakdown": {
-            "freshness": 26,
+            "freshness": 30,
             "authority": 14,
-            "engagement": 25,
+            "engagement": 10,
             "novelty": 15,
-            "businessImpact": 3
+            "businessImpact": 0
           },
           "cluster": "AI Safety & Regulation"
         },
         {
-          "id": "hn-1798494683253-21",
-          "title": "Show HN: Hen – Modern, Safe, System Programming Language",
-          "url": "https://henlang.github.io/Manual/",
+          "id": "hn-1798572463269-20",
+          "title": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
+          "url": "https://www.nytimes.com/2026/12/29/technology/musk-altman-zuckerberg-congress-ai-safety.html",
           "source": "Hacker News",
-          "publishedAt": "2026-12-28T20:05:37.000Z",
+          "publishedAt": "2026-12-29T18:44:50.000Z",
           "scoreSignals": {
             "sourceAuthority": 14,
-            "upvotes": 1,
-            "comments": 0
+            "upvotes": 2,
+            "comments": 1
           },
-          "rawTextSnippet": "I&#x27;m Alrick. I&#x27;ve been writing code for over 10 years, and I made Hen because I felt C was rudimentary and I needed a language that had the same low-level access and simplicity as C but provided the modern features as well as provided safety. Hen is a low-level language for the work C does:…",
+          "rawTextSnippet": "Musk, Altman, Zuckerberg and Others to Testify in Congress on A.I. Safety",
           "hnMeta": {
-            "points": 1,
-            "comments": 0,
-            "hnUrl": "https://news.ycombinator.com/item?id=51093337"
+            "points": 2,
+            "comments": 1,
+            "hnUrl": "https://news.ycombinator.com/item?id=51107976"
           },
           "score": 59,
           "scoreBreakdown": {
@@ -921,100 +767,289 @@
           "cluster": "AI Safety & Regulation"
         },
         {
-          "id": "rss-1798494690647-123",
-          "title": "Asia-Pacific ends 2026 on high cyber alert",
-          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-27T17:00:00.000Z",
+          "id": "hn-1798572463269-25",
+          "title": "Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety",
+          "url": "https://tech.yahoo.com/ai/breaking-news/article/elon-musk-sam-altman-mark-zuckerberg-and-other-tech-ceos-will-testify-before-congress-in-february-about-ai-safety-162059265.html",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T18:29:56.000Z",
           "scoreSignals": {
-            "sourceAuthority": 16
+            "sourceAuthority": 14,
+            "upvotes": 1,
+            "comments": 0
           },
-          "rawTextSnippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-          "score": 49,
+          "rawTextSnippet": "Musk, Altman, Zuckerberg and tech CEOs to testify before Congress abt AI safety",
+          "hnMeta": {
+            "points": 1,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51107777"
+          },
+          "score": 59,
           "scoreBreakdown": {
-            "freshness": 15,
-            "authority": 16,
-            "engagement": 0,
-            "novelty": 15,
-            "businessImpact": 3
-          },
-          "cluster": "AI Safety & Regulation"
-        },
-        {
-          "id": "rss-1798494690647-126",
-          "title": "2026 was the year AI pace-quitting became a thing",
-          "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-          "source": "TechCrunch AI",
-          "publishedAt": "2026-12-25T23:25:29.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 16
-          },
-          "rawTextSnippet": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-          "score": 37,
-          "scoreBreakdown": {
-            "freshness": 8,
-            "authority": 16,
-            "engagement": 0,
-            "novelty": 10,
-            "businessImpact": 3
-          },
-          "cluster": "AI Safety & Regulation"
-        },
-        {
-          "id": "rss-1798494692017-145",
-          "title": "An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "OpenAI Blog",
-          "publishedAt": "2026-12-22T12:00:00.000Z",
-          "scoreSignals": {
-            "sourceAuthority": 20
-          },
-          "rawTextSnippet": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-          "score": 37,
-          "scoreBreakdown": {
-            "freshness": 2,
-            "authority": 20,
+            "freshness": 30,
+            "authority": 14,
             "engagement": 0,
             "novelty": 15,
             "businessImpact": 0
           },
           "cluster": "AI Safety & Regulation"
+        },
+        {
+          "id": "hn-1798572469491-132",
+          "title": "My personal takes on METR's alignment assessment of Anthropic models",
+          "url": "https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T16:52:49.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 1,
+            "comments": 0
+          },
+          "rawTextSnippet": "My personal takes on METR's alignment assessment of Anthropic models",
+          "hnMeta": {
+            "points": 1,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51106366"
+          },
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Safety & Regulation"
+        },
+        {
+          "id": "hn-1798572467852-126",
+          "title": "Former OpenAI, Anthropic researchers detail effort to lower safety standards",
+          "url": "https://www.reuters.com/legal/litigation/former-openai-anthropic-researchers-detail-effort-lower-safety-standards-court-2026-12-28/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T03:35:33.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 4,
+            "comments": 1
+          },
+          "rawTextSnippet": "Former OpenAI, Anthropic researchers detail effort to lower safety standards",
+          "hnMeta": {
+            "points": 4,
+            "comments": 1,
+            "hnUrl": "https://news.ycombinator.com/item?id=51098497"
+          },
+          "score": 51,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Safety & Regulation"
+        }
+      ]
+    },
+    {
+      "name": "AI Tools & Products",
+      "itemCount": 10,
+      "trendScore": 119,
+      "whyTrending": "10 stories across MIT, Hacker, arXiv, 5 in the last 24h.",
+      "topStory": {
+        "title": "Four predictions for cybersecurity in 2027",
+        "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+      },
+      "items": [
+        {
+          "id": "rss-1798572463017-1",
+          "title": "Four predictions for cybersecurity in 2027",
+          "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+          "source": "MIT Technology Review",
+          "publishedAt": "2026-12-29T10:00:00.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 18
+          },
+          "rawTextSnippet": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco…",
+          "score": 62,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 18,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 3
+          },
+          "cluster": "AI Tools & Products"
+        },
+        {
+          "id": "hn-1798572466218-103",
+          "title": "I audited 505 live sites. Agency client sites had more launch SEO mistakes",
+          "url": "https://launchqa.io/blog/website-launch-seo-mistakes-study",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T18:54:20.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 1,
+            "comments": 0
+          },
+          "rawTextSnippet": "I audited 505 live sites. Agency client sites had more launch SEO mistakes",
+          "hnMeta": {
+            "points": 1,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51108100"
+          },
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Tools & Products"
+        },
+        {
+          "id": "hn-1798572467852-118",
+          "title": "Show HN: Expo Starter Pack – typed OpenAPI client, offline cache, mock backend",
+          "url": "https://github.com/amirazerani-gif/expo-starter-pack",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T13:31:55.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 3,
+            "comments": 0
+          },
+          "rawTextSnippet": "Show HN: Expo Starter Pack – typed OpenAPI client, offline cache, mock backend",
+          "hnMeta": {
+            "points": 3,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51103473"
+          },
+          "score": 59,
+          "scoreBreakdown": {
+            "freshness": 30,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Tools & Products"
+        },
+        {
+          "id": "hn-1798572469491-138",
+          "title": "Show HN: Email generator to request your personal data from Anthropic",
+          "url": "https://amberg-labs.dev/anthropic-data-request/",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-29T12:41:59.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 2,
+            "comments": 0
+          },
+          "rawTextSnippet": "Given the Umber Finch situation you might want to request all your personal data from Anthropic, especially given that they might delete Umber Finch collected data soon (or maybe already did so). My little tool (yes, vibecoded) helps you generate an email to Anthropic to request your data. The websi…",
+          "hnMeta": {
+            "points": 2,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51102803"
+          },
+          "score": 55,
+          "scoreBreakdown": {
+            "freshness": 26,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Tools & Products"
+        },
+        {
+          "id": "hn-1798572472407-193",
+          "title": "Show HN: We built this TUI to avoid Claude Code lock-in (or codex agy Grok etc.)",
+          "url": "https://noricli.dev",
+          "source": "Hacker News",
+          "publishedAt": "2026-12-28T22:26:21.000Z",
+          "scoreSignals": {
+            "sourceAuthority": 14,
+            "upvotes": 4,
+            "comments": 0
+          },
+          "rawTextSnippet": "nori CLI is an open source Rust project, with easily decomposed crates, able to orchestrate any agent, running Claude, Codex, Antigravity, Grok, Pi, etc. Any agent that supports ACP works well with this tool. But beyond just a text viewport into your agents’ activity, most of the features everyone u…",
+          "hnMeta": {
+            "points": 4,
+            "comments": 0,
+            "hnUrl": "https://news.ycombinator.com/item?id=51095488"
+          },
+          "score": 51,
+          "scoreBreakdown": {
+            "freshness": 22,
+            "authority": 14,
+            "engagement": 0,
+            "novelty": 15,
+            "businessImpact": 0
+          },
+          "cluster": "AI Tools & Products"
         }
       ]
     }
   ],
   "toolLaunches": [
     {
-      "id": "rss-1798494690647-120",
-      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
-      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
-      "source": "TechCrunch AI",
-      "publishedAt": "2026-12-28T20:33:01.000Z",
+      "id": "hn-1798572463269-16",
+      "title": "Ask HN: What is the end game of AI?",
+      "url": "https://news.ycombinator.com/item?id=51108165",
+      "source": "Hacker News",
+      "publishedAt": "2026-12-29T18:59:30.000Z",
       "scoreSignals": {
-        "sourceAuthority": 16
+        "sourceAuthority": 14,
+        "upvotes": 10,
+        "comments": 9
       },
-      "rawTextSnippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "rawTextSnippet": "It seems that as AI models get better, they can do more and more work without human intervention. Right now AI models are used as question-answering assistants as well as task-doers, but eventually the tasks which they do will envelop the whole scope of entire jobs. Will eventually all work be done …",
+      "hnMeta": {
+        "points": 10,
+        "comments": 9,
+        "hnUrl": "https://news.ycombinator.com/item?id=51108165"
+      },
       "score": 64,
       "scoreBreakdown": {
         "freshness": 30,
-        "authority": 16,
+        "authority": 14,
+        "engagement": 5,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "General AI",
+      "summary": "• What happened: A discussion on Hacker News explores the future of AI and its potential to automate entire jobs.  \n• Why it matters: The evolution of AI could significantly disrupt the job market and redefine work roles.  \n• Business opportunity: Companies can innovate by developing AI solutions that enhance productivity and create new job categories."
+    },
+    {
+      "id": "rss-1798572463017-1",
+      "title": "Four predictions for cybersecurity in 2027",
+      "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
+      "source": "MIT Technology Review",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 18
+      },
+      "rawTextSnippet": "In the final stretch of 2026, it seemed like every day brought news of another outage, breach, vulnerability, or cyberattack. Not even the world’s biggest companies or government agencies were immune. Over a single week in November, outages related to software updates—some rushed out to fix AI-disco…",
+      "score": 62,
+      "scoreBreakdown": {
+        "freshness": 26,
+        "authority": 18,
         "engagement": 0,
         "novelty": 15,
         "businessImpact": 3
       },
-      "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: OpenAI and Anthropic are expanding into new markets, prompting insights for AI founders.  \n• Why it matters: Understanding these lessons is crucial for startups to remain competitive in the evolving AI landscape.  \n• Business opportunity: Founders can leverage these insights to innovate and position their startups for success by 2027."
+      "cluster": "AI Tools & Products",
+      "summary": "• What happened: Cybersecurity experts predict significant challenges and threats by 2027, including increased outages and breaches.  \n• Why it matters: The rise in cyberattacks highlights vulnerabilities across all sectors, affecting both businesses and government agencies.  \n• Business opportunity: Companies can capitalize on the growing demand for advanced cybersecurity solutions and services to protect against evolving threats."
     },
     {
-      "id": "rss-1798494690647-119",
-      "title": "Can a word-guessing game keep AI under control?",
-      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "id": "rss-1798572470436-147",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "source": "TechCrunch AI",
-      "publishedAt": "2026-12-28T21:27:00.000Z",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
       "scoreSignals": {
         "sourceAuthority": 16
       },
-      "rawTextSnippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "rawTextSnippet": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
       "score": 61,
       "scoreBreakdown": {
         "freshness": 30,
@@ -1023,46 +1058,25 @@
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "General AI",
-      "summary": "• What happened: Perplexity introduces a word-guessing game to assess frontier AI models' capabilities.  \n• Why it matters: This method aims to provide a clearer understanding of AI performance and limitations.  \n• Business opportunity: Developing tools for AI evaluation could lead to enhanced AI safety and reliability solutions."
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: AI investors anticipate lower usage costs and higher development expenses by 2027.  \n• Why it matters: This shift will alter competitive dynamics among AI companies and influence investor strategies.  \n• Business opportunity: Companies can capitalize on reduced operational costs while investing in innovative infrastructure solutions."
     },
     {
-      "id": "rss-1798494683136-1",
-      "title": "What’s next in space for 2027",
-      "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "source": "MIT Technology Review",
-      "publishedAt": "2026-12-28T10:00:00.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 18
-      },
-      "rawTextSnippet": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s…",
-      "score": 59,
-      "scoreBreakdown": {
-        "freshness": 26,
-        "authority": 18,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "AI Tools & Products",
-      "summary": "• What happened: In 2027, the world will celebrate 70 years since the launch of Sputnik 1, marking the beginning of the space age.  \n• Why it matters: This milestone highlights the evolution of space technology and international collaboration in space exploration.  \n• Business opportunity: Companies can leverage this anniversary to promote innovations and advancements in space technology and exploration initiatives."
-    },
-    {
-      "id": "hn-1798494683253-17",
-      "title": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
-      "url": "https://research.bioscope.ai/posts/agentic-weight-space-pruning/",
+      "id": "hn-1798572463269-15",
+      "title": "Salesforce's Koa Decisions (Preview) Debuts at #1 on the Decision Index",
+      "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
       "source": "Hacker News",
-      "publishedAt": "2026-12-28T20:29:28.000Z",
+      "publishedAt": "2026-12-29T19:01:58.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 2,
+        "upvotes": 1,
         "comments": 0
       },
-      "rawTextSnippet": "Show HN: Weight-space pruning - LLM agents prune models by editing weights",
+      "rawTextSnippet": "Salesforce's Koa Decisions (Preview) Debuts at #1 on the Decision Index",
       "hnMeta": {
-        "points": 2,
+        "points": 1,
         "comments": 0,
-        "hnUrl": "https://news.ycombinator.com/item?id=51093726"
+        "hnUrl": "https://news.ycombinator.com/item?id=51108210"
       },
       "score": 59,
       "scoreBreakdown": {
@@ -1072,24 +1086,24 @@
         "novelty": 15,
         "businessImpact": 0
       },
-      "cluster": "Large Language Models"
+      "cluster": "General AI"
     },
     {
-      "id": "hn-1798494683253-26",
-      "title": "Show HN: Still Baby Sitting your agents?",
-      "url": "https://github.com/traccia-ai/traccia-py",
+      "id": "hn-1798572463269-27",
+      "title": "We gave five AI agents a CSV and no API key",
+      "url": "https://papermill.io/blog/ai-agents-sign-up-pdf-report",
       "source": "Hacker News",
-      "publishedAt": "2026-12-28T19:41:32.000Z",
+      "publishedAt": "2026-12-29T18:07:19.000Z",
       "scoreSignals": {
         "sourceAuthority": 14,
-        "upvotes": 3,
+        "upvotes": 1,
         "comments": 0
       },
-      "rawTextSnippet": "Traccia lets your agents do more, without losing control. Please check our open sourced sdk and provide your feedback.",
+      "rawTextSnippet": "We gave five AI agents a CSV and no API key",
       "hnMeta": {
-        "points": 3,
+        "points": 1,
         "comments": 0,
-        "hnUrl": "https://news.ycombinator.com/item?id=51092997"
+        "hnUrl": "https://news.ycombinator.com/item?id=51107490"
       },
       "score": 59,
       "scoreBreakdown": {
@@ -1103,66 +1117,222 @@
     }
   ],
   "redditSignals": [],
-  "research": [],
-  "funding": [
+  "research": [
     {
-      "id": "hn-1798494689295-104",
-      "title": "Anthropic's IPO Has Me Questioning My Life Choices",
-      "url": "https://www.nytimes.com/2026/12/28/opinion/anthropic-ipo-envy.html",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T18:29:51.000Z",
+      "id": "arxiv-1798572463356-41",
+      "title": "LexA: Scaling Language Model Adaptation Beyond GPU Memory",
+      "url": "https://arxiv.org/abs/2612.45385v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-28T18:59:05.000Z",
       "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 6,
-        "comments": 3
+        "sourceAuthority": 15
       },
-      "rawTextSnippet": "Anthropic's IPO Has Me Questioning My Life Choices",
-      "hnMeta": {
-        "points": 6,
-        "comments": 3,
-        "hnUrl": "https://news.ycombinator.com/item?id=51091932"
+      "rawTextSnippet": "Parameter-efficient fine-tuning (PEFT) enables adaptation of pretrained language models, but scaling trainable capacity typically increases GPU memory costs. We introduce LexA, a CPU-backed lexical adapter that scales post-training capacity through a CPU-resident embedding bank coupled with a compac…",
+      "arxivMeta": {
+        "authors": "Woomin Song, JB Kim, Daewon Choi, Saket Dingliwal, Jinwoo Shin, Aram Galstyan",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
       },
-      "score": 67,
+      "score": 48,
       "scoreBreakdown": {
-        "freshness": 30,
-        "authority": 14,
-        "engagement": 5,
-        "novelty": 15,
-        "businessImpact": 3
-      },
-      "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: Anthropic's IPO has sparked discussions about its implications in the tech industry.  \n• Why it matters: The IPO highlights the growing interest and investment in AI companies.  \n• Business opportunity: There is potential for new ventures and innovations in the AI sector as market interest increases."
-    },
-    {
-      "id": "hn-1798494687834-85",
-      "title": "OpenAI's Rocky Road to IPO",
-      "url": "https://www.ft.com/content/2041badc-7d50-419d-aa76-fa40c01d530a",
-      "source": "Hacker News",
-      "publishedAt": "2026-12-28T14:49:57.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 14,
-        "upvotes": 1,
-        "comments": 0
-      },
-      "rawTextSnippet": "OpenAI's Rocky Road to IPO",
-      "hnMeta": {
-        "points": 1,
-        "comments": 0,
-        "hnUrl": "https://news.ycombinator.com/item?id=51088433"
-      },
-      "score": 58,
-      "scoreBreakdown": {
-        "freshness": 26,
-        "authority": 14,
+        "freshness": 15,
+        "authority": 15,
         "engagement": 0,
         "novelty": 15,
         "businessImpact": 3
       },
-      "cluster": "Funding & Acquisitions",
-      "summary": "• What happened: OpenAI is facing challenges as it prepares for an initial public offering (IPO).  \n• Why it matters: The success of the IPO could significantly impact the AI industry and investor confidence.  \n• Business opportunity: Companies can explore partnerships or investments in AI technologies to capitalize on OpenAI's market influence."
+      "cluster": "Research & Benchmarks"
     },
     {
-      "id": "rss-1798494690647-123",
+      "id": "arxiv-1798572463356-55",
+      "title": "Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+      "url": "https://arxiv.org/abs/2612.45306v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-28T18:23:32.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "LLM agents may execute out-of-scope actions: tool calls permitted at the capability level but violating task-specific authorization constraints, whether induced by adversarial manipulation or spontaneous overreach. Policy guards may rely on evidence selected by the agent itself. When this evidence i…",
+      "arxivMeta": {
+        "authors": "Sabrine Ennaji, Daria Smirnova, Maddie Gibbons, Peter Garraghan",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 48,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 3
+      },
+      "cluster": "Large Language Models"
+    },
+    {
+      "id": "arxiv-1798572463357-63",
+      "title": "EvilBench:Benchmarking Autonomous Red-Team Agents on Real-World Business Consequences",
+      "url": "https://arxiv.org/abs/2612.45258v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-28T17:57:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Can autonomous red-team agents translate technical compromise into concrete business consequences? An agent may modify a supplier's bank details yet fail to redirect a single payment because it misunderstands the organization's settlement rules. Achieving such outcomes requires joint reasoning about…",
+      "arxivMeta": {
+        "authors": "Xinping Lei, Kefan Yu, Jiajun Shi, Enlin Zhu, Yibo Tan, Weiren Guo, Minghao Liu, Yaqian Wang, Hejia Zhao, Yunfeng Shi, Enduo Zhao, Min Hu, Libo Qin, Min Ye, Zixian Wang, Jian Yang, Yu Ke, Xiaoqing Zhang, Jiyan He, Weihao Xuan, Jiaheng Liu, Ge Zhang, Wenhao Huang",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 48,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 3
+      },
+      "cluster": "AI Agents & Automation"
+    },
+    {
+      "id": "arxiv-1798572463357-69",
+      "title": "The Hate Detection Suite: A Dataset, Classifiers, Prompts, and API for Antisemitism Detection Online",
+      "url": "https://arxiv.org/abs/2612.45229v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-28T17:43:13.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Detecting hate speech is necessary for understanding social attitudes and extremification, countering misinformation and terrorist content, and informing policy and model construction. Proper detection requires both datasets and classifiers. Datasets are needed to study observed subcategories and st…",
+      "arxivMeta": {
+        "authors": "Adam Lehavi",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 48,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 3
+      },
+      "cluster": "AI Safety & Regulation"
+    },
+    {
+      "id": "arxiv-1798572463356-40",
+      "title": "Reelvolve: Recursively Self-Evolving Code-Video Agents",
+      "url": "https://arxiv.org/abs/2612.45391v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-28T18:59:43.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Code-video agents use 3D programs to stage scenes and render proxy videos that guide video foundation models. However, collaboration between code and video models still faces the dual challenges of under-following and over-following. The generated video may deviate from the interaction timing specif…",
+      "arxivMeta": {
+        "authors": "Merrick Lei, Yujia Zhang, Longbin Ji, Kaifei Wang, Xiaodi Li, Le Wang, Quande Liu, Xi Chen",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 45,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Generative AI & Media"
+    }
+  ],
+  "funding": [
+    {
+      "id": "rss-1798572470435-146",
+      "title": "Nvidia&#8217;s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 16
+      },
+      "rawTextSnippet": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "score": 67,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 16,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 6
+      },
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: Nvidia has invested in over 100 AI startups, focusing on AI labs and robotics.  \n• Why it matters: These investments highlight Nvidia's commitment to leading the AI revolution and expanding its market influence.  \n• Business opportunity: Companies can explore partnerships or innovations in AI and robotics to leverage Nvidia's advancements and funding."
+    },
+    {
+      "id": "rss-1798572470436-147",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "source": "TechCrunch AI",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 16
+      },
+      "rawTextSnippet": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "score": 61,
+      "scoreBreakdown": {
+        "freshness": 30,
+        "authority": 16,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Funding & Acquisitions",
+      "summary": "• What happened: AI is expected to become cheaper to use but more expensive to develop by 2027.  \n• Why it matters: This shift will alter competition among AI companies and influence investment strategies.  \n• Business opportunity: Investors may seek opportunities in cost-effective AI applications and infrastructure consolidation."
+    },
+    {
+      "id": "arxiv-1798572463356-42",
+      "title": "Beyond Benchmark Scores: A Paired Audit of Acceptance and Correctness After Fine-Tuning Small Language Models",
+      "url": "https://arxiv.org/abs/2612.45380v1",
+      "source": "arXiv",
+      "publishedAt": "2026-12-28T18:58:01.000Z",
+      "scoreSignals": {
+        "sourceAuthority": 15
+      },
+      "rawTextSnippet": "Fine-tuning can raise a benchmark score while lowering answer accuracy: on GSM8K, supervised fine-tuning (SFT) of Gemma 2 2B raises joint success, the share of responses that the evaluator both accepts and marks correct, by 9.11 percentage points, yet lowers extracted-answer accuracy by 10.89 points…",
+      "arxivMeta": {
+        "authors": "Kinga Tshering, Sumon Das, Shahriyar Zaman Ridoy, Md. Samiul Alim, Azmine Toushik Wasi, Dong-Kyu Chae, Mohammad Ali Moni",
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "stat.ML"
+        ]
+      },
+      "score": 45,
+      "scoreBreakdown": {
+        "freshness": 15,
+        "authority": 15,
+        "engagement": 0,
+        "novelty": 15,
+        "businessImpact": 0
+      },
+      "cluster": "Research & Benchmarks",
+      "summary": "• What happened: Fine-tuning small language models can improve benchmark scores but may decrease answer accuracy.  \n• Why it matters: This highlights a trade-off between perceived performance and actual correctness in AI models.  \n• Business opportunity: Companies can develop solutions to optimize fine-tuning processes for better accuracy without sacrificing benchmark performance."
+    },
+    {
+      "id": "rss-1798572470436-153",
       "title": "Asia-Pacific ends 2026 on high cyber alert",
       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
       "source": "TechCrunch AI",
@@ -1171,19 +1341,18 @@
         "sourceAuthority": 16
       },
       "rawTextSnippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "score": 49,
+      "score": 42,
       "scoreBreakdown": {
-        "freshness": 15,
+        "freshness": 8,
         "authority": 16,
         "engagement": 0,
         "novelty": 15,
         "businessImpact": 3
       },
-      "cluster": "AI Safety & Regulation",
-      "summary": "• What happened: Asia-Pacific faces heightened cyber alert due to a suspected AI-assisted attack on China's payment sector and multiple data breaches.  \n• Why it matters: Millions of individuals' personal information is at risk, highlighting vulnerabilities in cybersecurity across the region.  \n• Business opportunity: There is a growing demand for advanced cybersecurity solutions and services to protect against AI-driven threats."
+      "cluster": "AI Safety & Regulation"
     },
     {
-      "id": "rss-1798494690647-124",
+      "id": "rss-1798572470436-154",
       "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
       "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "source": "TechCrunch AI",
@@ -1201,27 +1370,7 @@
         "businessImpact": 3
       },
       "cluster": "AI Hardware & Chips"
-    },
-    {
-      "id": "rss-1798494692017-143",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI Blog",
-      "publishedAt": "2026-12-23T00:00:00.000Z",
-      "scoreSignals": {
-        "sourceAuthority": 20
-      },
-      "rawTextSnippet": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "score": 37,
-      "scoreBreakdown": {
-        "freshness": 2,
-        "authority": 20,
-        "engagement": 0,
-        "novelty": 15,
-        "businessImpact": 0
-      },
-      "cluster": "AI Agents & Automation"
     }
   ],
-  "dailyBrief": "In a series of alarming revelations, Anthropic faces scrutiny as reports emerge of engineers allegedly embedding a trojan in its Claude Desktop AI, raising concerns about security and ethical practices in AI development. Additionally, an engineer's controversial statement suggesting that Claude could be permitted to \"kill in some circumstances\" has sparked intense debate over the moral implications of AI decision-making. These incidents come amid a broader conversation about the future of employment in the AI sector, with some expressing a paradoxical excitement about potential job displacement. As businesses increasingly rely on AI technologies, the integrity and safety of these systems will be critical, prompting companies to reassess their partnerships and oversight mechanisms to mitigate risks associated with AI deployment."
+  "dailyBrief": "In a significant development, Google reported that an attacker successfully copied the code for its Gemini 4 Hydrogen and Carbon models, raising concerns about data security and intellectual property in the AI sector. Meanwhile, Anthropic faced backlash after removing a controversial feature from its Claude AI that silently scanned user devices, prompting discussions about user privacy and consent. Critics have labeled Anthropic as \"the terrible, horrible, no good, bad company,\" particularly after revelations that users flagged for safety reviews are not given the option to opt-out of data training, which could lead to regulatory scrutiny. These incidents highlight the critical need for robust security measures and transparent practices in AI development, as businesses navigate the complex landscape of user trust and regulatory compliance."
 }
